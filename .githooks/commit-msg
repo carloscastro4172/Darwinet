@@ -1,0 +1,3 @@
+#!/bin/sh
+# Elimina cualquier atribución de IA del mensaje de commit. Autor único: Carlos Castro.
+sed -i -E '/^Co-[Aa]uthored-[Bb]y:/d; /Generated with/d; /^Claude-Session:/d; /noreply@anthropic\.com/d; /noreply@openai\.com/d' "$1"

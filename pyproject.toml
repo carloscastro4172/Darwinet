@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "darwinet"
+version = "0.1.0"
+description = "Few-shot land cover transfer across the Galápagos Islands (NSGA-II + HDBSCAN + MLP)."
+authors = [{ name = "Carlos Castro", email = "davidcastro417@gmail.com" }]
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "pandas",
+  "xarray",
+  "rioxarray",
+  "rasterio",
+  "geopandas",
+  "pystac-client",
+  "planetary-computer",
+  "scikit-learn",
+  "hdbscan",
+  "pymoo",
+  "pyyaml",
+  "joblib",
+  "matplotlib",
+  "earthengine-api",
+  "python-dotenv",
+]
+
+[project.optional-dependencies]
+# Etapa 3 en adelante: MLP, U-Net, Prithvi
+deep = [
+  "torch",
+  "segmentation-models-pytorch",
+  "torchgeo",
+  "terratorch",
+  "xgboost",
+]
+dev = ["pytest", "jupyter", "nbconvert", "ipykernel", "ipyleaflet"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

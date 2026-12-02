@@ -1,0 +1,8 @@
+WARNING: the teacher assigns no training pixel to ['water'] - the chosen HDBSCAN solution does not cover every macro-class
+          model  f1_macro    kappa       oa  f1_macro_land   params  train_s  infer_s_per_Mpx_cpu
+teacher_hdbscan  0.348213 0.116300 0.808410       0.522773      NaN      NaN                  NaN
+            mlp  0.428119 0.297190 0.951171       0.644925   2755.0 1.153174             0.135216
+            knn  0.499868 0.505902 0.981704       0.756206 134820.0 0.015192             6.694270
+        xgboost  0.529809 0.596555 0.983208       0.803022   9524.0 0.135815             0.281441
+chosen HDBSCAN: HDBParams(min_cluster_size=15, min_samples=15, cluster_selection_epsilon=0.412, cluster_selection_method='leaf') | clusters: 4
+EXIT=0

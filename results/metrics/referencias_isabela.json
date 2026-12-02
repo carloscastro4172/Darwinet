@@ -1,0 +1,26 @@
+{
+  "sin_dato_nube_esri_10m": 3748515,
+  "sin_dato_origen_10m": 144318,
+  "sin_dato_desacuerdo_10m": 10662519,
+  "porcentaje_sin_dato_nube_10m": 7.966006824960871,
+  "porcentaje_sin_dato_origen_10m": 0.30669162934247374,
+  "porcentaje_sin_dato_desacuerdo_10m": 22.659026074398785,
+  "excluidos_oceano_10m": 24302,
+  "antes_10m": {
+    "suelo_roca": 11654817,
+    "vegetacion": 20697636,
+    "agua": 148582
+  },
+  "despues_30m": {
+    "suelo_roca": 1292785,
+    "vegetacion": 2295186,
+    "agua": 15105
+  },
+  "porcentaje_sin_dato_10m": 30.967376029692343,
+  "porcentaje_sin_dato_30m": 31.256901829371134,
+  "porcentaje_sin_dato_tierra_10m": 30.93172452870213,
+  "porcentaje_sin_dato_tierra_30m": 31.16447571092991,
+  "porcentaje_acuerdo": 75.31130278845053,
+  "pixeles_comparables_10m": 43187856,
+  "hash_aoi_referencias_sha256": "d0a321f8590609ac02661685e46a3d882adfc5affc15c9344f66fb872da00262"
+}

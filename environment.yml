@@ -1,0 +1,14 @@
+name: darwinet
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - gdal
+  - rasterio
+  - geopandas
+  - pip
+  - pip:
+      - -e .[dev]
+# Instalado y probado (2026-12-02): torch 2.15.0+cu132 (RTX 4060), ver environment.lock.txt.
+# El plan original preveía 2.14.1+cu130; la diferencia queda registrada en docs/plans/decisiones-datos.md (D6).
+# Para el entorno actual (sumo_1_27) no hace falta crear uno nuevo: pip install -e ".[dev,deep]" basta.

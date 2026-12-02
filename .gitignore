@@ -45,6 +45,14 @@ PROPUESTA.md
 CLAUDE.md
 AGENTS.md
 .claude/
+# Skills y material de asistentes: nunca se publican
+SKILL.md
+*skill*.md
+*skills*.md
 
 # Credenciales OAuth/cuenta de servicio (no subir)
 client_secret*.json
+
+# Registros de instalación y notebook vacío sin uso
+*.log
+notebooks/earth_engine.ipynb
