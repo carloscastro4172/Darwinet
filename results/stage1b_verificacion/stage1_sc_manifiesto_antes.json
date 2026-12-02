@@ -1,0 +1,17 @@
+{
+ "results/stage1_sc/audit_per_cluster.csv": "a0cfb5d2b95db05ac49289e4f11f0049f264ef3eca86304fcc5e08a1a4d4148b",
+ "results/stage1_sc/cluster_mapping.csv": "de571fa0e9e9e3d48e014030dd3d6c05747e489c8453a28466bb43163b691e1b",
+ "results/stage1_sc/log.txt": "9543b4ce4b9c0b1c40609de59b8871249f73f40fe269933b5b21803be2123c1f",
+ "results/stage1_sc/mapping.json": "b5b94f7a5c954681ad61b9ebc6cefb65bf14dce2979baaf9958da6a59ee33bc9",
+ "results/stage1_sc/metrics.json": "62cd92f2cf392253f36f7ba75df2ecabac05bda1695c40dfadbb074b8f91e12d",
+ "results/stage1_sc/metrics_summary.csv": "c7b74c67ec8cd3d867a8c81ff9d6c70dc53ea718eb87281a735d25ea9b31be5c",
+ "results/stage1_sc/mlp.pt": "8fdcca2bbce91ddd2df3ce68509161a6b68eba61a308232bf202e8bfb178f1b3",
+ "results/stage1_sc/mlp_history.csv": "7e5bb6a10340667ab52df0cbbd930e23403952476a83ccb0e39ced0a4b9b9332",
+ "results/stage1_sc/mlp_map.tif": "f9dff78aea78235bcb3efeb10991205d14c8eb68d68a51091f324af01e466633",
+ "results/stage1_sc/models.joblib": "227525395882a8f4073747a146c2ac5a84732c8a0ffe2c1e9648585842f8936a",
+ "results/stage1_sc/nsga2_evaluations.csv": "b12709eb755166923db7ce98804ce18cbeedfe08b97dff1ebf183074f333ee37",
+ "results/stage1_sc/pareto_front.png": "98748ae13ea6a3368899d1ef25b500b541459e50440c672bed456b4f9905ccf4",
+ "results/stage1_sc/partition.tif": "50b8cc2bf1e972204b20bcc0a9617a457847d3a4a068a11179d22e724e47f7d8",
+ "results/stage1_sc/standardizer.json": "c3b682f12b398812f5a8172770077899ad9da2e008ae49e5ed2e934db2f0ea37",
+ "results/stage1_sc/teacher_dense_labels.tif": "fd99ff1fb8681d94773e3cd66f3cef6f2bf66def0f5008e80dfe48f800587e9f"
+}

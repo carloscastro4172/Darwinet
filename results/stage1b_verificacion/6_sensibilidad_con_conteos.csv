@@ -1,0 +1,9 @@
+config,min_cluster_size,min_samples,eps,metodo,n_clusters,ruido,soil_rock_cubiertos,soil_rock_N,soil_rock_cobertura,vegetation_cubiertos,vegetation_N,vegetation_cobertura,water_cubiertos,water_N,water_cobertura
+oficial,15,15,0.412,leaf,4,0.2858,90,248,0.3629,2691,3438,0.7827,0,36,0.0
+leaf mcs5,5,5,0.0,leaf,54,0.8612,72,248,0.2903,437,3438,0.1271,6,36,0.1667
+leaf mcs10,10,10,0.0,leaf,12,0.8892,55,248,0.2218,357,3438,0.1038,0,36,0.0
+leaf mcs30,30,15,0.0,leaf,5,0.7665,69,248,0.2782,830,3438,0.2414,0,36,0.0
+eom mcs15,15,15,0.0,eom,2,0.028,227,248,0.9153,3393,3438,0.9869,25,36,0.6944
+eom mcs30,30,15,0.0,eom,3,0.3598,84,248,0.3387,2424,3438,0.7051,0,36,0.0
+eom mcs60,60,30,0.0,eom,2,0.3795,11,248,0.0444,2438,3438,0.7091,0,36,0.0
+eom mcs100,100,50,0.0,eom,0,1.0,0,248,0.0,0,3438,0.0,0,36,0.0

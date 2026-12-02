@@ -1,0 +1,14 @@
+{
+  "todos_validos": {
+    "n": 616929,
+    "fraccion_mndwi_mayor_0": 0.0036
+  },
+  "tierra": {
+    "n": 615865,
+    "fraccion_mndwi_mayor_0": 0.0027
+  },
+  "zona_costera_300m": {
+    "n": 616929,
+    "fraccion_mndwi_mayor_0": 0.0036
+  }
+}

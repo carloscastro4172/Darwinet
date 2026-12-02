@@ -1,0 +1,228 @@
+# Etapa 1b — valores REGISTRADOS el 2026-12-02.
+# Documento: docs/plans/16-etapa1b-registro.md. Este archivo es la fuente de verdad de los valores numéricos.
+# Cambiar un valor invalida resultados posteriores: anotar la desviación en el registro antes de reejecutar.
+# No modifica configs/base.yaml ni results/stage1_sc/.
+
+registro:
+  documento: docs/plans/16-etapa1b-registro.md
+  fecha: "2026-12-02"
+  estado: REGISTRADO
+
+semilla_base: 0
+
+islas:
+  calibracion: san_cristobal
+  transferencia: isabela
+  crs:
+    san_cristobal: EPSG:32716
+    isabela: EPSG:32715
+  aoi:
+    san_cristobal: data/reference/aoi_san_cristobal.geojson
+    isabela: data/reference/aoi_isabela.geojson
+  area_aoi_km2_medida:        # medida en el EPSG de la isla
+    san_cristobal: 556.7
+    isabela: 4708.0
+
+composicion:
+  sensores: [LANDSAT/LC08/C02/T1_L2, LANDSAT/LC09/C02/T1_L2]
+  bandas: [SR_B2, SR_B3, SR_B4, SR_B5, SR_B6, SR_B7]
+  escala: {multiplicador: 0.0000275, desplazamiento: -0.2}
+  mascara_qa: src/darwinet/exportar_gee.py:mascara_qa   # igual que la etapa 1
+  estadistico: mediana
+  salida_entero: int16_x10000
+  anios_exportados: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  temporadas:
+    calida: {inicio: "02-01", fin: "05-31"}     # feb–may: decisión D2 (2026-12-01)
+    garua: {inicio: "06-01", fin: "12-31"}      # jun–dic: ventana de la propuesta original
+  min_observaciones_por_pixel_temporada_anio: 3  # por debajo, píxel faltante ese año (sin imputar)
+  variables_por_pixel: 12                        # 6 bandas × 2 temporadas
+  tierra:
+    dem_gee: COPERNICUS/DEM/GLO30_2024_1         # etapa 1 usó cop-dem-glo-30: diferencia declarada
+    umbral_elevacion_m: 0                        # tierra = DEM > 0
+
+anios:
+  entrenamiento: [2017, 2018, 2019, 2020, 2022]
+  excluido_entrenamiento_y_pca: [2021]           # solo reporte de cobertura
+  validacion: [2023]
+  prueba_sc_con_esri: [2024]
+  prueba_sc_descriptiva_sin_esri: [2025]
+  isabela_adaptacion: [2017, 2018, 2019, 2020, 2022]
+  isabela_evaluacion: [2024]
+
+particiones:
+  bloque_m: 1920
+  semilla: 0
+  franja_primaria_m: 300
+  franja_sensibilidad_m: 1500
+  zona_costera_m: 300                            # tierra + franja marina de 300 m (igual que la etapa 1; D5)
+  sc:
+    fracciones: [0.6, 0.2, 0.2]
+    grupos: [entrenamiento, validacion, prueba]
+    referencia_stage1: results/stage1_sc/partition.tif
+    escena_stage1: data/interim/san_cristobal_landsat30.tif   # entrada de solo lectura: misma escena de la etapa 1
+  isabela:
+    fracciones: [0.6, 0.4]
+    grupos: [adaptacion, evaluacion]
+    min_fraccion_area_en_aoi: 0.5                # bloque cuenta si ≥ 50 % de su área está en el AOI
+    referencia_conteo_previo: {tocan_aoi: 1445, con_50_pct_tierra: 1285, adaptacion: 771, evaluacion: 514}
+  archivos_congelados:
+    sc: results/stage1b_registro/particiones_sc.csv
+    isabela: results/stage1b_registro/particiones_isabela.csv
+
+muestreo:
+  px_entrenamiento_por_anio: 30000               # muestreo aleatorio en bloques de entrenamiento
+  px_descubrimiento: 4000                        # muestra de HDBSCAN, estratificada por bloque
+  semillas_muestra_descubrimiento: [0, 1, 2, 3, 4]
+  muestra_comun_ari: {px: 4000, semilla: 999}    # para ARI entre corridas
+
+agua:
+  regla: mndwi_mayor_que
+  mndwi: {verde: SR_B3, swir1: SR_B6}
+  umbral: 0.0                                    # elegido por convención (ver registro, Vacíos)
+  fuente: "Xu, H. (2006), Int. J. Remote Sensing 27(14), 3025–3033"
+
+piso:
+  vegetacion: {indice: NDVI, bandas: {nir: SR_B5, rojo: SR_B4}, umbral: otsu_1979, ajuste: entrenamiento_sin_etiquetas}
+  suelo_roca: resto_no_agua_no_vegetacion
+  fuente_otsu: "Otsu, N. (1979), IEEE Trans. SMC 9(1), 62–66"
+
+teacher:
+  reduccion:
+    metodo: pca
+    varianza_acumulada: 0.95                     # medido: 5 componentes
+    ajuste: entrenamiento
+  hdbscan_busqueda:
+    min_cluster_size: [5, 60]
+    min_samples: [1, 30]
+    cluster_selection_epsilon: [0.0, 1.0]
+    cluster_selection_method: [leaf, eom]
+  nsga2:
+    poblacion: 24                                # igual que run_stage1 (base.yaml dice 40: no se usó)
+    generaciones: 15
+    objetivos: [dbcv_canonica_max, fraccion_ruido_min]
+    min_clusters: 3
+    semillas: [0, 1, 2, 3, 4]
+  corridas: 25                                   # 5 semillas NSGA × 5 muestras de descubrimiento
+  orden_filas: lexsort_canonico                  # obligatorio antes de HDBSCAN y de DBCV
+  estabilidad:
+    remuestreos: 100
+    jaccard_umbral: 0.6                          # Hennig (2007); umbral elegido por convención
+    fuente: "Hennig, C. (2007), CSDA 52(1), 258–271"
+  eleccion_por_corrida: max_ari_mediana_frente_a_otras_corridas_en_muestra_comun
+  desempate: [fraccion_ruido_menor, parametros_lexicograficos]
+  criterios:
+    criterio_1:
+      metrica: dbcv_canonica
+      referencia: "Moulavi et al. (2014), SIAM SDM"
+      estadistico: mediana_sobre_25_elegidas
+      regla: mayor_que
+      umbral: 0.0
+    criterio_2:
+      metrica: ari_mediana_entre_elegidas
+      regla: mayor_o_igual
+      umbral: 0.5                                # convención
+    secundaria: relative_validity_
+    sensibilidad:
+      permutaciones: 20
+      semillas: [200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219]
+      metrica: dbcv_canonica_media_por_permutacion
+  implementacion_dbcv: hdbscan.validity.validity_index   # no reimplementada (vacío declarado)
+  cuando_no_cumple: continuar_etiquetado_teacher_no_validado
+
+nombrado:
+  referencia: worldcover_2021
+  pureza_referencia: 0.9                         # igual que etapa 1
+  umbral_nombre: 0.6
+  bloques: entrenamiento
+  etiqueta_sin_nombre: "sin nombre k"
+
+macroclases:
+  worldcover:
+    10: vegetacion
+    20: vegetacion
+    30: vegetacion
+    40: vegetacion
+    95: vegetacion
+    60: suelo_roca
+    80: agua
+    50: sin_dato
+    70: sin_dato
+    90: sin_dato
+    100: sin_dato
+    0: sin_dato
+  esri:
+    1: agua
+    2: vegetacion
+    4: vegetacion                                # cambio respecto de base.yaml (allí: sin dato)
+    5: vegetacion
+    11: vegetacion
+    8: suelo_roca
+    7: sin_dato
+    9: sin_dato
+    10: sin_dato
+
+mlp:
+  entradas: 12
+  clases: [suelo_roca, vegetacion, "sin nombre k"]
+  etiquetas: teacher_blandas
+  rejilla:
+    capas: [[64, 32], [128, 64], [32, 16]]
+    dropout: [0.0, 0.1, 0.3]
+    tasa_aprendizaje: [0.001, 0.0003]
+    decaimiento: [0.0001, 0.01]
+  configuraciones: 36
+  criterio_seleccion: perdida_blanda_val_2023
+  epocas_max: 60
+  paciencia: 8
+  pesos_clase: inverso_frecuencia_tope_10        # convención
+  semillas_final: [0, 1, 2, 3, 4]
+  activacion: silu
+
+knn:
+  k: [3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 25, 31, 37, 41, 51, 61, 71, 101]
+  pesos: [uniform, distance]
+  configuraciones: 36
+  criterio_seleccion: perdida_blanda_val_2023
+
+xgboost:
+  profundidad: [3, 4, 5, 6]
+  tasa_aprendizaje: [0.03, 0.05, 0.1]
+  arboles: [100, 200, 400]
+  configuraciones: 36
+  criterio_seleccion: perdida_blanda_val_2023
+
+techo_esri:
+  modelo: mlp
+  rejilla: igual_que_mlp
+  criterio_seleccion: perdida_blanda_val_2023_con_esri
+
+transferencia:
+  A_zero_shot: {modelo: mlp_sc}
+  B_desconocidos: {regla: ruido_o_prob_max_menor_que, umbral: 0.5}   # umbral fijo: convención
+  C_adaptacion_no_supervisada:
+    principal: true
+    hdbscan: desconocidos_de_bloques_adaptacion
+    nombrado: worldcover_2021_isabela_bloques_adaptacion
+    ajuste_fino: {proporcion_isabela: 0.8, proporcion_replica_sc: 0.2, epocas: 20, tasa_aprendizaje: 0.0001}  # convención
+  D_few_shot:
+    muestras_por_clase: [10, 20, 50, 100]
+    repeticiones: 5
+    fuente: worldcover_2021_isabela_bloques_adaptacion
+    nunca_esri: true
+    si_no_hay_pixeles_suficientes: reportar_no_alcanzable
+  contrastes: [C_menos_A, D_menos_A_por_k, C_frente_a_D_por_k]
+
+evaluacion:
+  prueba_unica: true
+  sc_prueba: {anios: [2024], referencia: esri_macroclases}
+  sc_2025: {referencia: ninguna, reporte: descriptivo}
+  isabela_evaluacion: {anios: [2024], referencia: esri_macroclases}
+  metricas: [recall_por_clase, f1_por_clase, matriz_confusion, balanced_accuracy, cobertura]
+  intervalos: {metodo: bootstrap_por_bloques, remuestreos: 1000, semilla: 0}
+  reportar_aparte: [agua_por_regla, clases_no_cubiertas]
+  worldcover_en_evaluacion_final: false
+
+reglas_preregistradas:
+  min_clases_nombradas_aprendidas: 2             # sin contar "sin nombre k"; si hay menos, resultado limitado
+  etiqueta_si_teacher_no_valido: "teacher no validado; resultados descriptivos"
+  permitir_continuar_si_teacher_no_valido: true

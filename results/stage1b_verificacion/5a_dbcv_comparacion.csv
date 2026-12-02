@@ -1,0 +1,6 @@
+medida,valor
+relative_validity_aproximado,0.6957
+dbcv_completo_sin_ruido,0.0051
+dbcv_exacto_submuestra_3000,0.3551
+oficial_dbcv_rel,0.6957
+oficial_dbcv_exacto_submuestra,0.3551

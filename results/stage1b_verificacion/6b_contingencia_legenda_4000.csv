@@ -1,0 +1,6 @@
+grupo,n_total,no_data,tree_cover,shrubland,grassland,cropland,built_up,bare_sparse_vegetation,snow_ice,permanent_water,herbaceous_wetland,mangroves,moss_lichen,n_mixto_max_menor_0_9,pureza,clase_dominante
+ruido,1143,0,243,434,125,0,8,243,0,67,6,17,0,317,0.38,shrubland
+cluster 0,16,0,15,1,0,0,0,0,0,0,0,0,0,0,0.938,tree_cover
+cluster 1,2799,0,626,2064,23,0,1,79,0,0,0,6,0,490,0.737,shrubland
+cluster 2,23,0,0,0,0,0,0,23,0,0,0,0,0,1,1.0,bare_sparse_vegetation
+cluster 3,19,0,0,0,0,0,0,19,0,0,0,0,0,1,1.0,bare_sparse_vegetation

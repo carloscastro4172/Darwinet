@@ -1,0 +1,14 @@
+{
+  "n_pixeles": 4000,
+  "pares": 7998000,
+  "alcance_95pct_m": {
+    "blue": 675,
+    "green": 1575,
+    "nir": null,
+    "red": 3375,
+    "swir1": null,
+    "swir2": null
+  },
+  "alcance_maximo_m": null,
+  "nota": "compuesto local: año no verificado (README dice 2021; exportar_gee dice feb-may 2023)"
+}

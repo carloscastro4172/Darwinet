@@ -1,0 +1,19 @@
+isla,anio,teselas,leyenda_o_campos
+san_cristobal,2017,2,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2018,4,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2019,5,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2020,5,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2021,4,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2022,5,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2023,6,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2024,3,"['file:size', 'file:values', 'raster:bands']"
+san_cristobal,2025,0,None
+isabela,2017,3,"['file:size', 'file:values', 'raster:bands']"
+isabela,2018,6,"['file:size', 'file:values', 'raster:bands']"
+isabela,2019,7,"['file:size', 'file:values', 'raster:bands']"
+isabela,2020,7,"['file:size', 'file:values', 'raster:bands']"
+isabela,2021,6,"['file:size', 'file:values', 'raster:bands']"
+isabela,2022,7,"['file:size', 'file:values', 'raster:bands']"
+isabela,2023,8,"['file:size', 'file:values', 'raster:bands']"
+isabela,2024,4,"['file:size', 'file:values', 'raster:bands']"
+isabela,2025,0,None

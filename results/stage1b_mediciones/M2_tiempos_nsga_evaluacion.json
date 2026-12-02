@@ -1,0 +1,27 @@
+{
+  "n_puntos": 4000,
+  "hdbscan_version": "0.8.44",
+  "fit_s_media": 0.065,
+  "dbcv_s_media": 1.787,
+  "evaluacion_s": 1.852,
+  "bootstrap_refit_s": 0.076,
+  "bootstrap_100_remuestreos_s": 7.6,
+  "dbcv_repeticiones": [
+    0.0036670395042412525,
+    0.0036670395042412525,
+    0.0036670395042412525,
+    0.0036670395042412525,
+    0.0036670395042412525
+  ],
+  "dbcv_mismo_orden": 0.0036670395042412525,
+  "dbcv_orden_permutado": -0.03544451904475391,
+  "cluster_persistence_disponible": true,
+  "cluster_persistence": [
+    0.0015,
+    0.0457,
+    0.0084,
+    0.0106
+  ],
+  "n_clusters": 4,
+  "ruido": 0.2858
+}

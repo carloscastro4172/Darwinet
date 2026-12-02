@@ -1,0 +1,10 @@
+{
+  "bloques_1920m_que_tocan_aoi": 1445,
+  "bloques_con_mas_de_50pct_en_aoi": 1285,
+  "area_aoi_km2": 4728.6,
+  "propuesta_60_40": {
+    "adaptacion": 771,
+    "evaluacion": 514
+  },
+  "nota": "cota con mar incluido; sin raster de Isabela en data/interim"
+}

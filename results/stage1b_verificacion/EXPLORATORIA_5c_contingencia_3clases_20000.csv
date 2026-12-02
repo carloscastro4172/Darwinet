@@ -1,0 +1,5 @@
+grupo,n_total,n_soil_rock,n_vegetation,n_water,n_mixto_o_sin_clase,pureza,clase_dominante
+ruido,1287,138,735,54,360,0.793,vegetation
+cluster 0,91,0,91,0,0,1.0,vegetation
+cluster 1,60,0,58,0,2,1.0,vegetation
+cluster 2,18562,1026,16545,87,904,0.937,vegetation

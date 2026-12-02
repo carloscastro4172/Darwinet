@@ -1,0 +1,7 @@
+{
+  "landsat_primera_escena_gee": {
+    "LANDSAT/LC08/C02/T1_L2": "2013-03-18",
+    "LANDSAT/LC09/C02/T1_L2": "2021-10-31"
+  },
+  "esri_coleccion": "io-lulc-annual-v02"
+}

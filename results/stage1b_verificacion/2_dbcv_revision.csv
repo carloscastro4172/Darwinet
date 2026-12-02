@@ -1,0 +1,6 @@
+medida,valor,puntos_usados
+"completo, ruido incluido en n (forma correcta segun validity_index)",0.0036670395042412525,4000
+"completo, ruido eliminado antes de llamar (forma anterior, incorrecta)",0.005134112011538331,2857
+"submuestra 3000, ruido incluido en n (corregida)",0.25356136549732117,3000
+"submuestra 3000, ruido eliminado (exact_dbcv, forma anterior)",0.3551279628814022,2142
+relative_validity_ de HDBSCAN (aproximación),,4000

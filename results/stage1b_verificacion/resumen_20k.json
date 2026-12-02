@@ -1,0 +1,20 @@
+{
+  "estatus": "EXPLORATORIO: no se usa para elegir el teacher. Solo describe la corrida de 20 000.",
+  "n_no_dominadas": 31,
+  "chosen": {
+    "min_cluster_size": 22,
+    "min_samples": 4,
+    "cluster_selection_epsilon": 0.411,
+    "cluster_selection_method": "leaf"
+  },
+  "n_clusters": 3,
+  "ruido": 0.0644,
+  "dbcv_rel": 0.0079,
+  "submuestra_3000_ruido_incluido": 0.0975,
+  "nota_dbcv_completo": "no calculado: validity_index sobre 20 000 puntos requiere matrices n x n por clúster",
+  "chequeo_macro": {
+    "dif_max": 0.0044,
+    "fraccion_mayor_1pct": 0.0,
+    "coincide": true
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "note": "Numbers in this file come from this run only.",
+  "scene": {
+    "path": "/home/carlos/Documents/INVESTIGACION_VISION_QUEST/Galapagos/data/interim/san_cristobal_landsat30.tif",
+    "sha256": "2515b6539789ffcf9f5daa9b8d3c89cac5a98c12870e6ad6ac6e1cea6d5ba6ef",
+    "shape": [
+      1004,
+      1441
+    ],
+    "res_m": 30.0,
+    "crs": "EPSG:32716"
+  },
+  "code": {
+    "version": "0.1.0",
+    "sha256": {
+      "run_stage1.py": "b32fc302cc268419166c3052fb6659a8639d02d8996fda00805b8ec41daba2ce",
+      "galapagos_fewshot/__init__.py": "948bf02ab4c7f7bdc03f258c538cdc82a34f6aed5c0620e5572dcd8238e1db0c",
+      "galapagos_fewshot/baselines.py": "19d0268c180c68c4915e776aebc9954447fd0732cac7e91d28453b2775266619",
+      "galapagos_fewshot/data.py": "5f3cd5071187e273f6417c01fbc658b4bac94d544be97cdd6cc2a3e7f59a155e",
+      "galapagos_fewshot/discovery.py": "9542bc51aa8f8ecec85b911071d7a6dddd6583d36b2cb598c1f690aaf5b6659a",
+      "galapagos_fewshot/fewshot.py": "25dc5ea5e879cf758748a6b8f78c51754737015e80b1a0722776354babe6523f",
+      "galapagos_fewshot/hls.py": "29e5f80c57c27eca2458e2542a59dd7c044e17c9eedc8cd3827d0199fc4bc4c7",
+      "galapagos_fewshot/mapping.py": "15168627a27bd0d671f4d9d983dfd7f7b0f64ed09dc71ccc32fb8bb03197df8c",
+      "galapagos_fewshot/metrics.py": "6a33d27d4dea828ff297db395ebcadb2a8ff0821ada63e830d69a2c4eaccdd8e",
+      "galapagos_fewshot/mlp.py": "29deafad34124d18ae3d49e8ec98def5ee83a47d04d08a50dc03007727389cbb",
+      "galapagos_fewshot/patches.py": "233fec6ee458553342bf7873460973f0238957235719c9fc2132978bcbc216bd",
+      "galapagos_fewshot/plots.py": "cb47a3e00f6f679c73543a2b0a5540218bf24de4c2173a99cd5474b29f9536cb",
+      "galapagos_fewshot/split.py": "a36dda848948f65f28aec9a44c600fa37d6701d358e2a4466f52945791c0e8d3"
+    }
+  },
+  "env": {
+    "python": "3.11.18",
+    "torch": "2.15.0",
+    "hdbscan": "0.8.44",
+    "xgboost": "3.2.0",
+    "scikit-learn": "1.9.1",
+    "pymoo": "0.6.2",
+    "numpy": "2.4.6",
+    "rasterio": "1.4.4"
+  },
+  "args": {
+    "scene": "/home/carlos/Documents/INVESTIGACION_VISION_QUEST/Galapagos/data/interim/san_cristobal_landsat30.tif",
+    "out": "/home/carlos/Documents/INVESTIGACION_VISION_QUEST/Galapagos/results/stage1b_reproduccion",
+    "seed": 0,
+    "block_m": 1920.0,
+    "buffer_m": 300.0,
+    "purity": 0.9,
+    "n_discovery": 4000,
+    "n_train": 30000,
+    "n_val": 10000,
+    "max_test": 200000,
+    "pop": 24,
+    "gens": 15,
+    "min_clusters": 3,
+    "epochs": 60,
+    "act": "silu",
+    "include_noise": false,
+    "device": "auto",
+    "no_maps": false
+  },
+  "pixels": {
+    "zone": 616929,
+    "zone_by_partition": {
+      "train": 371160,
+      "val": 105952,
+      "test": 139817
+    },
+    "reference_pure_by_class": {
+      "soil_rock": 25838,
+      "vegetation": 567331,
+      "water": 1104
+    },
+    "discovery": 4000,
+    "train_used": 22470,
+    "val_used": 7048,
+    "test": 135002,
+    "test_by_class": {
+      "soil_rock": 3408,
+      "vegetation": 131411,
+      "water": 183
+    }
+  },
+  "discovery": {
+    "chosen": {
+      "min_cluster_size": 15,
+      "min_samples": 15,
+      "cluster_selection_epsilon": 0.412,
+      "cluster_selection_method": "leaf"
+    },
+    "n_clusters": 4,
+    "noise_fraction": 0.28575,
+    "dbcv_rel": 0.6956541280933183,
+    "dbcv_exact_subsample": 0.3551279628814022,
+    "n_evaluations": 267,
+    "n_pareto": 26,
+    "unmapped_clusters": 0,
+    "classes_missing_from_teacher": [
+      "water"
+    ],
+    "cluster_classes": [
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  "audit": {
+    "by_class": {
+      "soil_rock": {
+        "n": 210,
+        "dvi": 0.02200000174343586,
+        "msi": 0.9699853658676147
+      },
+      "vegetation": {
+        "n": 22260,
+        "dvi": 0.19499999284744263,
+        "msi": 0.7612894773483276
+      },
+      "water": {
+        "n": 0,
+        "dvi": NaN,
+        "msi": NaN
+      }
+    },
+    "consistent": false
+  },
+  "timings_s": {
+    "nsga2_s": 17.860876333987108,
+    "hdbscan_final_fit_s": 0.08353503700345755,
+    "teacher_soft_labels_s": 1.1781633389764465,
+    "dense_labels_s": 8.832420647988329
+  },
+  "results": {
+    "teacher_hdbscan": {
+      "n": 135002,
+      "oa": 0.8084102457741367,
+      "f1_macro": 0.34821306648395517,
+      "kappa": 0.11629960356113789,
+      "f1_macro_land": 0.5227725445485666,
+      "f1_per_class": [
+        0.1519842571334864,
+        0.8926549423183792,
+        0.0
+      ],
+      "confusion": [
+        [
+          2317,
+          1091,
+          0
+        ],
+        [
+          24591,
+          106820,
+          0
+        ],
+        [
+          174,
+          9,
+          0
+        ]
+      ],
+      "coverage": 1.0
+    },
+    "mlp": {
+      "n": 135002,
+      "oa": 0.9511710937615739,
+      "f1_macro": 0.42811898279598437,
+      "kappa": 0.2971902588718195,
+      "f1_macro_land": 0.6449247525293558,
+      "f1_per_class": [
+        0.3090507726269316,
+        0.9753061757610215,
+        0.0
+      ],
+      "confusion": [
+        [
+          1470,
+          1938,
+          0
+        ],
+        [
+          4471,
+          126940,
+          0
+        ],
+        [
+          164,
+          19,
+          0
+        ]
+      ],
+      "params": 2755,
+      "train_s": 0.977825373003725,
+      "epochs_run": 60,
+      "device": "cuda",
+      "infer_s_per_Mpx_cpu": 0.13466810996760614,
+      "teacher_agreement_val": 0.9938989784335982
+    },
+    "knn": {
+      "n": 135002,
+      "oa": 0.9817039747559295,
+      "f1_macro": 0.4998678734624223,
+      "kappa": 0.505902380200487,
+      "f1_macro_land": 0.7562062338935551,
+      "f1_per_class": [
+        0.5084815041896587,
+        0.9911221161976084,
+        0.0
+      ],
+      "confusion": [
+        [
+          1244,
+          2164,
+          0
+        ],
+        [
+          123,
+          131288,
+          0
+        ],
+        [
+          118,
+          65,
+          0
+        ]
+      ],
+      "params": 134820,
+      "params_kind": "stored values",
+      "train_s": 0.015244802023516968,
+      "infer_s_per_Mpx_cpu": 6.696626220267164
+    },
+    "xgboost": {
+      "n": 135002,
+      "oa": 0.9832076561828713,
+      "f1_macro": 0.52980854946717,
+      "kappa": 0.5965550661932207,
+      "f1_macro_land": 0.8030221579919319,
+      "f1_per_class": [
+        0.5974400576888408,
+        0.9919855907126695,
+        0.0
+      ],
+      "confusion": [
+        [
+          1657,
+          1751,
+          0
+        ],
+        [
+          333,
+          131078,
+          0
+        ],
+        [
+          149,
+          34,
+          0
+        ]
+      ],
+      "params": 9524,
+      "params_kind": "tree nodes",
+      "train_s": 0.10617112601175904,
+      "infer_s_per_Mpx_cpu": 0.37816914002178237
+    }
+  }
+}

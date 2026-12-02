@@ -1,0 +1,24 @@
+{
+  "script": "scripts/verificacion/verificacion_stage1b_v2.py",
+  "script_sha256": "6bceb96e832508d8d0b51b9582e6f86a200ed54c75892e452410957793fe464b",
+  "run_stage1_sha256": "b32fc302cc268419166c3052fb6659a8639d02d8996fda00805b8ec41daba2ce",
+  "codigo_galapagos_fewshot": {
+    "__init__.py": "948bf02ab4c7f7bdc03f258c538cdc82a34f6aed5c0620e5572dcd8238e1db0c",
+    "baselines.py": "19d0268c180c68c4915e776aebc9954447fd0732cac7e91d28453b2775266619",
+    "data.py": "5f3cd5071187e273f6417c01fbc658b4bac94d544be97cdd6cc2a3e7f59a155e",
+    "discovery.py": "9542bc51aa8f8ecec85b911071d7a6dddd6583d36b2cb598c1f690aaf5b6659a",
+    "fewshot.py": "25dc5ea5e879cf758748a6b8f78c51754737015e80b1a0722776354babe6523f",
+    "hls.py": "29e5f80c57c27eca2458e2542a59dd7c044e17c9eedc8cd3827d0199fc4bc4c7",
+    "mapping.py": "15168627a27bd0d671f4d9d983dfd7f7b0f64ed09dc71ccc32fb8bb03197df8c",
+    "metrics.py": "6a33d27d4dea828ff297db395ebcadb2a8ff0821ada63e830d69a2c4eaccdd8e",
+    "mlp.py": "29deafad34124d18ae3d49e8ec98def5ee83a47d04d08a50dc03007727389cbb",
+    "patches.py": "233fec6ee458553342bf7873460973f0238957235719c9fc2132978bcbc216bd",
+    "plots.py": "cb47a3e00f6f679c73543a2b0a5540218bf24de4c2173a99cd5474b29f9536cb",
+    "split.py": "a36dda848948f65f28aec9a44c600fa37d6701d358e2a4466f52945791c0e8d3"
+  },
+  "escena_sha256": "2515b6539789ffcf9f5daa9b8d3c89cac5a98c12870e6ad6ac6e1cea6d5ba6ef",
+  "escena_sha256_en_metrics_oficiales": "2515b6539789ffcf9f5daa9b8d3c89cac5a98c12870e6ad6ac6e1cea6d5ba6ef",
+  "git_head": "HEAD",
+  "git_estado_resumen": "15 rutas sin confirmar",
+  "nota": "No se ha hecho commit. Los resultados se generan con el árbol de trabajo actual (sin confirmar)."
+}

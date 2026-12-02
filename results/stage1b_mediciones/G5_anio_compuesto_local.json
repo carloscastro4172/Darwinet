@@ -1,0 +1,24 @@
+{
+  "compuesto_local": "san_cristobal_landsat30.tif",
+  "anios": {
+    "2021": {
+      "ventana": "2021-02-01..2021-06-01",
+      "puntos": 400,
+      "puntos_sin_dato_gee": 87,
+      "fraccion_puntos_bandas_iguales_tolerancia_1": 0.0,
+      "fraccion_exactamente_iguales": 0.0,
+      "fraccion_n_obs_iguales": 0.0224,
+      "diferencia_mediana_absoluta": 97.0
+    },
+    "2023": {
+      "ventana": "2023-02-01..2023-06-01",
+      "puntos": 400,
+      "puntos_sin_dato_gee": 0,
+      "fraccion_puntos_bandas_iguales_tolerancia_1": 1.0,
+      "fraccion_exactamente_iguales": 1.0,
+      "fraccion_n_obs_iguales": 1.0,
+      "diferencia_mediana_absoluta": 0.0
+    }
+  },
+  "nota": "el año con mayor coincidencia exacta es el del compuesto local"
+}

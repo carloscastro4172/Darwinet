@@ -1,0 +1,6 @@
+cluster,puntos,pares,fraccion_pares_con_vecino_isclose
+0,16,120,0.0333
+1,2799,3915801,0.9961
+2,23,253,0.0079
+3,19,171,0.0
+todos,4000,7998000,0.9975

@@ -1,0 +1,10 @@
+{
+  "bloques_tocan_aoi": 1445,
+  "bloques_con_tierra": 1445,
+  "bloques_tierra_ge_50pct": 1285,
+  "area_aoi_km2": 4728.6,
+  "propuesta_60_40_sobre_tierra_ge_50pct": {
+    "adaptacion": 771,
+    "evaluacion": 514
+  }
+}

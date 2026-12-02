@@ -1,0 +1,5 @@
+conjunto,n,soil_rock_n,soil_rock_pct,vegetation_n,vegetation_pct,water_n,water_pct,mixto_o_sin_clase_n,agua_esperada_si_proporcional,agua_observada_entre_esperada
+candidatos_entrenamiento,371160,16949,4.566,339313,91.42,757,0.204,14141,757.17,1.0
+muestra_descubrimiento_4000,4000,248,6.2,3438,85.95,36,0.9,278,8.16,4.41
+muestra_entrenamiento_30000,30000,1358,4.527,27373,91.243,69,0.23,1200,61.2,1.13
+muestra_descubrimiento_20000 (solo diagnostico de diseno),20000,1164,5.82,17429,87.145,141,0.705,1266,40.8,3.46

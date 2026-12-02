@@ -1,0 +1,7 @@
+bloque_m,particion,bloques,pixeles
+1920,entrenamiento,113,371160
+1920,validacion,33,105952
+1920,prueba,42,139817
+1000,entrenamiento,364,351852
+1000,validacion,143,140764
+1000,prueba,129,124313

@@ -1,0 +1,30 @@
+{
+  "pixeles": 4000,
+  "alcance_95pct_residuos_m": {
+    "altitud": {
+      "blue": 2325,
+      "green": 2325,
+      "red": 4725,
+      "nir": null,
+      "swir1": null,
+      "swir2": null
+    },
+    "altitud_y_costa": {
+      "blue": 2325,
+      "green": 2325,
+      "red": 4725,
+      "nir": null,
+      "swir1": null,
+      "swir2": null
+    }
+  },
+  "alcance_sin_quitar_tendencia_m": {
+    "blue": 675,
+    "green": 1575,
+    "red": 3375,
+    "nir": null,
+    "swir1": null,
+    "swir2": null
+  },
+  "nota": "alcance sin quitar tendencia tomado de M4; None = no alcanza 95 % dentro de 6 km"
+}

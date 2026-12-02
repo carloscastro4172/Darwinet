@@ -1,0 +1,9 @@
+config,clusters_iguales,ruido_igual,N_soil_rock_igual,cobertura_soil_rock_igual,N_vegetation_igual,cobertura_vegetation_igual,N_water_igual,cobertura_water_igual
+oficial,True,True,True,True,True,True,True,True
+leaf mcs5,True,True,True,True,True,True,True,True
+leaf mcs10,True,True,True,True,True,True,True,True
+leaf mcs30,True,True,True,True,True,True,True,True
+eom mcs15,True,True,True,True,True,True,True,True
+eom mcs30,True,True,True,True,True,True,True,True
+eom mcs60,True,True,True,True,True,True,True,True
+eom mcs100,True,True,True,True,True,True,True,True

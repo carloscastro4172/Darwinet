@@ -1,0 +1,13 @@
+{
+  "mapping": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "classes": [
+    "soil_rock",
+    "vegetation",
+    "water"
+  ]
+}

@@ -1,0 +1,6 @@
+grupo,clase_asignada_oficial,n_total,n_soil_rock,n_vegetation,n_water,n_mixto_o_sin_clase,pureza,clase_dominante
+ruido,-,1143,158,747,36,202,0.794,vegetation
+cluster 0,vegetation,16,0,16,0,0,1.0,vegetation
+cluster 1,vegetation,2799,50,2675,0,74,0.982,vegetation
+cluster 2,soil_rock,23,22,0,0,1,1.0,soil_rock
+cluster 3,soil_rock,19,18,0,0,1,1.0,soil_rock

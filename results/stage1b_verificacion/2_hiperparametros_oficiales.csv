@@ -1,0 +1,29 @@
+parametro,valor,origen
+algorithm,best,defecto de hdbscan
+allow_single_cluster,False,defecto de hdbscan
+alpha,1.0,defecto de hdbscan
+approx_min_span_tree,True,defecto de hdbscan
+branch_detection_data,False,defecto de hdbscan
+cluster_selection_epsilon,0.412,fijado o elegido por NSGA-II
+cluster_selection_epsilon_max,inf,defecto de hdbscan
+cluster_selection_method,leaf,fijado o elegido por NSGA-II
+cluster_selection_persistence,0.0,defecto de hdbscan
+core_dist_n_jobs,1,fijado o elegido por NSGA-II
+gen_min_span_tree,True,fijado o elegido por NSGA-II
+leaf_size,40,defecto de hdbscan
+match_reference_implementation,False,defecto de hdbscan
+max_cluster_size,0,defecto de hdbscan
+memory,Memory(location=None),defecto de hdbscan
+metric,euclidean,defecto de hdbscan
+min_cluster_size,15,fijado o elegido por NSGA-II
+min_samples,15,fijado o elegido por NSGA-II
+p,,defecto de hdbscan
+prediction_data,True solo en el ajuste final (False en las evaluaciones NSGA-II),fijado o elegido por NSGA-II
+nsga2_pop_size,24,run_stage1 (--pop)
+nsga2_n_gen,15,run_stage1 (--gens)
+nsga2_seed,0,run_stage1 (--seed)
+min_clusters,3,run_stage1 (--min-clusters)
+espacio_mcs,15-400,discovery.SearchSpace
+espacio_min_samples,1-60 (acotado a min_cluster_size),discovery.SearchSpace
+espacio_eps,0-0.5,discovery.SearchSpace
+muestra_descubrimiento,4000,run_stage1 (--n-discovery)

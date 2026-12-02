@@ -1,0 +1,13 @@
+{
+  "variables": 6,
+  "varianza_acumulada": [
+    0.6357,
+    0.8666,
+    0.9733,
+    0.9887,
+    0.9958,
+    1.0
+  ],
+  "componentes_para_95pct": 3,
+  "nota": "proxy con 6 bandas de un compuesto local; no es el valor para 12 variables"
+}

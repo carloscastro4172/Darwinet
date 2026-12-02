@@ -1,0 +1,2 @@
+muestra,semilla,n_no_dominadas,n_evaluaciones,mcs,ms,eps,metodo,n_clusters,ruido,dbcv_relativo,dbcv_exacto_submuestra_3000,segundos_nsga2
+20000,0,31,321,22,4,0.411,leaf,3,0.0644,0.0079,0.1048,212.6
