@@ -1,15 +1,15 @@
 {
-  "fecha_generacion": "2026-12-02T19:21:20.446556+00:00",
+  "fecha_generacion": "2026-12-02T21:21:04.270028+00:00",
   "archivos": {
     "docs/plans/16-etapa1b-registro.md": {
       "nombre": "docs/plans/16-etapa1b-registro.md",
-      "bytes": 20246,
-      "sha256": "4a09a7073d10df64a826ee64d06ca668d0ca408d1ddfcbb33b2cdc4356328451"
+      "bytes": 25008,
+      "sha256": "587d057cf0fe064999a10a7dbef12ff2e4415105eaee9b7efebc97fe4ed44675"
     },
     "configs/stage1b.yaml": {
       "nombre": "configs/stage1b.yaml",
-      "bytes": 8579,
-      "sha256": "9e8db246f4606123f4a78d62e8331d4f012ff2370cc61c8e89783056996a26f0"
+      "bytes": 9693,
+      "sha256": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89"
     },
     "results/stage1b_registro/particiones_sc.csv": {
       "nombre": "results/stage1b_registro/particiones_sc.csv",
@@ -43,8 +43,8 @@
     },
     "docs/literatura/1b-referencias-metodos.md": {
       "nombre": "docs/literatura/1b-referencias-metodos.md",
-      "bytes": 3680,
-      "sha256": "ca3528ca5facc74e078dc2cde6c6f0af72b4ed8d5d68e6bf00bb787d77e3bc51"
+      "bytes": 3875,
+      "sha256": "573984e317f158a00bc5290dbc6f35949be3ec85bd5926e203b9bfbef85abe23"
     }
   }
 }

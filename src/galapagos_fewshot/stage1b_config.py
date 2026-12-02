@@ -16,7 +16,7 @@ def cargar(ruta="configs/stage1b.yaml"):
 
 def validar(cfg):
     anios = cfg["anios"]
-    campos = ("entrenamiento", "validacion", "prueba_sc_con_esri", "prueba_sc_descriptiva_sin_esri")
+    campos = ("entrenamiento", "validacion", "prueba_sc_con_esri", "prueba_sc_descriptiva_sin_esri", "aplicacion_sin_metricas")
     conjuntos = [set(anios[campo]) for campo in campos]
     if sum(map(len, conjuntos)) != len(set().union(*conjuntos)):
         raise ValueError("Los años de entrenamiento, validación y prueba deben ser disjuntos")

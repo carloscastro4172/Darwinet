@@ -1,0 +1,50 @@
+# Datos (pesados o con licencia): solo se versiona la estructura
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+*.tif
+*.tiff
+*.jp2
+*.nc
+*.zarr/
+
+# Modelos y checkpoints
+results/models/*
+!results/models/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.safetensors
+
+# Entornos y cachés
+.venv/
+venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# Secretos
+.env
+*.netrc
+
+# Material privado: no se publica (paper, notas de IA y planificación)
+paper/
+docs/*
+!docs/plans/
+docs/plans/*
+!docs/plans/16-etapa1b-registro.md
+!docs/literatura/
+docs/literatura/*
+!docs/literatura/1b-referencias-metodos.md
+PROPUESTA.md
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Credenciales OAuth/cuenta de servicio (no subir)
+client_secret*.json

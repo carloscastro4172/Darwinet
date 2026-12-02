@@ -30,9 +30,9 @@ composicion:
   mascara_qa: src/darwinet/exportar_gee.py:mascara_qa   # igual que la etapa 1
   estadistico: mediana
   salida_entero: int16_x10000
-  anios_exportados: [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  anios_exportados: [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]   # DV1; 2026 garúa incompleta
   temporadas:
-    calida: {inicio: "02-01", fin: "05-31"}     # feb–may: decisión D2 (2026-12-01)
+    calida: {inicio: "02-01", fin: "05-31"}     # feb–may: decisiones-datos.md, D2 (2026-12-01)
     garua: {inicio: "06-01", fin: "12-31"}      # jun–dic: ventana de la propuesta original
   min_observaciones_por_pixel_temporada_anio: 3  # por debajo, píxel faltante ese año (sin imputar)
   variables_por_pixel: 12                        # 6 bandas × 2 temporadas
@@ -41,12 +41,13 @@ composicion:
     umbral_elevacion_m: 0                        # tierra = DEM > 0
 
 anios:
-  entrenamiento: [2017, 2018, 2019, 2020, 2022]
+  entrenamiento: [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022]   # DV1
   excluido_entrenamiento_y_pca: [2021]           # solo reporte de cobertura
   validacion: [2023]
   prueba_sc_con_esri: [2024]
   prueba_sc_descriptiva_sin_esri: [2025]
-  isabela_adaptacion: [2017, 2018, 2019, 2020, 2022]
+  aplicacion_sin_metricas: [2026]                # DV1; sin métricas
+  isabela_adaptacion: [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022]   # DV1
   isabela_evaluacion: [2024]
 
 particiones:
@@ -54,7 +55,7 @@ particiones:
   semilla: 0
   franja_primaria_m: 300
   franja_sensibilidad_m: 1500
-  zona_costera_m: 300                            # tierra + franja marina de 300 m (igual que la etapa 1; D5)
+  zona_costera_m: 300                            # tierra + franja marina de 300 m (igual que la etapa 1; decisiones-datos.md, D5)
   sc:
     fracciones: [0.6, 0.2, 0.2]
     grupos: [entrenamiento, validacion, prueba]
@@ -191,6 +192,24 @@ xgboost:
   configuraciones: 36
   criterio_seleccion: perdida_blanda_val_2023
 
+referencia_dynamic_world:                        # DV2 y DV3; referencia complementaria, no sustituye a Esri
+  coleccion: GOOGLE/DYNAMICWORLD/V1
+  disponible_desde: 2015
+  modo: anual                                    # por píxel y año
+  etiqueta: moda_etiquetas_por_escena            # DV3: clase más frecuente entre escenas válidas; sin umbral de probabilidad
+  reduccion_30m: vecino_mas_cercano_en_medicion  # DV3: la mayoría 5/9 queda solo para Esri
+  uso: [san_cristobal_2025]
+  macroclases:                                   # en el orden de las 9 bandas de probabilidad; las nubes no son clase: los píxeles enmascarados no entran en la media
+    water: agua
+    trees: vegetacion
+    grass: vegetacion
+    flooded_vegetation: vegetacion
+    crops: vegetacion
+    shrub_and_scrub: vegetacion
+    built: sin_dato
+    bare: suelo_roca
+    snow_and_ice: sin_dato
+
 techo_esri:
   modelo: mlp
   rejilla: igual_que_mlp
@@ -215,7 +234,7 @@ transferencia:
 evaluacion:
   prueba_unica: true
   sc_prueba: {anios: [2024], referencia: esri_macroclases}
-  sc_2025: {referencia: ninguna, reporte: descriptivo}
+  sc_2025: {referencia: dynamic_world, reporte: descriptivo, nota: "sin Esri (DV2)"}
   isabela_evaluacion: {anios: [2024], referencia: esri_macroclases}
   metricas: [recall_por_clase, f1_por_clase, matriz_confusion, balanced_accuracy, cobertura]
   intervalos: {metodo: bootstrap_por_bloques, remuestreos: 1000, semilla: 0}
