@@ -259,3 +259,12 @@ teacher_dv11:
   semilla_remuestreo_base: 1000
   semilla_nulo_base: 2000
   criterios: {c1_muestras_minimas: 4, c2_ari_minimo: 0.5, c4_clases_minimas: 2, nombrado_pureza: 0.6}
+
+dw_mensual:
+  inicio: "2015-01"
+  fin: "2026-11"
+  coleccion: GOOGLE/DYNAMICWORLD/V1
+  clases: [water, trees, grass, flooded_vegetation, crops, shrub_and_scrub, built, bare, snow_and_ice]
+  escala_m: 10
+  carpeta_drive: DARWINET
+  islas: [san_cristobal, isabela]
