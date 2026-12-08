@@ -1,0 +1,202 @@
+{
+  "seed0_muestra0": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 283,
+    "frente": 68,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed1_muestra0": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 313,
+    "frente": 43,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed2_muestra0": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 307,
+    "frente": 47,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed3_muestra0": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 325,
+    "frente": 82,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed4_muestra0": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 280,
+    "frente": 17,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed0_muestra1": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 330,
+    "frente": 99,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed1_muestra1": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 327,
+    "frente": 98,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed2_muestra1": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 311,
+    "frente": 110,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed3_muestra1": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 310,
+    "frente": 88,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed4_muestra1": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 318,
+    "frente": 47,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed0_muestra2": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 319,
+    "frente": 65,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed1_muestra2": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 328,
+    "frente": 111,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed2_muestra2": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 316,
+    "frente": 109,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed3_muestra2": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 321,
+    "frente": 3,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed4_muestra2": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 292,
+    "frente": 84,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed0_muestra3": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 317,
+    "frente": 46,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed1_muestra3": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 336,
+    "frente": 84,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed2_muestra3": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 295,
+    "frente": 47,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed3_muestra3": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 325,
+    "frente": 119,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed4_muestra3": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 331,
+    "frente": 110,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed0_muestra4": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 288,
+    "frente": 109,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed1_muestra4": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 332,
+    "frente": 55,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed2_muestra4": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 311,
+    "frente": 168,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed3_muestra4": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 333,
+    "frente": 64,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  },
+  "seed4_muestra4": {
+    "hash_config": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89",
+    "generaciones": 16,
+    "evaluaciones": 310,
+    "frente": 126,
+    "longitud_etiquetas": 4000,
+    "dbcv_menos_uno": 0
+  }
+}

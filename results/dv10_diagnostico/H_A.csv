@@ -1,0 +1,2 @@
+a1_estado,a1_fraccion_cola,a1_ratio,a1_ic_ratio,a2_estado,a2_fraccion_sin_bandera,a2_ic,conteos_muestra,conteos_f1,conteos_f2,conteos_colas
+rechazada,0.4683333333333333,1.0397248175521778,"[0.8465069657642632, 1.2830513191197772]",inconclusa,0.5316666666666667,"[0.42774547525432194, 0.6240017056779774]",240000,108120,70,1200

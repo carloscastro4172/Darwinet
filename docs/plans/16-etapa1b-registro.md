@@ -266,6 +266,73 @@ Cada entrada: fecha, valor registrado, valor usado, motivo, quién lo aprobó.
 - Aprobación: opción B, elegida por Carlos Castro (2026-12-02).
 - Medido con DV3 (`results/stage1b_mediciones/G9_dynamic_world_cobertura.csv`): con etiqueta, 100 % (SC 2024), 97,9 % (SC 2025), 99,8 % (Isabela 2024) y 100 % (Isabela 2025) de la tierra. La clase más frecuente entre las etiquetas es "trees" (68 %, 55 %, 33 % y 35 %). Isabela tiene además "bare" (29 %) y "water" (16 % en 2024). La columna `fraccion_sin_escenas` se deriva como 1 − `fraccion_con_etiqueta`: GEE enmascara los píxeles sin escenas y no los cuenta en las sumas.
 
+**DV4 — 2026-12-02 — Decisiones de implementación del teacher, fijadas antes de ejecutar.**
+- Registrado: §4 no fija el teacher que usa la fase 2, ni el detalle de la elección por ARI, la estabilidad, la DBCV con ruido, el tope de `min_samples` ni la forma de la sensibilidad.
+- Usado (lecturas fijadas): (1) teacher de la fase 2 = solución final con mayor mediana de ARI frente a las otras 24; las otras 24 quedan como sensibilidad. (2) ARI de elección frente a todas las soluciones del frente de las otras 24 corridas, mediana. (3) Estabilidad solo sobre la solución elegida de cada corrida; clúster con media Jaccard < 0,6 pasa a ruido; los criterios usan esas etiquetas. (4) DBCV = `hdbscan.validity.validity_index` sobre orden canónico con el ruido incluido, como la referencia −0,03973; no `exact_dbcv`. (5) Sin tope `min_samples ≤ min_cluster_size`; rango [1, 30]. (6) Sensibilidad por 20 permutaciones tal como está registrada. Con orden canónico el valor es idéntico por construcción (diagnóstico paso 4), así que se reporta como determinismo y no como sensibilidad real. (7) Criterio 2 = mediana de los 300 pares de soluciones finales.
+- Motivo: son lecturas necesarias para ejecutar. Ninguna se decide con resultados del teacher.
+- Aprobación: Carlos Castro, 2026-12-02, las siete confirmadas.
+- Estado: aplicado antes de la ejecución del teacher (brief `docs/plans/16-etapa1b-brief-codex-teacher.md`).
+
+**DV5 — 2026-12-02 — DBCV no finita y guardado por corrida.**
+- Registrado: el criterio 1 toma la mediana de la DBCV canónica de las 25 soluciones. El registro no dice qué valor tomar cuando la DBCV no es finita.
+- Motivo: en el primer intento (bloqueado, 2026-12-02), tras el filtro de estabilidad, una solución final quedó con un solo clúster y `hdbscan.validity.validity_index` devolvió un valor no finito. Ningún resultado se guardó, así que no hubo resultados afectados.
+- Usado: una DBCV no finita cuenta como −1, el mínimo de la métrica, en el criterio 1 y en la búsqueda NSGA-II (objetivo F1 = −DBCV = 1). Una solución que colapsa a un clúster no es evidencia de validez. Otras faltas (p. ej., entradas inválidas) siguen siendo error.
+- Guardado y reanudación (sin cambio de valores): cada corrida guarda sus evaluaciones tras cada generación y sus modelos al terminar, y valida su propio conteo. Una corrida completa se reutiliza; una incompleta se repite con la misma semilla usando las evaluaciones guardadas como caché. Esto no cambia el resultado porque la semilla fija la trayectoria.
+- Aprobación: Carlos Castro, 2026-12-02 (opción 1: DBCV no finita = −1 y contar como fallo).
+- Estado: aplicado antes de reejecutar el teacher.
+
+**V-JAC — 2026-12-02 — Verificación de la estabilidad (sin cambio de valores).**
+- Revisado: `filtrar_estabilidad` y el bucle de remuestreo de `src/galapagos_fewshot/teacher_1b.py`. El número de remuestreos sale de `teacher.estabilidad.remuestreos` (100). Una verificación informal mencionó 20; no es el valor de la ejecución.
+- Comprobado contra `results/stage1b_teacher/elegidas.csv`: corrida 0 (3 clústeres, 1 conservado) y corrida 9 (3 clústeres, 2 conservados) coinciden con lo descrito.
+- Conclusión: la implementación sigue el registro. La inestabilidad de 18 de 25 soluciones (un solo clúster tras el filtro) es resultado del procedimiento registrado, no error de código. El criterio 1 sigue en −1.
+- Observación: 5 soluciones sin clústeres dan DBCV 0,0 (finita), no −1. DV5 cubre solo valores no finitos. El veredicto no cambia: la mediana sigue en −1.
+- Estado: registrado como verificación. No es desviación.
+
+**DV8 — 2026-12-02 — Diagnóstico exploratorio de la inestabilidad (no cambia valores).**
+- Qué: cuatro hipótesis sobre las 25 corridas ya ejecutadas: nubosidad (n_obs), PCA frente a las 12 variables, umbral de Jaccard 0,4 y 0,5 frente a 0,6, y remuestreo sin reemplazo frente a con reemplazo.
+- Alcance: solo San Cristóbal (acordado con Carlos Castro, 2026-12-02, para acortar el tiempo). Isabela no entra.
+- Estatus: exploratorio. No cambia el teacher seleccionado, los criterios ni ningún valor del YAML. Sus resultados no se usan para elegir una configuración. Un cambio posterior requiere una versión nueva del registro.
+- Modelos: los 2 000 modelos HDBSCAN de la ejecución (1,9 GB) se borraron el 2026-12-02 por petición de Carlos Castro. Se regeneran con los parámetros y semillas de `elegidas.csv`; cada ajuste tarda unos 0,07 s.
+- Estado: diagnóstico lanzado con brief `docs/plans/16-etapa1b-brief-codex-diagnostico-dv8.md`.
+
+**DV9 — 2026-12-02 — Comparación exploratoria de métodos alternativos (no cambia el teacher).**
+- Qué: cuatro métodos (K-Means, Spectral, DBSCAN y Autoencoder+K-Means) sobre las mismas cinco muestras de 4.000 píxeles de San Cristóbal, con 100 remuestreos con reemplazo y control nulo (columnas de Z permutadas de forma independiente).
+- Estatus: exploratorio y descriptivo. No se elige teacher ni se pasa a fase 2 con ninguno de estos métodos. Una regla de decisión fijada después de ver el fracaso del teacher registrado no es válida. Si un método resulta prometedor, se registra como versión nueva del registro con su regla fijada de antemano, antes de usarlo.
+- Estado: lanzado con brief `docs/plans/16-etapa1b-brief-codex-ensemble-exploratorio.md`.
+
+**DV9b — 2026-12-03 — Paso 1: diagnóstico descriptivo de los métodos de DV9 (no elige ganador, no cambia valores).**
+- Qué: sobre las mismas cinco muestras de DV9 (San Cristóbal), Davies-Bouldin y Calinski-Harabasz sobre las 5 PCA (sin ruido), fracción de ruido, estabilidad y control nulo, más perfiles espectrales por clúster y temporada (NDVI, MNDWI y NDBI con las 12 bandas crudas, y diferencia feb–may frente a jun–dic). Se incluye como referencia HDBSCAN con los 25 parámetros de `elegidas.csv`, con su filtro de estabilidad.
+- Motivo: DBCV por sí sola no compara bien métodos con distinta geometría (favorece la densidad; DB y CH favorecen particiones convexas). Se describen las métricas en paralelo antes de decidir nada.
+- Estatus: exploratorio y descriptivo. No se elige método, teacher ni regla de decisión. Con este diagnóstico se preregistrará DV10 (muestreo de coordenadas fijas por año y criterios de decisión fijados de antemano), antes de calcular nada de DV10.
+- Precondición: lanzar solo cuando Spectral de DV9 esté completo (cinco muestras).
+- Estado: pendiente de lanzamiento; brief `docs/plans/16-etapa1b-brief-codex-paso1-descriptivo.md`.
+
+**DV11 — 2026-12-03 — Teacher alternativo preregistrado: K-Means con k = 3 (el teacher HDBSCAN queda como resultado negativo reportado).**
+- Motivo: el teacher HDBSCAN no cumple el criterio 1 (§4.5; `results/stage1b_teacher/criterios.json`, −1). Se reporta en paralelo (opción 1). DV11 define un teacher candidato con reglas fijadas antes de ejecutar. DV9 y DV9b son exploratorios sobre las semillas 0–4 y no cuentan como evidencia de validez.
+- Datos: la matriz de entrenamiento congelada de §4.1 (5 componentes PCA, 240.000 filas de San Cristóbal, años de entrenamiento de `configs/stage1b.yaml`). Sin cambios de muestreo, estandarización ni PCA. Ni WorldCover, ni Esri, ni DVI, ni MSI entran en la agrupación.
+- Muestras de descubrimiento: 5 muestras estratificadas por bloque de 4.000 filas, semillas **100–104**. Son las únicas semillas nuevas; 0–4 (descubrimiento HDBSCAN y DV9), 999 (muestra común), 200–219 (permutaciones) y 2000+ ya se usaron.
+- Método: K-Means, `n_clusters = 3`, fijado por diseño (3 clases en `configs/base.yaml`, `clases`). **k no se elige por silueta ni por otro criterio de datos** (a diferencia de DV9). `n_init = 10`, `random_state` = semilla de la muestra.
+- Estabilidad: 100 remuestreos con reemplazo por muestra (`default_rng(semilla + 1000)`). Cada remuestreo se reajusta con K-Means k = 3 y se predice la muestra original. La similitud por clúster es el Jaccard máximo con los clústeres de la partición original, como en §4.4 (función `filtrar_estabilidad`). Un clúster se conserva si su media es **≥ 0,6**.
+- Nulo: por muestra, una copia con columnas permutadas de forma independiente (`default_rng(semilla + 2000)`), con el mismo procedimiento.
+- Partición elegida (teacher de fase 2 si valida): la muestra cuyo K-Means tiene mayor ARI mediano frente a las otras cuatro, medido sobre la muestra común de 4.000 filas (semilla 999), con predicción del modelo de cada muestra. Desempate: menor semilla.
+- Nombrado: §5 sin cambios. Un clúster se nombra con la clase WorldCover 2021 si ≥ 60 % de sus píxeles de referencia pertenecen a esa clase, usando solo bloques de entrenamiento de San Cristóbal. La asignación se hace sobre las 240.000 filas con el modelo elegido. Lo demás es "sin nombre k".
+- **Criterios (deciden), fijados antes de ver resultados:**
+  - **C1 (estabilidad):** en al menos **4 de las 5** muestras, los **3** clústeres se conservan (Jaccard medio ≥ 0,6).
+  - **C2 (acuerdo):** ARI mediano entre las 10 parejas de particiones (5 muestras) sobre la muestra común ≥ **0,5**.
+  - **C3 (frente al nulo):** la mediana del Jaccard medio de los clústeres conservados en las muestras reales es **mayor** que la del nulo.
+  - **C4 (nombrado):** al menos **2** clases nombradas (regla de §5). Si no, el resultado se reporta como limitado.
+  - **Veredicto:** "teacher DV11 validado" si C1, C2, C3 y C4 se cumplen; si no, "teacher DV11 no validado; resultados descriptivos".
+- Secundarias (se reportan, no deciden): silueta, Davies-Bouldin, Calinski-Harabasz, pureza por clúster, y reparto de cada clúster por bloques geográficos (para detectar clústeres que sean solo una zona).
+- No se usa DBCV como criterio: DV9b indica que favorece la densidad y K-Means produce particiones convexas.
+- Continuidad: si el veredicto es negativo, la fase 2 continúa con etiqueta "no validada" (§4.6). Quedan reportados el teacher HDBSCAN y el DV11 negativos.
+- Dependencia: DV10 espera revisión de Carlos. Si esa revisión cambia la matriz de entrenamiento (exclusión de píxeles, filtros de bandera), DV11 se reregistra antes de ejecutar.
+- Fuera de alcance: evaluación final, transferencia a Isabela y el punto de control (§10). `configs/stage1b.yaml` solo recibe una sección `teacher_dv11` con los valores de este registro.
+- Literatura: `docs/literatura/estabilidad-clustering-satelite.md` (Consensus, 2026-12-03). No hay método establecido para estabilidad interanual de clústeres de cobertura. El criterio es propio y se declara como tal.
+- Aprobación: Carlos Castro, 2026-12-03, con los valores de este registro sin cambios.
+- Resultado (2026-12-03): C1 cumple (5 de 5), C2 cumple (ARI 0,873), C3 falla (real 0,927; nulo 0,950), C4 falla (1 clase nombrada). Veredicto: teacher DV11 no validado; resultados descriptivos.
+- Nota de hash (DV12): `configs/stage1b.yaml` cambió por la sección `teacher_dv11` de esta versión. El hash registrado (`7c5c14d5…`) corresponde a la versión del commit `6616c85`. El hash actual es `3b6eef8d…`, y se guarda como entrada `configs/stage1b.yaml#DV11` en `results/stage1b_registro/hashes.json`. No hay otros cambios en el archivo.
+- Estado: ejecutado; teacher no validado. Brief: `docs/plans/19-dv11-brief-codex-kmeans.md`. Brief: `docs/plans/19-dv11-brief-codex-kmeans.md`.
+
 **Preparación previa a la ejecución (no son desviaciones):** las correcciones del §13 se resolvieron antes del congelado.
 
 ---

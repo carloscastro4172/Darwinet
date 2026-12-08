@@ -1,0 +1,15 @@
+{
+  "fecha_registro": "2026-12-03T00:57:33.727477+00:00",
+  "archivos": {
+    "docs/plans/17-dv10-registro.md": {
+      "bytes": 8562,
+      "sha256": "7b2c3ca431cd45c11788c95ae0680b04e1fe907e924bd6e048563753abc25c83"
+    },
+    "configs/stage1b.yaml": {
+      "sha256": "7c5c14d5876fb0b2b5fa2d7f51bd9848aefc75af44eea96aeab75d57cd675f89"
+    },
+    "results/stage1b_registro/particiones_sc.csv": {
+      "sha256": "0ac6e8359d9d34db1d75d6c24978ebe8232a7ea5de1bd9de7b6f2468d9f567ce"
+    }
+  }
+}

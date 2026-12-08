@@ -41,13 +41,14 @@ composicion:
     umbral_elevacion_m: 0                        # tierra = DEM > 0
 
 anios:
-  entrenamiento: [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022]   # DV1
+  entrenamiento: [2016, 2017, 2018, 2019, 2020, 2022]   # 2014 sin DW; 2015 sin temporada cálida completa
+  entrenamiento_multianio: [2016, 2017, 2018, 2019, 2020, 2022]
   excluido_entrenamiento_y_pca: [2021]           # solo reporte de cobertura
   validacion: [2023]
   prueba_sc_con_esri: [2024]
   prueba_sc_descriptiva_sin_esri: [2025]
   aplicacion_sin_metricas: [2026]                # DV1; sin métricas
-  isabela_adaptacion: [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2022]   # DV1
+  isabela_adaptacion: [2016, 2017, 2018, 2019, 2020, 2022]   # 2014 sin DW; 2015 sin temporada cálida completa
   isabela_evaluacion: [2024]
 
 particiones:
@@ -71,6 +72,7 @@ particiones:
     isabela: results/stage1b_registro/particiones_isabela.csv
 
 muestreo:
+  maximo_por_modelo: {mlp: null, xgboost: null, knn: 50000}  # límite de entrenamiento por modelo
   px_entrenamiento_por_anio: 30000               # muestreo aleatorio en bloques de entrenamiento
   px_descubrimiento: 4000                        # muestra de HDBSCAN, estratificada por bloque
   semillas_muestra_descubrimiento: [0, 1, 2, 3, 4]
@@ -193,6 +195,7 @@ xgboost:
   criterio_seleccion: perdida_blanda_val_2023
 
 referencia_dynamic_world:                        # DV2 y DV3; referencia complementaria, no sustituye a Esri
+  leyenda: 4                                    # entrenamiento Dynamic World: plan 40 §12
   coleccion: GOOGLE/DYNAMICWORLD/V1
   disponible_desde: 2015
   modo: anual                                    # por píxel y año
@@ -245,3 +248,14 @@ reglas_preregistradas:
   min_clases_nombradas_aprendidas: 2             # sin contar "sin nombre k"; si hay menos, resultado limitado
   etiqueta_si_teacher_no_valido: "teacher no validado; resultados descriptivos"
   permitir_continuar_si_teacher_no_valido: true
+
+teacher_dv11:
+  k: 3
+  semillas_muestra: [100, 101, 102, 103, 104]
+  n_muestra: 4000
+  remuestreos: 100
+  umbral_jaccard: 0.6
+  semilla_comun_ari: 999
+  semilla_remuestreo_base: 1000
+  semilla_nulo_base: 2000
+  criterios: {c1_muestras_minimas: 4, c2_ari_minimo: 0.5, c4_clases_minimas: 2, nombrado_pureza: 0.6}

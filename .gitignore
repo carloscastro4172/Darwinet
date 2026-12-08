@@ -56,3 +56,5 @@ client_secret*.json
 # Registros de instalación y notebook vacío sin uso
 *.log
 notebooks/earth_engine.ipynb
+# Manuscrito privado: no se publica
+Escritura/

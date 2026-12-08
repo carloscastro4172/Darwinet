@@ -1,10 +1,10 @@
 {
-  "fecha_generacion": "2026-12-02T21:21:04.270028+00:00",
+  "fecha_generacion": "2026-12-02T23:52:38.756003+00:00",
   "archivos": {
     "docs/plans/16-etapa1b-registro.md": {
       "nombre": "docs/plans/16-etapa1b-registro.md",
-      "bytes": 25008,
-      "sha256": "587d057cf0fe064999a10a7dbef12ff2e4415105eaee9b7efebc97fe4ed44675"
+      "bytes": 31578,
+      "sha256": "8ee8517412550154e64017b3d994e399bc83361b88fd53dcfd22504e58bc14bd"
     },
     "configs/stage1b.yaml": {
       "nombre": "configs/stage1b.yaml",
@@ -45,6 +45,12 @@
       "nombre": "docs/literatura/1b-referencias-metodos.md",
       "bytes": 3875,
       "sha256": "573984e317f158a00bc5290dbc6f35949be3ec85bd5926e203b9bfbef85abe23"
+    },
+    "configs/stage1b.yaml#DV11": {
+      "nombre": "configs/stage1b.yaml#DV11",
+      "bytes": 10005,
+      "sha256": "3b6eef8da9ce004aebfad9c4b29715dd975f6b245cd0ec045a885c13dc89fdf7",
+      "nota": "Versión con la sección teacher_dv11 (DV11, aprobada 2026-12-03). Única diferencia con la versión registrada: 11 líneas añadidas al final. La entrada original de configs/stage1b.yaml se conserva."
     }
   }
 }

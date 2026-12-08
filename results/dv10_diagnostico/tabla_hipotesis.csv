@@ -1,0 +1,5 @@
+hipotesis,estado,evidencia,limitacion
+H-A1,rechazada,"fracción con bandera 0.4683; cociente 1.0397; IC95% [0.8465069657642632, 1.2830513191197772]",Banderas informativas; no identifican todos los artefactos.
+H-A2,inconclusa,"fracción sin bandera 0.5317; IC95% [0.42774547525432194, 0.6240017056779774]",Ausencia de bandera no demuestra validez física.
+H-B,respaldada,"exactitud equilibrada 0.3764; IC95% [0.3538355528829427, 0.39979517297548955]",Asociación con el año no identifica causa.
+H-C,inconclusa,Los compuestos no contienen sensor por píxel; el año y el sensor están confundidos.,Sin sensor por píxel; sensor y año confundidos.

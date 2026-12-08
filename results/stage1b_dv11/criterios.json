@@ -1,0 +1,22 @@
+{
+  "C1": {
+    "valor": 5,
+    "cumple": true
+  },
+  "C2": {
+    "valor": 0.8730118632250986,
+    "cumple": true
+  },
+  "C3": {
+    "valor": {
+      "real": 0.9266895844026672,
+      "nulo": 0.9497155504790336
+    },
+    "cumple": false
+  },
+  "C4": {
+    "valor": 1,
+    "cumple": false
+  },
+  "veredicto": "teacher DV11 no validado; resultados descriptivos"
+}
