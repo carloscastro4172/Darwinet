@@ -24,6 +24,7 @@ from darwinet.referencias import mapear_clases
 from galapagos_fewshot import NODATA
 
 BANDAS = ('blue', 'green', 'red', 'nir', 'swir1', 'swir2', 'n_obs', 'land', 'f_soil', 'f_veg', 'f_water')
+UMBRAL_B2 = 0.2
 
 
 def crs_aoi(poligono):
@@ -36,6 +37,17 @@ def mascara_qa(qa, radsat):
     if hasattr(qa, 'bitwiseAnd'):
         return qa.bitwiseAnd(31).eq(0).And(radsat.eq(0))
     return ((qa & 31) == 0) & (radsat == 0)
+
+
+def mascara_qa_confianza(qa, radsat):
+    if hasattr(qa, 'bitwiseAnd'):
+        return (mascara_qa(qa, radsat).And(qa.bitwiseAnd(3 << 8).lt(2 << 8))
+                .And(qa.bitwiseAnd(3 << 10).lt(2 << 10)))
+    return mascara_qa(qa, radsat) & ((qa & (3 << 8)) < (2 << 8)) & ((qa & (3 << 10)) < (2 << 10))
+
+
+def compuerta_b2(imagen):
+    return imagen.updateMask(imagen.select('SR_B2').lte(UMBRAL_B2))
 
 
 def construir_imagen(geom, config, crs, transformacion):

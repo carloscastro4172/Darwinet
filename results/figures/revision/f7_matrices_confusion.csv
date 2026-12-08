@@ -1,0 +1,28 @@
+model,true_class,predicted_class,fraction
+mlp,Bare soil and rock,Bare soil and rock,0.9808612440191388
+mlp,Bare soil and rock,Vegetation,0.01674641148325359
+mlp,Bare soil and rock,Water,0.0023923444976076554
+mlp,Vegetation,Bare soil and rock,0.00028074115665356543
+mlp,Vegetation,Vegetation,0.998034811903425
+mlp,Vegetation,Water,0.0016844469399213925
+mlp,Water,Bare soil and rock,0.0033222591362126247
+mlp,Water,Vegetation,0.053156146179401995
+mlp,Water,Water,0.9435215946843853
+knn,Bare soil and rock,Bare soil and rock,0.9521531100478469
+knn,Bare soil and rock,Vegetation,0.028708133971291867
+knn,Bare soil and rock,Water,0.019138755980861243
+knn,Vegetation,Bare soil and rock,0.0005614823133071309
+knn,Vegetation,Vegetation,0.9991577765300393
+knn,Vegetation,Water,0.00028074115665356543
+knn,Water,Bare soil and rock,0.10299003322259136
+knn,Water,Vegetation,0.14285714285714285
+knn,Water,Water,0.7541528239202658
+xgboost,Bare soil and rock,Bare soil and rock,0.9784688995215312
+xgboost,Bare soil and rock,Vegetation,0.009569377990430622
+xgboost,Bare soil and rock,Water,0.011961722488038277
+xgboost,Vegetation,Bare soil and rock,0.0
+xgboost,Vegetation,Vegetation,0.9996490735541831
+xgboost,Vegetation,Water,0.00035092644581695675
+xgboost,Water,Bare soil and rock,0.0033222591362126247
+xgboost,Water,Vegetation,0.10963455149501661
+xgboost,Water,Water,0.8870431893687708

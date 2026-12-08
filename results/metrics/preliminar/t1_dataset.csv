@@ -1,0 +1,10 @@
+Status,Item,Value
+PRELIMINARY 2016–2019,Source,"LANDSAT/LC08/C02/T1_L2, LANDSAT/LC09/C02/T1_L2; GOOGLE/DYNAMICWORLD/V1"
+PRELIMINARY 2016–2019,Resolution,30 m
+PRELIMINARY 2016–2019,Variables,"SR_B2, SR_B3, SR_B4, SR_B5, SR_B6, SR_B7 x Warm and Garúa"
+PRELIMINARY 2016–2019,Classes,"Bare soil and rock, Vegetation, Water"
+PRELIMINARY 2016–2019,Label rule,Same class in both seasons; 5 of 9 subpixels; 3 observations per season; probability >= 0.5
+PRELIMINARY 2016–2019,Train blocks 2016,113
+PRELIMINARY 2016–2019,Train blocks 2017,113
+PRELIMINARY 2016–2019,Train blocks 2018,113
+PRELIMINARY 2016–2019,Train blocks 2019,113

@@ -1,0 +1,370 @@
+{
+  "2016": {
+    "calida_valida": {
+      "water": 8347,
+      "trees": 288843,
+      "grass": 4994,
+      "flooded_vegetation": 616,
+      "crops": 8121,
+      "shrub_and_scrub": 4067,
+      "built": 21700,
+      "bare": 29798,
+      "snow_and_ice": 778
+    },
+    "garua_valida": {
+      "water": 24801,
+      "trees": 760472,
+      "grass": 2379,
+      "flooded_vegetation": 2897,
+      "crops": 130646,
+      "shrub_and_scrub": 18424,
+      "built": 36360,
+      "bare": 88142,
+      "snow_and_ice": 3657
+    },
+    "ambas_validas": {
+      "water": 6889,
+      "trees": 171248,
+      "grass": 109,
+      "flooded_vegetation": 374,
+      "crops": 4244,
+      "shrub_and_scrub": 379,
+      "built": 20542,
+      "bare": 26997,
+      "snow_and_ice": 431
+    },
+    "acuerdo_conservado": {
+      "water": 6456,
+      "trees": 170729,
+      "grass": 82,
+      "flooded_vegetation": 374,
+      "crops": 4026,
+      "shrub_and_scrub": 367,
+      "built": 20426,
+      "bare": 26506,
+      "snow_and_ice": 180
+    }
+  },
+  "2017": {
+    "calida_valida": {
+      "water": 10382,
+      "trees": 553507,
+      "grass": 23913,
+      "flooded_vegetation": 550,
+      "crops": 7884,
+      "shrub_and_scrub": 1808,
+      "built": 18525,
+      "bare": 1472,
+      "snow_and_ice": 5686
+    },
+    "garua_valida": {
+      "water": 12004,
+      "trees": 210245,
+      "grass": 221,
+      "flooded_vegetation": 1473,
+      "crops": 32949,
+      "shrub_and_scrub": 4506,
+      "built": 21608,
+      "bare": 40241,
+      "snow_and_ice": 1924
+    },
+    "ambas_validas": {
+      "water": 4713,
+      "trees": 18553,
+      "grass": 1565,
+      "flooded_vegetation": 343,
+      "crops": 2194,
+      "shrub_and_scrub": 259,
+      "built": 13239,
+      "bare": 809,
+      "snow_and_ice": 208
+    },
+    "acuerdo_conservado": {
+      "water": 4429,
+      "trees": 10584,
+      "grass": 1,
+      "flooded_vegetation": 342,
+      "crops": 2171,
+      "shrub_and_scrub": 255,
+      "built": 13226,
+      "bare": 809,
+      "snow_and_ice": 65
+    }
+  },
+  "2018": {
+    "calida_valida": {
+      "water": 25771,
+      "trees": 1794843,
+      "grass": 42383,
+      "flooded_vegetation": 3770,
+      "crops": 113433,
+      "shrub_and_scrub": 35930,
+      "built": 27846,
+      "bare": 53241,
+      "snow_and_ice": 10433
+    },
+    "garua_valida": {
+      "water": 21769,
+      "trees": 474916,
+      "grass": 14687,
+      "flooded_vegetation": 2719,
+      "crops": 138246,
+      "shrub_and_scrub": 3336,
+      "built": 33604,
+      "bare": 132543,
+      "snow_and_ice": 3706
+    },
+    "ambas_validas": {
+      "water": 13825,
+      "trees": 436593,
+      "grass": 8785,
+      "flooded_vegetation": 1410,
+      "crops": 57467,
+      "shrub_and_scrub": 2805,
+      "built": 21943,
+      "bare": 35404,
+      "snow_and_ice": 1323
+    },
+    "acuerdo_conservado": {
+      "water": 12376,
+      "trees": 367895,
+      "grass": 8351,
+      "flooded_vegetation": 1298,
+      "crops": 56516,
+      "shrub_and_scrub": 1262,
+      "built": 21178,
+      "bare": 33175,
+      "snow_and_ice": 747
+    }
+  },
+  "2019": {
+    "calida_valida": {
+      "water": 29655,
+      "trees": 1858118,
+      "grass": 96325,
+      "flooded_vegetation": 8304,
+      "crops": 248637,
+      "shrub_and_scrub": 37995,
+      "built": 34337,
+      "bare": 58057,
+      "snow_and_ice": 3490
+    },
+    "garua_valida": {
+      "water": 21664,
+      "trees": 1089384,
+      "grass": 14645,
+      "flooded_vegetation": 2513,
+      "crops": 56059,
+      "shrub_and_scrub": 11118,
+      "built": 31965,
+      "bare": 72796,
+      "snow_and_ice": 5235
+    },
+    "ambas_validas": {
+      "water": 15849,
+      "trees": 937907,
+      "grass": 9130,
+      "flooded_vegetation": 1985,
+      "crops": 58835,
+      "shrub_and_scrub": 3648,
+      "built": 28024,
+      "bare": 38520,
+      "snow_and_ice": 745
+    },
+    "acuerdo_conservado": {
+      "water": 14477,
+      "trees": 918566,
+      "grass": 5208,
+      "flooded_vegetation": 1960,
+      "crops": 48059,
+      "shrub_and_scrub": 2861,
+      "built": 27381,
+      "bare": 38437,
+      "snow_and_ice": 188
+    }
+  },
+  "2020": {
+    "calida_valida": {
+      "water": 24097,
+      "trees": 1900344,
+      "grass": 52511,
+      "flooded_vegetation": 4620,
+      "crops": 174575,
+      "shrub_and_scrub": 36716,
+      "built": 32370,
+      "bare": 57184,
+      "snow_and_ice": 3323
+    },
+    "garua_valida": {
+      "water": 18345,
+      "trees": 1012705,
+      "grass": 4890,
+      "flooded_vegetation": 6141,
+      "crops": 159200,
+      "shrub_and_scrub": 13640,
+      "built": 33581,
+      "bare": 52443,
+      "snow_and_ice": 3949
+    },
+    "ambas_validas": {
+      "water": 17717,
+      "trees": 861924,
+      "grass": 4448,
+      "flooded_vegetation": 2880,
+      "crops": 94213,
+      "shrub_and_scrub": 5506,
+      "built": 27247,
+      "bare": 41531,
+      "snow_and_ice": 945
+    },
+    "acuerdo_conservado": {
+      "water": 16109,
+      "trees": 859015,
+      "grass": 2443,
+      "flooded_vegetation": 2858,
+      "crops": 94024,
+      "shrub_and_scrub": 5268,
+      "built": 26828,
+      "bare": 41446,
+      "snow_and_ice": 611
+    }
+  },
+  "2021": {
+    "calida_valida": {
+      "water": 25100,
+      "trees": 1004641,
+      "grass": 26037,
+      "flooded_vegetation": 2483,
+      "crops": 46805,
+      "shrub_and_scrub": 7457,
+      "built": 21867,
+      "bare": 48567,
+      "snow_and_ice": 6580
+    },
+    "garua_valida": {
+      "water": 13316,
+      "trees": 732626,
+      "grass": 4805,
+      "flooded_vegetation": 1819,
+      "crops": 14249,
+      "shrub_and_scrub": 7285,
+      "built": 30163,
+      "bare": 42673,
+      "snow_and_ice": 12527
+    },
+    "ambas_validas": {
+      "water": 13155,
+      "trees": 308578,
+      "grass": 3829,
+      "flooded_vegetation": 1036,
+      "crops": 23033,
+      "shrub_and_scrub": 636,
+      "built": 18465,
+      "bare": 22439,
+      "snow_and_ice": 1247
+    },
+    "acuerdo_conservado": {
+      "water": 11879,
+      "trees": 295689,
+      "grass": 2554,
+      "flooded_vegetation": 1029,
+      "crops": 4344,
+      "shrub_and_scrub": 361,
+      "built": 18055,
+      "bare": 22434,
+      "snow_and_ice": 297
+    }
+  },
+  "2022": {
+    "calida_valida": {
+      "water": 24534,
+      "trees": 1597527,
+      "grass": 20684,
+      "flooded_vegetation": 5518,
+      "crops": 183139,
+      "shrub_and_scrub": 7594,
+      "built": 38440,
+      "bare": 60781,
+      "snow_and_ice": 4862
+    },
+    "garua_valida": {
+      "water": 29421,
+      "trees": 434542,
+      "grass": 28387,
+      "flooded_vegetation": 3157,
+      "crops": 141219,
+      "shrub_and_scrub": 1639,
+      "built": 24988,
+      "bare": 186550,
+      "snow_and_ice": 5085
+    },
+    "ambas_validas": {
+      "water": 16450,
+      "trees": 454040,
+      "grass": 9137,
+      "flooded_vegetation": 1760,
+      "crops": 80746,
+      "shrub_and_scrub": 1072,
+      "built": 24102,
+      "bare": 44476,
+      "snow_and_ice": 2302
+    },
+    "acuerdo_conservado": {
+      "water": 15751,
+      "trees": 393614,
+      "grass": 8164,
+      "flooded_vegetation": 1647,
+      "crops": 75567,
+      "shrub_and_scrub": 456,
+      "built": 23582,
+      "bare": 43566,
+      "snow_and_ice": 313
+    }
+  },
+  "2023": {
+    "calida_valida": {
+      "water": 31700,
+      "trees": 2165969,
+      "grass": 64854,
+      "flooded_vegetation": 5514,
+      "crops": 211225,
+      "shrub_and_scrub": 25998,
+      "built": 19618,
+      "bare": 46597,
+      "snow_and_ice": 5495
+    },
+    "garua_valida": {
+      "water": 21599,
+      "trees": 1179490,
+      "grass": 2317,
+      "flooded_vegetation": 6086,
+      "crops": 60465,
+      "shrub_and_scrub": 29821,
+      "built": 30851,
+      "bare": 176071,
+      "snow_and_ice": 3258
+    },
+    "ambas_validas": {
+      "water": 20491,
+      "trees": 824659,
+      "grass": 2959,
+      "flooded_vegetation": 2497,
+      "crops": 70114,
+      "shrub_and_scrub": 4683,
+      "built": 16518,
+      "bare": 42703,
+      "snow_and_ice": 1043
+    },
+    "acuerdo_conservado": {
+      "water": 17372,
+      "trees": 739120,
+      "grass": 399,
+      "flooded_vegetation": 2341,
+      "crops": 34624,
+      "shrub_and_scrub": 4144,
+      "built": 16261,
+      "bare": 42436,
+      "snow_and_ice": 37
+    }
+  }
+}

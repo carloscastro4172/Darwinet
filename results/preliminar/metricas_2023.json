@@ -1,0 +1,395 @@
+{
+  "mlp": {
+    "auc_macro": 0.9991869255984117,
+    "auc_causa": null,
+    "balanced_accuracy": 0.974139216868983,
+    "por_clase": {
+      "1": {
+        "precision": 0.9879518072289156,
+        "recall": 0.9808612440191388,
+        "f1": 0.9843937575030012,
+        "soporte": 418,
+        "causa": null
+      },
+      "2": {
+        "precision": 0.9983851716632732,
+        "recall": 0.998034811903425,
+        "f1": 0.9982099610403286,
+        "soporte": 14248,
+        "causa": null
+      },
+      "3": {
+        "precision": 0.919093851132686,
+        "recall": 0.9435215946843853,
+        "f1": 0.9311475409836065,
+        "soporte": 301,
+        "causa": null
+      }
+    },
+    "f1_macro": 0.9712504198423121,
+    "kappa": 0.9618818927854443,
+    "recall_por_clase": [
+      0.9808612440191388,
+      0.998034811903425,
+      0.9435215946843853
+    ],
+    "matriz_confusion": [
+      [
+        410,
+        7,
+        1
+      ],
+      [
+        4,
+        14220,
+        24
+      ],
+      [
+        1,
+        16,
+        284
+      ]
+    ],
+    "log_loss": 0.011440479743692061,
+    "intervalos_95": {
+      "f1_macro": [
+        0.6401710461907097,
+        0.9846472649655931
+      ],
+      "kappa": [
+        0.8688498721391767,
+        0.9885415960438074
+      ],
+      "balanced_accuracy": [
+        0.7660830892682005,
+        0.9925810036572001
+      ],
+      "auc_macro": [
+        0.9931815381289791,
+        0.9998747270805928
+      ],
+      "por_clase": {
+        "1": {
+          "precision": [
+            0.26583333333333337,
+            1.0
+          ],
+          "recall": [
+            0.36363636363636365,
+            1.0
+          ],
+          "f1": [
+            0.3333333333333333,
+            0.9987670050157359
+          ],
+          "remuestreos_validos": 959
+        },
+        "2": {
+          "precision": [
+            0.9952831830311816,
+            0.9997449716160561
+          ],
+          "recall": [
+            0.9944493079929982,
+            0.999755814831959
+          ],
+          "f1": [
+            0.9958348900437122,
+            0.999344768841087
+          ],
+          "remuestreos_validos": 1000
+        },
+        "3": {
+          "precision": [
+            0.807964609053498,
+            0.9838229294165646
+          ],
+          "recall": [
+            0.8955145678791671,
+            0.9957537875651958
+          ],
+          "f1": [
+            0.8700093364869912,
+            0.9686929930312564
+          ],
+          "remuestreos_validos": 1000
+        }
+      }
+    },
+    "accuracy": 0.9964588761942941,
+    "inferencia_ms_millon": 1076.4588774530673,
+    "tamano_modelo_bytes": 46126,
+    "memoria_pico_mb": 1443.3046875,
+    "tiempo_entrenamiento_s": 4.737291305005783,
+    "memoria_metodo": "Pico acumulado RSS del proceso hasta terminar el entrenamiento, sin memoria GPU",
+    "inferencia_metodo": "Tiempo de predicción de los bloques de 2023, extrapolado a un millón de píxeles",
+    "tamano_metodo": "Bytes de pickle del modelo; MLP incluye el normalizador",
+    "bootstrap": {
+      "metodo": "bootstrap_por_bloques",
+      "remuestreos": 1000,
+      "semilla": 0
+    }
+  },
+  "knn": {
+    "auc_macro": 0.994387745497331,
+    "auc_causa": null,
+    "balanced_accuracy": 0.9018212368327173,
+    "por_clase": {
+      "1": {
+        "precision": 0.9107551487414187,
+        "recall": 0.9521531100478469,
+        "f1": 0.9309941520467836,
+        "soporte": 418,
+        "causa": null
+      },
+      "2": {
+        "precision": 0.99615142397313,
+        "recall": 0.9991577765300393,
+        "f1": 0.9976523354006798,
+        "soporte": 14248,
+        "causa": null
+      },
+      "3": {
+        "precision": 0.9497907949790795,
+        "recall": 0.7541528239202658,
+        "f1": 0.8407407407407408,
+        "soporte": 301,
+        "causa": null
+      }
+    },
+    "f1_macro": 0.9231290760627348,
+    "kappa": 0.9212197286009416,
+    "recall_por_clase": [
+      0.9521531100478469,
+      0.9991577765300393,
+      0.7541528239202658
+    ],
+    "matriz_confusion": [
+      [
+        398,
+        12,
+        8
+      ],
+      [
+        8,
+        14236,
+        4
+      ],
+      [
+        31,
+        43,
+        227
+      ]
+    ],
+    "log_loss": 0.03170317734609518,
+    "intervalos_95": {
+      "f1_macro": [
+        0.5945533878806342,
+        0.9522579410887003
+      ],
+      "kappa": [
+        0.7723282923792408,
+        0.9693534183631396
+      ],
+      "balanced_accuracy": [
+        0.5580626177630741,
+        0.9392919724538203
+      ],
+      "auc_macro": [
+        0.9867711341873873,
+        0.9992762479904977
+      ],
+      "por_clase": {
+        "1": {
+          "precision": [
+            0.0,
+            0.9827160493827161
+          ],
+          "recall": [
+            0.0,
+            0.9851485148514851
+          ],
+          "f1": [
+            0.0,
+            0.9797023578801174
+          ],
+          "remuestreos_validos": 959
+        },
+        "2": {
+          "precision": [
+            0.9901501192778899,
+            0.9986708077240736
+          ],
+          "recall": [
+            0.9973682771672524,
+            1.0
+          ],
+          "f1": [
+            0.9942036562359763,
+            0.9991125675229289
+          ],
+          "remuestreos_validos": 1000
+        },
+        "3": {
+          "precision": [
+            0.8701157538114059,
+            0.9880023809523809
+          ],
+          "recall": [
+            0.649990157480315,
+            0.8713838427284688
+          ],
+          "f1": [
+            0.759139314132503,
+            0.9087576563177064
+          ],
+          "remuestreos_validos": 1000
+        }
+      }
+    },
+    "accuracy": 0.9929177523885883,
+    "inferencia_ms_millon": 90020.6325237734,
+    "tamano_modelo_bytes": 8460500,
+    "memoria_pico_mb": 1445.0546875,
+    "tiempo_entrenamiento_s": 0.04537021499709226,
+    "memoria_metodo": "Pico acumulado RSS del proceso hasta terminar el entrenamiento, sin memoria GPU",
+    "inferencia_metodo": "Tiempo de predicción de los bloques de 2023, extrapolado a un millón de píxeles",
+    "tamano_metodo": "Bytes de pickle del modelo; MLP incluye el normalizador",
+    "bootstrap": {
+      "metodo": "bootstrap_por_bloques",
+      "remuestreos": 1000,
+      "semilla": 0
+    }
+  },
+  "xgboost": {
+    "auc_macro": 0.9992253367679863,
+    "auc_causa": null,
+    "balanced_accuracy": 0.9550537208148283,
+    "por_clase": {
+      "1": {
+        "precision": 0.9975609756097561,
+        "recall": 0.9784688995215312,
+        "f1": 0.9879227053140096,
+        "soporte": 418,
+        "causa": null
+      },
+      "2": {
+        "precision": 0.9974089635854342,
+        "recall": 0.9996490735541831,
+        "f1": 0.9985277621985418,
+        "soporte": 14248,
+        "causa": null
+      },
+      "3": {
+        "precision": 0.9638989169675091,
+        "recall": 0.8870431893687708,
+        "f1": 0.9238754325259516,
+        "soporte": 301,
+        "causa": null
+      }
+    },
+    "f1_macro": 0.9701086333461677,
+    "kappa": 0.9646011420016426,
+    "recall_por_clase": [
+      0.9784688995215312,
+      0.9996490735541831,
+      0.8870431893687708
+    ],
+    "matriz_confusion": [
+      [
+        409,
+        4,
+        5
+      ],
+      [
+        0,
+        14243,
+        5
+      ],
+      [
+        1,
+        33,
+        267
+      ]
+    ],
+    "log_loss": 0.010229652587216306,
+    "intervalos_95": {
+      "f1_macro": [
+        0.6453769586241054,
+        0.9806399091379898
+      ],
+      "kappa": [
+        0.8961324038599784,
+        0.9859842492817412
+      ],
+      "balanced_accuracy": [
+        0.82859510472468,
+        0.9756057296108153
+      ],
+      "auc_macro": [
+        0.9980789984989359,
+        0.9998140352803865
+      ],
+      "por_clase": {
+        "1": {
+          "precision": [
+            0.6666666666666666,
+            1.0
+          ],
+          "recall": [
+            0.6363636363636364,
+            0.9900990099009901
+          ],
+          "f1": [
+            0.6666666666666666,
+            0.9950248756218906
+          ],
+          "remuestreos_validos": 959
+        },
+        "2": {
+          "precision": [
+            0.9933803249328561,
+            0.9991944210815834
+          ],
+          "recall": [
+            0.9988575337228893,
+            1.0
+          ],
+          "f1": [
+            0.996288983131974,
+            0.9995171421839181
+          ],
+          "remuestreos_validos": 1000
+        },
+        "3": {
+          "precision": [
+            0.9047069597069597,
+            0.9947233023191224
+          ],
+          "recall": [
+            0.8211189882032668,
+            0.9487277353689567
+          ],
+          "f1": [
+            0.8803049084835753,
+            0.9651162790697675
+          ],
+          "remuestreos_validos": 1000
+        }
+      }
+    },
+    "accuracy": 0.9967929444778513,
+    "inferencia_ms_millon": 1261.6177598886745,
+    "tamano_modelo_bytes": 959241,
+    "memoria_pico_mb": 1445.0546875,
+    "tiempo_entrenamiento_s": 0.6174502829962876,
+    "memoria_metodo": "Pico acumulado RSS del proceso hasta terminar el entrenamiento, sin memoria GPU",
+    "inferencia_metodo": "Tiempo de predicción de los bloques de 2023, extrapolado a un millón de píxeles",
+    "tamano_metodo": "Bytes de pickle del modelo; MLP incluye el normalizador",
+    "bootstrap": {
+      "metodo": "bootstrap_por_bloques",
+      "remuestreos": 1000,
+      "semilla": 0
+    }
+  }
+}

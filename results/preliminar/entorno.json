@@ -1,0 +1,13 @@
+{
+  "python": "3.11.18",
+  "torch": "2.15.0",
+  "scikit-learn": "1.9.1",
+  "xgboost": "3.2.0",
+  "imbalanced-learn": "0.14.1",
+  "SciencePlots": "2.2.2",
+  "cpu": "x86_64",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "ram_bytes": 15935488000,
+  "semilla": 0,
+  "fecha": "2026-12-03T13:59:29.110120+00:00"
+}

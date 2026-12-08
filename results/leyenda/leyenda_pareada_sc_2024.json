@@ -1,0 +1,48 @@
+{
+  "2024": {
+    "calida_valida": {
+      "water": 23301,
+      "trees": 2619179,
+      "grass": 39015,
+      "flooded_vegetation": 5513,
+      "crops": 63089,
+      "shrub_and_scrub": 15849,
+      "built": 34937,
+      "bare": 30897,
+      "snow_and_ice": 2167
+    },
+    "garua_valida": {
+      "water": 17187,
+      "trees": 1313069,
+      "grass": 783,
+      "flooded_vegetation": 6487,
+      "crops": 105056,
+      "shrub_and_scrub": 28385,
+      "built": 39920,
+      "bare": 59681,
+      "snow_and_ice": 4084
+    },
+    "ambas_validas": {
+      "water": 15789,
+      "trees": 1065477,
+      "grass": 1317,
+      "flooded_vegetation": 2467,
+      "crops": 28301,
+      "shrub_and_scrub": 3403,
+      "built": 31394,
+      "bare": 28400,
+      "snow_and_ice": 469
+    },
+    "acuerdo_conservado": {
+      "water": 14873,
+      "trees": 1041536,
+      "grass": 150,
+      "flooded_vegetation": 2435,
+      "crops": 27173,
+      "shrub_and_scrub": 3132,
+      "built": 30999,
+      "bare": 28379,
+      "snow_and_ice": 118
+    }
+  }
+}
