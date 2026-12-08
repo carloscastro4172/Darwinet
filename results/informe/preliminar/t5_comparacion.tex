@@ -1,0 +1,12 @@
+\begin{table}
+\caption{PRELIMINARY 2016–2019}
+\begin{tabular}{lllllllllllll}
+\toprule
+Status & Model & Accuracy & Macro F1 & Log loss & Inference (ms / million pixels) & Model size (bytes) & F1 Bare soil and rock & F1 Bare soil and rock 95 percent CI & F1 Vegetation & F1 Vegetation 95 percent CI & F1 Water & F1 Water 95 percent CI \\
+\midrule
+PRELIMINARY 2016–2019 & MLP & 0.996 & \textbf{0.971} & 0.0114 & \textbf{1.08e+03} & \textbf{4.61e+04} & 0.984 & [0.333, 0.999] & 0.998 & [0.996, 0.999] & \textbf{0.931} & [0.870, 0.969] \\
+PRELIMINARY 2016–2019 & KNN & 0.993 & 0.923 & 0.0317 & 9e+04 & 8.46e+06 & 0.931 & [0.000, 0.980] & 0.998 & [0.994, 0.999] & 0.841 & [0.759, 0.909] \\
+PRELIMINARY 2016–2019 & XGBOOST & \textbf{0.997} & 0.97 & \textbf{0.0102} & 1.26e+03 & 9.59e+05 & \textbf{0.988} & [0.667, 0.995] & \textbf{0.999} & [0.996, 1.000] & 0.924 & [0.880, 0.965] \\
+\bottomrule
+\end{tabular}
+\end{table}
