@@ -45,8 +45,7 @@ def imagen_conteos(coleccion, anio, clases):
     return ee.Image.cat(bandas)
 
 
-def lanzar_tarea(isla, anio, cfg):
-    ajuste = cfg['dw_mensual']
+def region_isla(isla, cfg):
     ruta = RAIZ / cfg['islas']['aoi'][isla]
     with ruta.open(encoding='utf-8') as archivo:
         contenido = json.load(archivo)
@@ -56,7 +55,12 @@ def lanzar_tarea(isla, anio, cfg):
         geometria = mapping(unary_union([shape(f['geometry']) for f in contenido['features']]))
     else:
         geometria = contenido['geometry'] if contenido['type'] == 'Feature' else contenido
-    region = ee.Geometry(geometria)
+    return ee.Geometry(geometria)
+
+
+def lanzar_tarea(isla, anio, cfg):
+    ajuste = cfg['dw_mensual']
+    region = region_isla(isla, cfg)
     coleccion = ee.ImageCollection(ajuste['coleccion']).filterBounds(region)
     nombre = f'dw_mensual_{isla}_{anio}'
     return ee.batch.Export.image.toDrive(image=imagen_conteos(coleccion, anio, ajuste['clases']),

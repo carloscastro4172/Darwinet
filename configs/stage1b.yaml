@@ -16,12 +16,15 @@ islas:
   crs:
     san_cristobal: EPSG:32716
     isabela: EPSG:32715
+    fernandina: EPSG:32715
   aoi:
     san_cristobal: data/reference/aoi_san_cristobal.geojson
     isabela: data/reference/aoi_isabela.geojson
+    fernandina: data/reference/aoi_fernandina.geojson
   area_aoi_km2_medida:        # medida en el EPSG de la isla
     san_cristobal: 556.7
     isabela: 4708.0
+    fernandina: 645.1
 
 composicion:
   sensores: [LANDSAT/LC08/C02/T1_L2, LANDSAT/LC09/C02/T1_L2]
@@ -267,4 +270,4 @@ dw_mensual:
   clases: [water, trees, grass, flooded_vegetation, crops, shrub_and_scrub, built, bare, snow_and_ice]
   escala_m: 10
   carpeta_drive: DARWINET
-  islas: [san_cristobal, isabela]
+  islas: [san_cristobal, isabela, fernandina]

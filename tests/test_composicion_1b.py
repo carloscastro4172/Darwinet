@@ -40,7 +40,7 @@ def test_rejilla():
 def test_plan(cfg):
     entradas = modulo.plan(cfg)
     anios = cfg['composicion']['anios_exportados']
-    assert len(entradas) == len(set(entradas)) == len(anios) * 2 * 2
+    assert len(entradas) == len(set(entradas)) == len(anios) * len(cfg['islas']['crs']) * len(cfg['composicion']['temporadas'])
     assert {entrada[1] for entrada in entradas} == set(anios)
 
 
@@ -50,7 +50,7 @@ def test_sin_ejecutar_no_inicializa(cfg, monkeypatch, capsys):
     monkeypatch.setattr(modulo.ee, 'Initialize', prohibido)
     monkeypatch.setattr(sys, 'argv', ['composicion_1b'])
     modulo.main()
-    assert len(capsys.readouterr().out.strip().splitlines()) == len(cfg['composicion']['anios_exportados']) * 2 * 2
+    assert len(capsys.readouterr().out.strip().splitlines()) == len(cfg['composicion']['anios_exportados']) * len(cfg['islas']['crs']) * len(cfg['composicion']['temporadas'])
 
 
 def test_exportacion_sintetica(tmp_path, cfg, monkeypatch):

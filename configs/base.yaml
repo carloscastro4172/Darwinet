@@ -38,6 +38,9 @@ referencias:
       semilla: [-90.96, -0.95]
       bbox: [-91.6, -1.06, -90.78, 0.17]   # bbox del AOI aprobado (data/reference/aoi_isabela.geojson)
       area_esperada_km2: 4600
+    fernandina:
+      semilla: [-91.546, -0.370]   # La Cumbre (caldera, ~1476 m); verificar que cae en tierra
+      area_esperada_km2: 642        # cifra de referencia citada para la isla; solo comprobación de orden de magnitud
   tolerancia_simplificacion_m: 30
   worldcover:
     coleccion: esa-worldcover
