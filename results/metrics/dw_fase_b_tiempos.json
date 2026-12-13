@@ -1,0 +1,10 @@
+{
+  "version": "v2",
+  "corridas_estudiante": 20,
+  "segundos_entrenamiento_estudiante": 53.14048631199694,
+  "corridas_sensibilidad": 42,
+  "segundos_entrenamiento_sensibilidad": 53.61696710600518,
+  "nota": "Suma de tiempos de entrenamiento; excluye lectura, inferencia y adaptación.",
+  "segundos_metricas_isabela": 61.78609286399296,
+  "segundos_metricas_fernandina": 12.404364538015216
+}

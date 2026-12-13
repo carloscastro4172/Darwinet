@@ -1,0 +1,5 @@
+{
+  "escenario_seleccionado": "few_shot_100_3",
+  "fuente": "results/metrics/dw_transferencia_fernandina_few_shot_100_3.json",
+  "seleccion": "máximo F1 en evaluación; selección descriptiva optimista"
+}

@@ -1,0 +1,18 @@
+{
+  "segundos": 0.7657314159951056,
+  "dispositivo": "cpu",
+  "hash": "81f9b67e8dc73b6c924155da49d6aef1e1fa2bd16dee4172927976ae1abaf239",
+  "anios_entrenamiento": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022
+  ],
+  "anios_validacion": [
+    2023
+  ],
+  "muestras_entrenamiento": 24176,
+  "muestras_validacion": 6946
+}

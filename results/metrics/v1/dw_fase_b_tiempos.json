@@ -1,0 +1,11 @@
+{
+  "corridas_estudiante": 20,
+  "segundos_entrenamiento_estudiante": 63.04413551599282,
+  "corridas_sensibilidad": 42,
+  "segundos_entrenamiento_sensibilidad": 27.73338862798846,
+  "nota": "Suma de tiempos de entrenamiento; no incluye lectura, inferencia ni adaptación.",
+  "pixeles_comunes_isabela": 1107635,
+  "segundos_metricas_isabela": 71.29524986798788,
+  "pixeles_comunes_fernandina": 203483,
+  "segundos_metricas_fernandina": 14.476188929991622
+}

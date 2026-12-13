@@ -1,0 +1,128 @@
+{
+  "auc_macro": 0.5004667095675588,
+  "auc_causa": null,
+  "balanced_accuracy": 0.33426443202979517,
+  "por_clase": {
+    "1": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "soporte": 143293,
+      "causa": null
+    },
+    "2": {
+      "precision": 0.2940407505332167,
+      "recall": 1.0,
+      "f1": 0.4544536181137349,
+      "soporte": 59832,
+      "causa": null
+    },
+    "3": {
+      "precision": 1.0,
+      "recall": 0.002793296089385475,
+      "f1": 0.005571030640668524,
+      "soporte": 358,
+      "causa": null
+    }
+  },
+  "f1_macro": 0.15334154958480115,
+  "kappa": 8.995950709800304e-06,
+  "recall_por_clase": [
+    0.0,
+    1.0,
+    0.002793296089385475
+  ],
+  "matriz_confusion": [
+    [
+      0,
+      143293,
+      0
+    ],
+    [
+      0,
+      59832,
+      0
+    ],
+    [
+      0,
+      357,
+      1
+    ]
+  ],
+  "intervalos_95": {
+    "f1_macro": [
+      0.10802525510802949,
+      0.1911337624474109
+    ],
+    "kappa": [
+      0.0,
+      2.920544611692639e-05
+    ],
+    "recall_por_clase": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.01123722322266467
+      ]
+    ],
+    "f1_por_clase": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.3194520139612564,
+        0.5670751951173005
+      ],
+      [
+        0.0,
+        0.02222470238095238
+      ]
+    ],
+    "remuestreos_sin_pixeles": 0,
+    "remuestreos_kappa_definida": 1000
+  },
+  "bootstrap": {
+    "remuestreos": 1000,
+    "semilla": 0,
+    "n_bloques": 73
+  },
+  "hash": "86804f699e5c0fa885c9284ac9878d4c006a1a30a1881f0b65a17ef925663b9e",
+  "tau": 0.5,
+  "semilla": 2,
+  "isla": "fernandina",
+  "cobertura_entrenamiento": 0.1343111111111111,
+  "n_entrenamiento": 24176,
+  "n_validacion": 6946,
+  "entrenamiento": {
+    "validacion": [
+      0.48719722573159235,
+      0.5179939245305829,
+      0.6168934970090137,
+      0.6305633248220148,
+      0.6235245683506934,
+      0.6093374210992534,
+      0.5876404597235454,
+      0.5922807135500964,
+      0.597120946812211
+    ],
+    "segundos": 0.28396768500533653,
+    "dispositivo": "cpu"
+  },
+  "estratos": {
+    "bajo": null,
+    "alto": {
+      "n": 203483,
+      "f1_macro": 0.15334154958480115,
+      "cobertura_dw_crudo": 1.0,
+      "cobertura_estudiante": 1.0
+    }
+  }
+}

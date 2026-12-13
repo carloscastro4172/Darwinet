@@ -1,0 +1,266 @@
+{
+  "hash": "b28baa2fce88a9cbfb8d73795c66eb8970412cd466e55bc5ac5d63cc491189b8",
+  "isla": "fernandina",
+  "anio": 2024,
+  "grupo": "evaluacion",
+  "modelo_semilla": 0,
+  "comparacion": {
+    "dw_crudo": {
+      "auc_macro": 0.7777868102616662,
+      "auc_causa": null,
+      "balanced_accuracy": 0.7410364972110708,
+      "por_clase": {
+        "1": {
+          "precision": 0.8847957225116534,
+          "recall": 0.45038487574410474,
+          "f1": 0.5969209140140497,
+          "soporte": 143293,
+          "causa": null
+        },
+        "2": {
+          "precision": 0.8064253826530612,
+          "recall": 0.8453503142131301,
+          "f1": 0.8254292055617207,
+          "soporte": 59832,
+          "causa": null
+        },
+        "3": {
+          "precision": 0.00489509458443301,
+          "recall": 0.9273743016759777,
+          "f1": 0.009738783532069051,
+          "soporte": 358,
+          "causa": null
+        }
+      },
+      "f1_macro": 0.47736296770261316,
+      "kappa": 0.3408436517780037,
+      "recall_por_clase": [
+        0.45038487574410474,
+        0.8453503142131301,
+        0.9273743016759777
+      ],
+      "matriz_confusion": [
+        [
+          64537,
+          12139,
+          66617
+        ],
+        [
+          8379,
+          50579,
+          874
+        ],
+        [
+          24,
+          2,
+          332
+        ]
+      ],
+      "intervalos_95": {
+        "f1_macro": [
+          0.4417164021774949,
+          0.5053889619819363
+        ],
+        "kappa": [
+          0.2425159451571699,
+          0.4305115627661772
+        ],
+        "recall_por_clase": [
+          [
+            0.384521971702088,
+            0.5240180211152463
+          ],
+          [
+            0.7622796419556034,
+            0.9139166111079939
+          ],
+          [
+            0.784735327963176,
+            0.9963159079231759
+          ]
+        ],
+        "f1_por_clase": [
+          [
+            0.5330365590056236,
+            0.661258136894057
+          ],
+          [
+            0.7357373093859733,
+            0.8754694231340068
+          ],
+          [
+            0.001972927879719754,
+            0.023267508629207217
+          ]
+        ],
+        "remuestreos_sin_pixeles": 0,
+        "remuestreos_kappa_definida": 1000
+      },
+      "bootstrap": {
+        "remuestreos": 1000,
+        "semilla": 0,
+        "n_bloques": 73
+      }
+    },
+    "estudiante": {
+      "auc_macro": 0.4999935648403175,
+      "auc_causa": null,
+      "balanced_accuracy": 0.3333333333333333,
+      "por_clase": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "soporte": 143293,
+          "causa": null
+        },
+        "2": {
+          "precision": 0.29404508573366295,
+          "recall": 1.0,
+          "f1": 0.4544587958725613,
+          "soporte": 59832,
+          "causa": null
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "soporte": 358,
+          "causa": null
+        }
+      },
+      "f1_macro": 0.15148626529085377,
+      "kappa": -1.1421200348582516e-05,
+      "recall_por_clase": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "matriz_confusion": [
+        [
+          0,
+          143293,
+          0
+        ],
+        [
+          0,
+          59832,
+          0
+        ],
+        [
+          4,
+          354,
+          0
+        ]
+      ],
+      "intervalos_95": {
+        "f1_macro": [
+          0.10648403691950303,
+          0.18902708299043922
+        ],
+        "kappa": [
+          -3.969596181423397e-05,
+          0.0
+        ],
+        "recall_por_clase": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "f1_por_clase": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.3194521107585091,
+            0.5670812489713176
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remuestreos_sin_pixeles": 0,
+        "remuestreos_kappa_definida": 1000
+      },
+      "bootstrap": {
+        "remuestreos": 1000,
+        "semilla": 0,
+        "n_bloques": 73
+      }
+    }
+  },
+  "agua": {
+    "dw_crudo": {
+      "n_validos": 288140,
+      "n_agua": 96942,
+      "porcentaje_agua": 33.64406191434719,
+      "porcentaje_agua_bajo_100m": 67.62187699861774
+    },
+    "dw_limpio": {
+      "n_validos": 93826,
+      "n_agua": 61161,
+      "porcentaje_agua": 65.18555624240615,
+      "porcentaje_agua_bajo_100m": 72.4448586517552
+    },
+    "referencia": {
+      "n_validos": 203483,
+      "n_agua": 358,
+      "porcentaje_agua": 0.17593607328376326,
+      "porcentaje_agua_bajo_100m": 100.0
+    }
+  },
+  "entropia_por_elevacion": [
+    {
+      "inferior_m": 0,
+      "superior_m": 100,
+      "n": 265970,
+      "entropia_media": 0.688558722160189
+    },
+    {
+      "inferior_m": 100,
+      "superior_m": 300,
+      "n": 170081,
+      "entropia_media": 0.6499027667627967
+    },
+    {
+      "inferior_m": 300,
+      "superior_m": 600,
+      "n": 125143,
+      "entropia_media": 0.6494390974332928
+    },
+    {
+      "inferior_m": 600,
+      "superior_m": null,
+      "n": 125003,
+      "entropia_media": 0.6492767165806954
+    }
+  ],
+  "entropia_por_clase": [
+    {
+      "clase": 1,
+      "n": 170,
+      "entropia_media": 0.9971149483278134
+    },
+    {
+      "clase": 2,
+      "n": 686038,
+      "entropia_media": 0.6646101299110837
+    },
+    {
+      "clase": 3,
+      "n": 0,
+      "entropia_media": null
+    }
+  ]
+}

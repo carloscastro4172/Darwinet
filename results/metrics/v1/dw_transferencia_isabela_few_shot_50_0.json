@@ -1,0 +1,108 @@
+{
+  "auc_macro": 0.500005409755862,
+  "auc_causa": null,
+  "balanced_accuracy": 0.3333343298697213,
+  "por_clase": {
+    "1": {
+      "precision": 0.05128205128205128,
+      "recall": 4.500358903622564e-06,
+      "f1": 8.999928000575996e-06,
+      "soporte": 444409,
+      "causa": null
+    },
+    "2": {
+      "precision": 0.597620431998671,
+      "recall": 0.9999984892502602,
+      "f1": 0.7481377707727355,
+      "soporte": 661923,
+      "causa": null
+    },
+    "3": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "soporte": 1303,
+      "causa": null
+    }
+  },
+  "f1_macro": 0.24938225690024537,
+  "kappa": 1.942634003015975e-05,
+  "recall_por_clase": [
+    4.500358903622564e-06,
+    0.9999984892502602,
+    0.0
+  ],
+  "matriz_confusion": [
+    [
+      2,
+      444407,
+      0
+    ],
+    [
+      1,
+      661922,
+      0
+    ],
+    [
+      36,
+      1267,
+      0
+    ]
+  ],
+  "intervalos_95": {
+    "f1_macro": [
+      0.2358671976606608,
+      0.2608049644810594
+    ],
+    "kappa": [
+      5.303929177678766e-06,
+      3.672783695263346e-05
+    ],
+    "recall_por_clase": [
+      [
+        0.0,
+        1.1894358056060262e-05
+      ],
+      [
+        0.9999951093027162,
+        1.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "f1_por_clase": [
+      [
+        0.0,
+        2.378618420782847e-05
+      ],
+      [
+        0.7075934119780481,
+        0.7824099383591845
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "remuestreos_sin_pixeles": 0,
+    "remuestreos_kappa_definida": 1000
+  },
+  "bootstrap": {
+    "remuestreos": 1000,
+    "semilla": 0,
+    "n_bloques": 444
+  },
+  "hash": "213c21d0f0c09575190dcec6399385c3302d7d8ee671b0b953b0225ae12b2abc",
+  "isla": "isabela",
+  "escenario": "few_shot_50_0",
+  "anio_evaluacion": 2024,
+  "pixeles_comunes": 1107635,
+  "segundos_evaluacion": 1.512599240995769,
+  "muestras_por_clase": {
+    "1": 50,
+    "2": 50,
+    "3": 50
+  }
+}
