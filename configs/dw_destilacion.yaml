@@ -1,0 +1,39 @@
+tau_principal: 0.5
+escalera_tau: [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+cuantil: 0.25
+pendiente_grados: 30
+elevacion_agua_m: 100
+voto_minimo_agua: 0.8
+parche_minimo: 4
+semilla: 0
+ablacion_cuantil_global: false
+rutas:
+  dw: DARWINET_DATASET
+  cubo: data/processed/dw_cubo
+  limpio: data/processed/dw_limpio
+  dem: data/interim/dem30
+  metricas: results/metrics
+dem_ee:
+  lado_trozo: 1024
+  reintentos: 5
+  espera_s: 2
+anios_protocolo:
+  san_cristobal: [2016, 2017, 2018, 2019, 2020, 2022, 2023, 2024]
+  fernandina: [2022, 2023, 2024]
+  isabela: [2022, 2023, 2024]
+estudiante:
+  alpha: 0.1
+  beta: 1.0
+  dropout: 0.1
+  lr: 0.001
+  decaimiento: 0.0001
+  lote: 1024
+  epocas_max: 60
+  epocas_min: 5
+  paciencia: 8
+  peso_clase_max: 10
+  semillas: [0, 1, 2, 3, 4]
+  xgboost: {arboles: 300, profundidad: 6, tasa_aprendizaje: 0.1}
+transferencia:
+  tent: {lr: 0.00001, epocas: 1, lote: 1024}
+  few_shot: {lr: 0.001, epocas: 100, lote: 128, k: [10, 20, 50, 100]}
