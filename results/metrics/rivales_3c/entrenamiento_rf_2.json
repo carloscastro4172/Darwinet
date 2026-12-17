@@ -1,0 +1,20 @@
+{
+  "modelo": "rf",
+  "semilla": 2,
+  "segundos": 26.93369569100014,
+  "dispositivo": "cpu",
+  "mejor_f1_validacion": 0.8419246688299977,
+  "muestras_entrenamiento": 179366,
+  "muestras_validacion": 57742,
+  "anios_entrenamiento": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022
+  ],
+  "anios_validacion": [
+    2023
+  ]
+}

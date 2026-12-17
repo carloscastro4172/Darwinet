@@ -1,0 +1,12 @@
+{
+  "modelo": "unet_r18_imagenet",
+  "semilla": 1,
+  "segundos": 32.432233043999986,
+  "dispositivo": "cuda",
+  "mejor_f1_validacion": 0.8010494023820461,
+  "mejor_epoca": 23,
+  "epocas_ejecutadas": 32,
+  "parametros": 14362995,
+  "parches_entrenamiento": 548,
+  "pixeles_con_perdida": 179366
+}

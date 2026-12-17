@@ -1,0 +1,12 @@
+{
+  "modelo": "unet_r18_aleatoria",
+  "semilla": 0,
+  "segundos": 33.95523878400036,
+  "dispositivo": "cuda",
+  "mejor_f1_validacion": 0.7739529017915289,
+  "mejor_epoca": 27,
+  "epocas_ejecutadas": 36,
+  "parametros": 14362995,
+  "parches_entrenamiento": 548,
+  "pixeles_con_perdida": 179366
+}

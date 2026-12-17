@@ -1,0 +1,20 @@
+{
+  "modelo": "knn",
+  "semilla": 4,
+  "segundos": 0.012938797000060731,
+  "dispositivo": "cuda",
+  "mejor_f1_validacion": 0.8088667190882934,
+  "muestras_entrenamiento": 179366,
+  "muestras_validacion": 57742,
+  "anios_entrenamiento": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022
+  ],
+  "anios_validacion": [
+    2023
+  ]
+}

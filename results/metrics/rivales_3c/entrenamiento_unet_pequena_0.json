@@ -1,0 +1,12 @@
+{
+  "modelo": "unet_pequena",
+  "semilla": 0,
+  "segundos": 25.328521078999984,
+  "dispositivo": "cuda",
+  "mejor_f1_validacion": 0.8461182970879996,
+  "mejor_epoca": 27,
+  "epocas_ejecutadas": 36,
+  "parametros": 1944195,
+  "parches_entrenamiento": 548,
+  "pixeles_con_perdida": 179366
+}
