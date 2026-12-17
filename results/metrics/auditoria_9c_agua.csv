@@ -1,0 +1,13 @@
+isla,grupo,fuente,n_validos,n_agua,porcentaje_agua,porcentaje_agua_bajo_100m,agua_dw_fraccion_menos_100m_borde,agua_dw_elevacion_mediana_m,rotulo
+san_cristobal,prueba,dw_crudo,74876,570,0.7612586142422137,100.0,0.9268339398582647,2.0113003253936768,agreement with Dynamic World / independent validation
+san_cristobal,prueba,dw_limpio,16123,135,0.8373131551200149,100.0,0.9268339398582647,2.0113003253936768,agreement with Dynamic World / independent validation
+san_cristobal,prueba,referencia,69100,119,0.17221418234442837,100.0,0.9268339398582647,2.0113003253936768,agreement with Dynamic World / independent validation
+isabela,evaluacion,dw_crudo,1510226,286469,18.96861794195041,67.76265494695761,0.04137135542839344,28.9392032623291,agreement with Dynamic World / independent validation
+isabela,evaluacion,dw_limpio,340095,142733,41.96856760611006,73.29839630639026,0.04137135542839344,28.9392032623291,agreement with Dynamic World / independent validation
+isabela,evaluacion,referencia,1107668,1303,0.11763452586876212,100.0,0.04137135542839344,28.9392032623291,agreement with Dynamic World / independent validation
+fernandina,evaluacion,dw_crudo,288140,96942,33.64406191434719,67.62187699861774,0.035771059136718006,48.063758850097656,agreement with Dynamic World / independent validation
+fernandina,evaluacion,dw_limpio,93826,61161,65.18555624240615,72.4448586517552,0.035771059136718006,48.063758850097656,agreement with Dynamic World / independent validation
+fernandina,evaluacion,referencia,203483,358,0.17593607328376326,100.0,0.035771059136718006,48.063758850097656,agreement with Dynamic World / independent validation
+san_cristobal,prueba,estudiante_semilla_0,74876,832,1.111170468507933,100.0,0.9268339398582647,2.0113003253936768,agreement with Dynamic World / independent validation
+isabela,evaluacion,estudiante_semilla_0,1510286,20505,1.3576898680117542,100.0,0.04137135542839344,28.9392032623291,agreement with Dynamic World / independent validation
+fernandina,evaluacion,estudiante_semilla_0,288140,5685,1.9729992364822657,100.0,0.035771059136718006,48.063758850097656,agreement with Dynamic World / independent validation

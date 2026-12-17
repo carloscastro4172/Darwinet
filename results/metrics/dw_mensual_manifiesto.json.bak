@@ -1,0 +1,242 @@
+[
+  {
+    "isla": "san_cristobal",
+    "anio": 2015,
+    "descripcion": "dw_mensual_san_cristobal_2015",
+    "estado": "completada_ee",
+    "task_id": "B5XNTQB4V22LY7KNVF6RA7S4",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2016,
+    "descripcion": "dw_mensual_san_cristobal_2016",
+    "estado": "completada_ee",
+    "task_id": "LKEB5HYPUWI65QTF34LLM2TH",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2017,
+    "descripcion": "dw_mensual_san_cristobal_2017",
+    "estado": "completada_ee",
+    "task_id": "W75FILKN453NKKPOMQ6K2NT3",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2018,
+    "descripcion": "dw_mensual_san_cristobal_2018",
+    "estado": "completada_ee",
+    "task_id": "KB3OSJF7QWETXA5QUH3DEDG4",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2019,
+    "descripcion": "dw_mensual_san_cristobal_2019",
+    "estado": "completada_ee",
+    "task_id": "NMDHDVCWRFMFFPXFQWCYIJRU",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2020,
+    "descripcion": "dw_mensual_san_cristobal_2020",
+    "estado": "completada_ee",
+    "task_id": "DE3UYTNFMIYDB5SEMQAHQK7H",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2021,
+    "descripcion": "dw_mensual_san_cristobal_2021",
+    "estado": "completada_ee",
+    "task_id": "XFKWH2WY7GZLYDGDCAYQ5EQM",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2022,
+    "descripcion": "dw_mensual_san_cristobal_2022",
+    "estado": "completada_ee",
+    "task_id": "UBUZ7HFAM5WZN2O34YLK3TPA",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2023,
+    "descripcion": "dw_mensual_san_cristobal_2023",
+    "estado": "completada_ee",
+    "task_id": "QBTCPLNWH5X3TSLLYVCMJSVM",
+    "intentos": 0,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2024,
+    "descripcion": "dw_mensual_san_cristobal_2024",
+    "estado": "completada_ee",
+    "task_id": "FSQVNM6F7TYRWAQSC2BZA2R6",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2025,
+    "descripcion": "dw_mensual_san_cristobal_2025",
+    "estado": "completada_ee",
+    "task_id": "HAEZI4N7TIYR2JOKF4AJQONU",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "san_cristobal",
+    "anio": 2026,
+    "descripcion": "dw_mensual_san_cristobal_2026",
+    "estado": "completada_ee",
+    "task_id": "M42M534HNNDLR43ALV22ERM5",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2015,
+    "descripcion": "dw_mensual_isabela_2015",
+    "estado": "completada_ee",
+    "task_id": "CGRQX6DFLQHPXURX6P7BHRZ5",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2016,
+    "descripcion": "dw_mensual_isabela_2016",
+    "estado": "completada_ee",
+    "task_id": "UOZKKCYHQHRGZ2SDFJCYTBPT",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2017,
+    "descripcion": "dw_mensual_isabela_2017",
+    "estado": "en_curso",
+    "task_id": "EGY2Y3456QSUSUZEDE3ONJHX",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2018,
+    "descripcion": "dw_mensual_isabela_2018",
+    "estado": "en_curso",
+    "task_id": "MUGFTG6YOGPONSGSFWMXOTJZ",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2019,
+    "descripcion": "dw_mensual_isabela_2019",
+    "estado": "en_curso",
+    "task_id": "MV5JWTHCCPG5XWWSSJ73WIKM",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2020,
+    "descripcion": "dw_mensual_isabela_2020",
+    "estado": "en_curso",
+    "task_id": "DNLEC7XR46PAWX2KALIPR6TN",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2021,
+    "descripcion": "dw_mensual_isabela_2021",
+    "estado": "en_curso",
+    "task_id": "7Z5DNYO7UYEMOZZVOXGRSDCI",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2022,
+    "descripcion": "dw_mensual_isabela_2022",
+    "estado": "en_curso",
+    "task_id": "4WKAAXF7GAHS7DYT2AUCS75J",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2023,
+    "descripcion": "dw_mensual_isabela_2023",
+    "estado": "completada_ee",
+    "task_id": "CHA7WOGQ546IUIG7GQRTUM3S",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2024,
+    "descripcion": "dw_mensual_isabela_2024",
+    "estado": "en_curso",
+    "task_id": "3OIN2UF74LKRXFZUA2APKKGN",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2025,
+    "descripcion": "dw_mensual_isabela_2025",
+    "estado": "en_curso",
+    "task_id": "ZWENBSKQZRCW56YVGGQ4H55D",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  },
+  {
+    "isla": "isabela",
+    "anio": 2026,
+    "descripcion": "dw_mensual_isabela_2026",
+    "estado": "en_curso",
+    "task_id": "DTMTWBY65VHBJDB4AE4IXC5T",
+    "intentos": 1,
+    "error": null,
+    "archivos": []
+  }
+]

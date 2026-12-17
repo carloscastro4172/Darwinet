@@ -1,0 +1,41 @@
+{
+  "segundos": 2.2136524889997418,
+  "dispositivo": "cpu",
+  "clases": [
+    "water",
+    "trees",
+    "grass",
+    "flooded_vegetation",
+    "crops",
+    "shrub_and_scrub",
+    "built",
+    "bare",
+    "snow_and_ice"
+  ],
+  "mejor_f1_validacion": 0.6240990110525751,
+  "soporte_validacion": [
+    264,
+    2237,
+    127,
+    162,
+    1218,
+    2231,
+    69,
+    638,
+    0
+  ],
+  "hash": "1ff2d0a3fa7289b1f130be998886051a8281e6f42f8c6dc8ace7a068966841c1",
+  "anios_entrenamiento": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2022
+  ],
+  "anios_validacion": [
+    2023
+  ],
+  "muestras_entrenamiento": 24176,
+  "muestras_validacion": 6946
+}

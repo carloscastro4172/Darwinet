@@ -1,0 +1,10 @@
+clase,n_retenido_sin_tope,n_con_tope,fraccion_perdida_por_tope,rotulo
+water,2313,429,0.814526588845655,agreement with Dynamic World
+trees,65682,12320,0.8124295849700071,agreement with Dynamic World
+grass,1115,194,0.8260089686098655,agreement with Dynamic World
+flooded_vegetation,3008,597,0.801529255319149,agreement with Dynamic World
+crops,21554,3383,0.8430453744084625,agreement with Dynamic World
+shrub_and_scrub,27260,4329,0.8411958914159942,agreement with Dynamic World
+built,910,192,0.789010989010989,agreement with Dynamic World
+bare,14280,2732,0.8086834733893558,agreement with Dynamic World
+snow_and_ice,0,0,,agreement with Dynamic World

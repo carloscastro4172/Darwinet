@@ -1,0 +1,5 @@
+{
+  "escenario_seleccionado": "few_shot_100_0",
+  "fuente": "results/metrics/dw_transferencia_fernandina_few_shot_100_0_9c.json",
+  "seleccion": "k máximo fijado; semilla mediana por F1 de validación de San Cristóbal"
+}

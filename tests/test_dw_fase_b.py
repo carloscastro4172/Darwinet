@@ -1,3 +1,4 @@
+import pytest
 import numpy as np
 import torch
 from shapely.geometry import box
@@ -160,3 +161,79 @@ def test_few_shot_modifica_solo_cabeza_y_layernorm():
     assert cantidades == {1: 10, 2: 10, 3: 10}
     assert any(not torch.equal(antes[k], v) for k, v in adaptado.state_dict().items() if k.startswith(('norm.', 'head.')))
     assert all(torch.equal(antes[k], v) for k, v in adaptado.state_dict().items() if not k.startswith(('norm.', 'head.')))
+
+
+def test_agregacion_probabilidades_y_nll_macro():
+    from galapagos_fewshot.dw_transferencia import probabilidades_macro, nll_macro
+    from galapagos_fewshot.dw_cubo import a_tres_clases
+    logits = torch.tensor([[0.2, -0.1, 0.4, 0.1, -0.3, 0.5, 0.2, -0.2, 0.3]], requires_grad=True)
+    probabilidades = logits.softmax(dim=1)
+    agregadas = probabilidades_macro(probabilidades)
+    assert torch.allclose(agregadas.sum(dim=1), torch.ones(1))
+    mascara = torch.tensor(a_tres_clases(np.arange(9)) == 2)
+    esperado = -torch.log(probabilidades[0, mascara].sum())
+    perdida = nll_macro(logits, torch.tensor([2]))
+    assert torch.allclose(perdida, esperado)
+    perdida.backward()
+    assert torch.isfinite(logits.grad).all()
+
+
+def test_metricas_nueve_clases_soporte_y_promedio():
+    from galapagos_fewshot.dw_evaluacion import metricas_nueve_clases
+    met = metricas_nueve_clases(np.array([0, 0, 1]), np.array([0, 2, 1]), np.array([1, 1, 2]), 20, 42)
+    assert met['soporte'] == [2, 1, 0, 0, 0, 0, 0, 0, 0]
+    assert met['n_clases_promediadas'] == 2
+    assert met['f1_macro'] == pytest.approx((2 / 3 + 1) / 2)
+    assert len(met['confusion']) == 9
+
+
+def test_entrenar_nueve_clases_y_soporte_ausente():
+    from galapagos_fewshot.dw_estudiante import entrenar
+    from galapagos_fewshot.dw_mensual import _clases
+    x = np.random.default_rng(1).normal(size=(12, 4)).astype('float32')
+    y = np.tile([0, 2, 8], 4)
+    cfg = dict(dropout=0., lr=.001, decaimiento=0., lote=12, alpha=.1, beta=1.,
+               epocas_max=2, epocas_min=1, paciencia=1, peso_clase_max=10.)
+    modelo, informe = entrenar(x, y, np.ones(len(y)), x, y, cfg, 0, 'sce', clases_dw=True)
+    assert modelo.head.out_features == len(_clases())
+    assert informe['conteos_clase'] == [4, 0, 4, 0, 0, 0, 0, 0, 4]
+    assert np.isfinite(informe['mejor_f1_validacion'])
+
+
+def test_etiquetas_dw_cargan_nueve_y_macro_con_mismo_mapeo():
+    from galapagos_fewshot.dw_datos import etiquetas_dw
+    limpio = {'etiquetas9': np.array([0, 1, 6, 255]),
+              'etiquetas3': np.array([3, 2, 1, 0])}
+    conteos = np.zeros((9, 4), dtype='float32')
+    conteos[0, 0], conteos[1, 1], conteos[6, 2] = 1, 1, 1
+    valores = etiquetas_dw(limpio, {'conteos': conteos})
+    np.testing.assert_array_equal(valores['y9'], limpio['etiquetas9'])
+    np.testing.assert_array_equal(valores['y'], limpio['etiquetas3'])
+    np.testing.assert_array_equal(valores['cruda9'], [0, 1, 6, 255])
+    np.testing.assert_array_equal(valores['cruda'], [3, 2, 1, 0])
+
+
+def test_zero_shot_nueve_clases_devuelve_codigos_dw():
+    from galapagos_fewshot.dw_transferencia import zero_shot
+    modelo = CompactMLP(in_dim=2, n_classes=9, dropout=0).eval()
+    with torch.no_grad():
+        for parametro in modelo.parameters():
+            parametro.zero_()
+        modelo.head.bias[0] = 5
+    assert zero_shot(modelo, np.zeros((2, 2), dtype='float32'), clases_dw=True).tolist() == [0, 0]
+
+
+def test_entropia_nueve_clases_normalizada():
+    from galapagos_fewshot.dw_gradiente import entropia_predictiva
+    from galapagos_fewshot.dw_mensual import _clases
+    n = len(_clases())
+    p = np.vstack([np.eye(n)[0], np.ones(n) / n])
+    np.testing.assert_allclose(entropia_predictiva(p), [0., 1.], atol=1e-7)
+
+
+def test_macro_agregado_solo_clases_con_referencia():
+    from galapagos_fewshot.dw_evaluacion import metricas_bloques
+    r = metricas_bloques(np.array([1, 1, 2]), np.array([1, 3, 2]), np.array([1, 1, 2]), 20, 1, solo_presentes=True)
+    assert r['f1_macro'] == pytest.approx((2/3 + 1)/2)
+    assert r['n_clases_promediadas'] == 2
+    assert r['soporte'] == [2, 1, 0]

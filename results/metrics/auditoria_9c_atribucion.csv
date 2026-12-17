@@ -1,0 +1,145 @@
+isla,anio,clase,grupo,etapa_dominante,diferencia_del_total_inicial,rotulo
+fernandina,2022,bare,adaptacion,not attributable to one cause,0.04667348145711186,agreement with Dynamic World
+fernandina,2022,bare,evaluacion,bloques_grupo,0.17923290525483007,agreement with Dynamic World
+fernandina,2022,built,adaptacion,entropia,0.3950617283950617,agreement with Dynamic World
+fernandina,2022,built,evaluacion,bloques_grupo,0.5123456790123457,agreement with Dynamic World
+fernandina,2022,crops,adaptacion,entropia,0.11612903225806452,agreement with Dynamic World
+fernandina,2022,crops,evaluacion,bloques_grupo,0.2700268817204301,agreement with Dynamic World
+fernandina,2022,water,adaptacion,bloques_grupo,0.17967425615245222,agreement with Dynamic World
+fernandina,2022,water,evaluacion,bloques_grupo,0.4689746887239142,agreement with Dynamic World
+fernandina,2023,bare,adaptacion,not attributable to one cause,0.009969630421461765,agreement with Dynamic World
+fernandina,2023,bare,evaluacion,bloques_grupo,0.15133800580555418,agreement with Dynamic World
+fernandina,2023,built,adaptacion,tau,0.5464285714285714,agreement with Dynamic World
+fernandina,2023,built,evaluacion,tau,0.5607142857142857,agreement with Dynamic World
+fernandina,2023,crops,adaptacion,tau,0.977675744141862,agreement with Dynamic World
+fernandina,2023,crops,evaluacion,tau,0.9819506016466117,agreement with Dynamic World
+fernandina,2023,water,adaptacion,bloques_grupo,0.20172562193128873,agreement with Dynamic World
+fernandina,2023,water,evaluacion,bloques_grupo,0.4882617983127097,agreement with Dynamic World
+fernandina,2024,bare,adaptacion,not attributable to one cause,0.04626993791547721,agreement with Dynamic World
+fernandina,2024,bare,evaluacion,bloques_grupo,0.19758449284331145,agreement with Dynamic World
+fernandina,2024,built,adaptacion,bloques_grupo,0.3877551020408163,agreement with Dynamic World
+fernandina,2024,built,evaluacion,entropia,0.3469387755102041,agreement with Dynamic World
+fernandina,2024,crops,adaptacion,entropia,0.13992206872121857,agreement with Dynamic World
+fernandina,2024,crops,evaluacion,bloques_grupo,0.40435706695005313,agreement with Dynamic World
+fernandina,2024,water,adaptacion,bloques_grupo,0.2128807758128922,agreement with Dynamic World
+fernandina,2024,water,evaluacion,bloques_grupo,0.4945388857197186,agreement with Dynamic World
+isabela,2022,bare,adaptacion,entropia,0.16301884060904862,agreement with Dynamic World
+isabela,2022,bare,evaluacion,bloques_grupo,0.24128223861745154,agreement with Dynamic World
+isabela,2022,built,adaptacion,not attributable to one cause,0.09980646944982029,agreement with Dynamic World
+isabela,2022,built,evaluacion,bloques_grupo,0.12358307990047,agreement with Dynamic World
+isabela,2022,crops,adaptacion,not attributable to one cause,0.012418103013809093,agreement with Dynamic World
+isabela,2022,crops,evaluacion,bloques_grupo,0.2543896784598327,agreement with Dynamic World
+isabela,2022,water,adaptacion,not attributable to one cause,0.08470498117782099,agreement with Dynamic World
+isabela,2022,water,evaluacion,bloques_grupo,0.37764088455615197,agreement with Dynamic World
+isabela,2023,bare,adaptacion,not attributable to one cause,0.028541126313910387,agreement with Dynamic World
+isabela,2023,bare,evaluacion,not attributable to one cause,0.047970573807748676,agreement with Dynamic World
+isabela,2023,built,adaptacion,not attributable to one cause,0.029222520107238605,agreement with Dynamic World
+isabela,2023,built,evaluacion,not attributable to one cause,0.07238605898123325,agreement with Dynamic World
+isabela,2023,crops,adaptacion,tau,0.18825665859564164,agreement with Dynamic World
+isabela,2023,crops,evaluacion,not attributable to one cause,0.08449651046859422,agreement with Dynamic World
+isabela,2023,water,adaptacion,not attributable to one cause,0.0704508738582991,agreement with Dynamic World
+isabela,2023,water,evaluacion,bloques_grupo,0.24431817607053585,agreement with Dynamic World
+isabela,2024,bare,adaptacion,entropia,0.19539374423760633,agreement with Dynamic World
+isabela,2024,bare,evaluacion,bloques_grupo,0.35650814788581003,agreement with Dynamic World
+isabela,2024,built,adaptacion,entropia,0.21749099246642647,agreement with Dynamic World
+isabela,2024,built,evaluacion,bloques_grupo,0.30003275466754015,agreement with Dynamic World
+isabela,2024,crops,adaptacion,not attributable to one cause,0.03044815883789527,agreement with Dynamic World
+isabela,2024,crops,evaluacion,bloques_grupo,0.24390243902439024,agreement with Dynamic World
+isabela,2024,water,adaptacion,bloques_grupo,0.12215512615696099,agreement with Dynamic World
+isabela,2024,water,evaluacion,bloques_grupo,0.46404979844817873,agreement with Dynamic World
+san_cristobal,2016,bare,entrenamiento,tau,0.9520077889387571,agreement with Dynamic World
+san_cristobal,2016,bare,prueba,tau,0.9549998812661775,agreement with Dynamic World
+san_cristobal,2016,bare,validacion,tau,0.9429602716629859,agreement with Dynamic World
+san_cristobal,2016,built,entrenamiento,tau,0.5898681471200555,agreement with Dynamic World
+san_cristobal,2016,built,prueba,tau,0.6264746703678001,agreement with Dynamic World
+san_cristobal,2016,built,validacion,tau,0.5726925746009716,agreement with Dynamic World
+san_cristobal,2016,crops,entrenamiento,tau,0.9823641294113216,agreement with Dynamic World
+san_cristobal,2016,crops,prueba,tau,0.9804527136454371,agreement with Dynamic World
+san_cristobal,2016,crops,validacion,tau,0.9760272682761478,agreement with Dynamic World
+san_cristobal,2016,water,entrenamiento,tau,0.8869257950530035,agreement with Dynamic World
+san_cristobal,2016,water,prueba,tau,0.8769140164899882,agreement with Dynamic World
+san_cristobal,2016,water,validacion,tau,0.859982332155477,agreement with Dynamic World
+san_cristobal,2017,bare,entrenamiento,tau,0.9075913145935027,agreement with Dynamic World
+san_cristobal,2017,bare,prueba,tau,0.9219323346238008,agreement with Dynamic World
+san_cristobal,2017,bare,validacion,tau,0.9052011445884531,agreement with Dynamic World
+san_cristobal,2017,built,entrenamiento,tau,0.9870928088506453,agreement with Dynamic World
+san_cristobal,2017,built,prueba,tau,0.9852489244007375,agreement with Dynamic World
+san_cristobal,2017,built,validacion,tau,0.9870928088506453,agreement with Dynamic World
+san_cristobal,2017,crops,entrenamiento,tau,0.9059904772450449,agreement with Dynamic World
+san_cristobal,2017,crops,prueba,tau,0.8869671132764921,agreement with Dynamic World
+san_cristobal,2017,crops,validacion,tau,0.8774000664378253,agreement with Dynamic World
+san_cristobal,2017,water,entrenamiento,tau,0.7683279469297499,agreement with Dynamic World
+san_cristobal,2017,water,prueba,tau,0.7543799965980609,agreement with Dynamic World
+san_cristobal,2017,water,validacion,tau,0.778193570335091,agreement with Dynamic World
+san_cristobal,2018,bare,entrenamiento,not attributable to one cause,0.08509880719245148,agreement with Dynamic World
+san_cristobal,2018,bare,prueba,not attributable to one cause,0.08754673313156489,agreement with Dynamic World
+san_cristobal,2018,bare,validacion,not attributable to one cause,0.059996439380452196,agreement with Dynamic World
+san_cristobal,2018,built,entrenamiento,tau,0.5848754448398576,agreement with Dynamic World
+san_cristobal,2018,built,prueba,tau,0.48185053380782916,agreement with Dynamic World
+san_cristobal,2018,built,validacion,tau,0.4889679715302491,agreement with Dynamic World
+san_cristobal,2018,crops,entrenamiento,tau,0.15049669226351278,agreement with Dynamic World
+san_cristobal,2018,crops,prueba,not attributable to one cause,0.08806449554359617,agreement with Dynamic World
+san_cristobal,2018,crops,validacion,not attributable to one cause,0.028950671119525217,agreement with Dynamic World
+san_cristobal,2018,water,entrenamiento,entropia,0.11355450236966824,agreement with Dynamic World
+san_cristobal,2018,water,prueba,bloques_grupo,0.3618957345971564,agreement with Dynamic World
+san_cristobal,2018,water,validacion,bloques_grupo,0.32303317535545023,agreement with Dynamic World
+san_cristobal,2019,bare,entrenamiento,entropia,0.12062518381580606,agreement with Dynamic World
+san_cristobal,2019,bare,prueba,bloques_grupo,0.7684551069282803,agreement with Dynamic World
+san_cristobal,2019,bare,validacion,bloques_grupo,0.5782109995378345,agreement with Dynamic World
+san_cristobal,2019,built,entrenamiento,not attributable to one cause,0.037601626016260166,agreement with Dynamic World
+san_cristobal,2019,built,prueba,not attributable to one cause,0.05955284552845529,agreement with Dynamic World
+san_cristobal,2019,built,validacion,bloques_grupo,0.14085365853658535,agreement with Dynamic World
+san_cristobal,2019,crops,entrenamiento,entropia,0.11808333576663649,agreement with Dynamic World
+san_cristobal,2019,crops,prueba,bloques_grupo,0.32001343183344527,agreement with Dynamic World
+san_cristobal,2019,crops,validacion,bloques_grupo,0.37831050894968904,agreement with Dynamic World
+san_cristobal,2019,water,entrenamiento,entropia,0.17223555473509322,agreement with Dynamic World
+san_cristobal,2019,water,prueba,bloques_grupo,0.6841425143068118,agreement with Dynamic World
+san_cristobal,2019,water,validacion,bloques_grupo,0.6656821118700388,agreement with Dynamic World
+san_cristobal,2020,bare,entrenamiento,entropia,0.14576671234962693,agreement with Dynamic World
+san_cristobal,2020,bare,prueba,bloques_grupo,0.7473351606517435,agreement with Dynamic World
+san_cristobal,2020,bare,validacion,bloques_grupo,0.6174432769910156,agreement with Dynamic World
+san_cristobal,2020,built,entrenamiento,tau,0.29357798165137616,agreement with Dynamic World
+san_cristobal,2020,built,prueba,tau,0.378348623853211,agreement with Dynamic World
+san_cristobal,2020,built,validacion,tau,0.17394495412844035,agreement with Dynamic World
+san_cristobal,2020,crops,entrenamiento,not attributable to one cause,0.06877547651398748,agreement with Dynamic World
+san_cristobal,2020,crops,prueba,bloques_grupo,0.7080089905903567,agreement with Dynamic World
+san_cristobal,2020,crops,validacion,bloques_grupo,0.75807946767578,agreement with Dynamic World
+san_cristobal,2020,water,entrenamiento,entropia,0.17691477885652643,agreement with Dynamic World
+san_cristobal,2020,water,prueba,bloques_grupo,0.7233009708737864,agreement with Dynamic World
+san_cristobal,2020,water,validacion,bloques_grupo,0.6963322545846817,agreement with Dynamic World
+san_cristobal,2022,bare,entrenamiento,entropia,0.1734095573145705,agreement with Dynamic World
+san_cristobal,2022,bare,prueba,bloques_grupo,0.5090002931691586,agreement with Dynamic World
+san_cristobal,2022,bare,validacion,bloques_grupo,0.4773087071240106,agreement with Dynamic World
+san_cristobal,2022,built,entrenamiento,tau,0.1875316776482514,agreement with Dynamic World
+san_cristobal,2022,built,prueba,tau,0.23230275384355464,agreement with Dynamic World
+san_cristobal,2022,built,validacion,tau,0.10170636931914175,agreement with Dynamic World
+san_cristobal,2022,crops,entrenamiento,entropia,0.23808819692093589,agreement with Dynamic World
+san_cristobal,2022,crops,prueba,bloques_grupo,0.5035574497695051,agreement with Dynamic World
+san_cristobal,2022,crops,validacion,bloques_grupo,0.5257893363486127,agreement with Dynamic World
+san_cristobal,2022,water,entrenamiento,entropia,0.17382178973478343,agreement with Dynamic World
+san_cristobal,2022,water,prueba,bloques_grupo,0.667620683075749,agreement with Dynamic World
+san_cristobal,2022,water,validacion,bloques_grupo,0.6174394199580233,agreement with Dynamic World
+san_cristobal,2023,bare,entrenamiento,entropia,0.1938021978021978,agreement with Dynamic World
+san_cristobal,2023,bare,prueba,bloques_grupo,0.7315604395604396,agreement with Dynamic World
+san_cristobal,2023,bare,validacion,bloques_grupo,0.5969230769230769,agreement with Dynamic World
+san_cristobal,2023,built,entrenamiento,tau,0.24308109154248114,agreement with Dynamic World
+san_cristobal,2023,built,prueba,tau,0.1714728082059222,agreement with Dynamic World
+san_cristobal,2023,built,validacion,tau,0.12270176117669827,agreement with Dynamic World
+san_cristobal,2023,crops,entrenamiento,entropia,0.28137854181347405,agreement with Dynamic World
+san_cristobal,2023,crops,prueba,bloques_grupo,0.5035151832975533,agreement with Dynamic World
+san_cristobal,2023,crops,validacion,bloques_grupo,0.5775388800576851,agreement with Dynamic World
+san_cristobal,2023,water,entrenamiento,entropia,0.14147431124348472,agreement with Dynamic World
+san_cristobal,2023,water,prueba,bloques_grupo,0.6943410275502606,agreement with Dynamic World
+san_cristobal,2023,water,validacion,bloques_grupo,0.6854058078927774,agreement with Dynamic World
+san_cristobal,2024,bare,entrenamiento,entropia,0.2310942951206329,agreement with Dynamic World
+san_cristobal,2024,bare,prueba,bloques_grupo,0.7692005306864528,agreement with Dynamic World
+san_cristobal,2024,bare,validacion,bloques_grupo,0.6007567195715199,agreement with Dynamic World
+san_cristobal,2024,built,entrenamiento,bloques_grupo,0.14776119402985075,agreement with Dynamic World
+san_cristobal,2024,built,prueba,bloques_grupo,0.12425373134328359,agreement with Dynamic World
+san_cristobal,2024,built,validacion,bloques_grupo,0.25783582089552237,agreement with Dynamic World
+san_cristobal,2024,crops,entrenamiento,entropia,0.21266216917488323,agreement with Dynamic World
+san_cristobal,2024,crops,prueba,bloques_grupo,0.6788531395952258,agreement with Dynamic World
+san_cristobal,2024,crops,validacion,bloques_grupo,0.6804359107420861,agreement with Dynamic World
+san_cristobal,2024,water,entrenamiento,entropia,0.1834897529208964,agreement with Dynamic World
+san_cristobal,2024,water,prueba,bloques_grupo,0.6257421949818043,agreement with Dynamic World
+san_cristobal,2024,water,validacion,bloques_grupo,0.6332120283470599,agreement with Dynamic World

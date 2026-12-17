@@ -1,0 +1,37 @@
+anio,clase,bloque,fuente,n,n_observado,n_pixeles_base,n_sin_prediccion,denominador_km2,px_por_km2,nota,rotulo
+2022,crops,student evaluation,DW raw,2251.0,2251,240649,0,216.5841,10.39319137462076,,agreement with Dynamic World / control
+2022,crops,student evaluation,DW clean,0.0,0,240649,0,216.5841,0.0,,agreement with Dynamic World / control
+2022,crops,student evaluation,student,64732.0,64732,240649,0,216.5841,298.87697203996044,,agreement with Dynamic World / control
+2022,built,student evaluation,DW raw,40.0,40,240649,0,216.5841,0.18468576409810322,,agreement with Dynamic World / control
+2022,built,student evaluation,DW clean,0.0,0,240649,0,216.5841,0.0,,agreement with Dynamic World / control
+2022,built,student evaluation,student,5.0,5,240649,0,216.5841,0.023085720512262903,,agreement with Dynamic World / control
+2022,crops,full land,DW raw,7440.0,7440,716741,0,645.0669,11.533687436140344,,agreement with Dynamic World / control
+2022,crops,full land,DW clean,0.0,0,716741,0,645.0669,0.0,,agreement with Dynamic World / control
+2022,crops,full land,student,,188751,716741,93023,645.0669,,Full-land student count unavailable where predictors are missing,agreement with Dynamic World / control
+2022,built,full land,DW raw,162.0,162,716741,0,645.0669,0.2511367425611204,,agreement with Dynamic World / control
+2022,built,full land,DW clean,0.0,0,716741,0,645.0669,0.0,,agreement with Dynamic World / control
+2022,built,full land,student,,67,716741,93023,645.0669,,Full-land student count unavailable where predictors are missing,agreement with Dynamic World / control
+2023,crops,student evaluation,DW raw,1590.0,1590,264943,0,238.4487,6.668100937434341,,agreement with Dynamic World / control
+2023,crops,student evaluation,DW clean,0.0,0,264943,0,238.4487,0.0,,agreement with Dynamic World / control
+2023,crops,student evaluation,student,68904.0,68904,264943,0,238.4487,288.9678157188527,,agreement with Dynamic World / control
+2023,built,student evaluation,DW raw,123.0,123,264943,0,238.4487,0.5158342234619019,,agreement with Dynamic World / control
+2023,built,student evaluation,DW clean,0.0,0,264943,0,238.4487,0.0,,agreement with Dynamic World / control
+2023,built,student evaluation,student,1.0,1,264943,0,238.4487,0.004193774174487007,,agreement with Dynamic World / control
+2023,crops,full land,DW raw,6316.0,6316,716741,0,645.0669,9.791232506271829,,agreement with Dynamic World / control
+2023,crops,full land,DW clean,0.0,0,716741,0,645.0669,0.0,,agreement with Dynamic World / control
+2023,crops,full land,student,,193057,716741,74064,645.0669,,Full-land student count unavailable where predictors are missing,agreement with Dynamic World / control
+2023,built,full land,DW raw,280.0,280,716741,0,645.0669,0.4340635056611957,,agreement with Dynamic World / control
+2023,built,full land,DW clean,0.0,0,716741,0,645.0669,0.0,,agreement with Dynamic World / control
+2023,built,full land,student,,11,716741,74064,645.0669,,Full-land student count unavailable where predictors are missing,agreement with Dynamic World / control
+2024,crops,student evaluation,DW raw,1925.0,1925,288140,0,259.32599999999996,7.423089084781319,,agreement with Dynamic World / control
+2024,crops,student evaluation,DW clean,0.0,0,288140,0,259.32599999999996,0.0,,agreement with Dynamic World / control
+2024,crops,student evaluation,student,66085.0,66085,288140,0,259.32599999999996,254.8336842429992,,agreement with Dynamic World / control
+2024,built,student evaluation,DW raw,165.0,165,288140,0,259.32599999999996,0.6362647786955417,,agreement with Dynamic World / control
+2024,built,student evaluation,DW clean,0.0,0,288140,0,259.32599999999996,0.0,,agreement with Dynamic World / control
+2024,built,student evaluation,student,0.0,0,288140,0,259.32599999999996,0.0,,agreement with Dynamic World / control
+2024,crops,full land,DW raw,5646.0,5646,716741,0,645.0669,8.752580546296825,,agreement with Dynamic World / control
+2024,crops,full land,DW clean,0.0,0,716741,0,645.0669,0.0,,agreement with Dynamic World / control
+2024,crops,full land,student,,190611,716741,1358,645.0669,,Full-land student count unavailable where predictors are missing,agreement with Dynamic World / control
+2024,built,full land,DW raw,245.0,245,716741,0,645.0669,0.37980556745354627,,agreement with Dynamic World / control
+2024,built,full land,DW clean,0.0,0,716741,0,645.0669,0.0,,agreement with Dynamic World / control
+2024,built,full land,student,,0,716741,1358,645.0669,,Full-land student count unavailable where predictors are missing,agreement with Dynamic World / control

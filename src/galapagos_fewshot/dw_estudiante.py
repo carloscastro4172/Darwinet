@@ -29,22 +29,25 @@ def sce(logits, y, alpha, beta, peso):
     return _media_ponderada(alpha * ce + beta * inversa, peso)
 
 
-def entrenar(x, y, w, xv, yv, cfg, semilla, perdida):
+def entrenar(x, y, w, xv, yv, cfg, semilla, perdida, *, clases_dw=False):
+    from .dw_mensual import _clases
+    n_clases = len(_clases()) if clases_dw else 3
+    desplazamiento = 0 if clases_dw else 1
     x, xv = np.asarray(x, dtype='float32'), np.asarray(xv, dtype='float32')
-    y, yv = np.asarray(y, dtype='int64') - 1, np.asarray(yv, dtype='int64') - 1
+    y, yv = np.asarray(y, dtype='int64') - desplazamiento, np.asarray(yv, dtype='int64') - desplazamiento
     w = np.asarray(w, dtype='float32')
-    if not len(x) or not len(xv) or not np.isin(y, [0, 1, 2]).all() or not np.isin(yv, [0, 1, 2]).all():
+    if not len(x) or not len(xv) or not np.isin(y, np.arange(n_clases)).all() or not np.isin(yv, np.arange(n_clases)).all():
         raise ValueError('Se requieren etiquetas válidas de entrenamiento y validación')
     if perdida not in ('ce', 'sce'):
         raise ValueError('Pérdida desconocida')
     torch.manual_seed(semilla)
     dispositivo = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
-    modelo = CompactMLP(in_dim=x.shape[1], dropout=cfg['dropout']).to(dispositivo)
+    modelo = CompactMLP(in_dim=x.shape[1], dropout=cfg['dropout'], n_classes=n_clases).to(dispositivo)
     optimizador = torch.optim.AdamW(modelo.parameters(), lr=cfg['lr'], weight_decay=cfg['decaimiento'])
     xt, yt, wt = [torch.as_tensor(a, device=dispositivo) for a in (x, y, w)]
-    conteos = np.bincount(y, minlength=3)
+    conteos = np.bincount(y, minlength=n_clases)
     presentes = conteos > 0
-    pesos_clase = np.zeros(3, dtype='float32')
+    pesos_clase = np.zeros(n_clases, dtype='float32')
     pesos_clase[presentes] = np.minimum(len(y) / (presentes.sum() * conteos[presentes]), cfg['peso_clase_max'])
     pesos_clase_t = torch.as_tensor(pesos_clase, device=dispositivo)
     xvt, yvt = [torch.as_tensor(a, device=dispositivo) for a in (xv, yv)]
@@ -64,17 +67,18 @@ def entrenar(x, y, w, xv, yv, cfg, semilla, perdida):
         modelo.eval()
         with torch.no_grad():
             suma = 0.
-            matriz = torch.zeros((3, 3), dtype=torch.int64, device=dispositivo)
+            matriz = torch.zeros((n_clases, n_clases), dtype=torch.int64, device=dispositivo)
             for i in range(0, len(xv), cfg['lote']):
                 logits_v = modelo(xvt[i:i + cfg['lote']])
                 y_lote = yvt[i:i + cfg['lote']]
                 suma += F.cross_entropy(logits_v, y_lote, reduction='sum').item()
-                matriz += torch.bincount(y_lote * 3 + logits_v.argmax(dim=1), minlength=9).reshape(3, 3)
+                matriz += torch.bincount(y_lote * n_clases + logits_v.argmax(dim=1), minlength=n_clases ** 2).reshape(n_clases, n_clases)
             validacion = suma / len(xv)
             matriz = matriz.cpu().numpy().astype(float)
             tp = np.diag(matriz)
             denominador = matriz.sum(axis=0) + matriz.sum(axis=1)
-            f1 = float(np.divide(2 * tp, denominador, out=np.zeros(3), where=denominador > 0).mean())
+            f1_clase = np.divide(2 * tp, denominador, out=np.zeros(n_clases), where=denominador > 0)
+            f1 = float(f1_clase[matriz.sum(axis=1) > 0].mean() if clases_dw else f1_clase.mean())
         historial.append(validacion)
         historia_f1.append(f1)
         if f1 > mejor:
@@ -90,12 +94,12 @@ def entrenar(x, y, w, xv, yv, cfg, semilla, perdida):
                                  'segundos': time.perf_counter() - inicio, 'dispositivo': str(dispositivo)}
 
 
-def resultados_completos(metricas, modelos, semillas, huella):
+def resultados_completos(metricas, modelos, semillas, huella, sufijo=''):
     import json
     variantes = ('crudo_ce', 'limpio_ce', 'limpio_sce', 'xgboost')
     for variante in variantes:
         for semilla in semillas:
-            nombre = f'dw_student_{variante}_{semilla}'
+            nombre = f'dw_student_{variante}_{semilla}{sufijo}'
             ruta = metricas / f'{nombre}.json'
             if not ruta.is_file() or not (modelos / f'{nombre}.pkl').is_file():
                 return False
@@ -118,7 +122,9 @@ def main():
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--isla', choices=['san_cristobal'], required=True)
+    parser.add_argument('--nueve-clases', action='store_true', help='Entrena v3 en nueve clases sin sobrescribir v1/v2')
     args = parser.parse_args()
+    sufijo = '_9c' if args.nueve_clases else ''
     cfg = yaml.safe_load((RAIZ / 'configs/dw_destilacion.yaml').read_text())
     etapa = yaml.safe_load((RAIZ / 'configs/stage1b.yaml').read_text())
     entrenamiento = etapa['anios']['entrenamiento']
@@ -149,28 +155,38 @@ def main():
     hash_config = huella.hexdigest()
     modelos = RAIZ / 'results/models'; modelos.mkdir(parents=True, exist_ok=True)
     metricas = RAIZ / 'results/metrics'; metricas.mkdir(parents=True, exist_ok=True)
-    if (modelos / 'dw_standardizer.json').is_file() and resultados_completos(
-            metricas, modelos, cfg['estudiante']['semillas'], hash_config):
+    normalizador_ruta = modelos / f'dw_standardizer{sufijo}.json'
+    if normalizador_ruta.is_file() and resultados_completos(
+            metricas, modelos, cfg['estudiante']['semillas'], hash_config, sufijo):
         print('Entrenamiento completo: reanudado sin recalcular')
         return
     torch.set_num_threads(2)
     datos = cargar_isla(args.isla, entrenamiento, 'entrenamiento', maximo_por_anio=maximo)
-    normalizador = ajustar_normalizador(datos, RAIZ / 'results/models/dw_standardizer.json')
+    normalizador = ajustar_normalizador(datos, normalizador_ruta)
     datos['x'][:, :12] = normalizador(datos['x'][:, :12])
     val = cargar_isla(args.isla, validacion, 'validacion', normalizador)
     for variante in ('crudo_ce', 'limpio_ce', 'limpio_sce', 'xgboost'):
         for semilla in cfg['estudiante']['semillas']:
-            nombre = f'dw_student_{variante}_{semilla}'
+            nombre = f'dw_student_{variante}_{semilla}{sufijo}'
             ruta = metricas / f'{nombre}.json'
             modelo_ruta = modelos / f'{nombre}.pkl'
             if ruta.exists() and modelo_ruta.exists() and json.loads(ruta.read_text()).get('hash') == hash_config:
                 print(f'{nombre}: reanudado', flush=True)
                 continue
             crudo = variante == 'crudo_ce'
-            mascara = np.isin(datos['cruda'], [1, 2, 3]) if crudo else datos['retenido'] & np.isin(datos['y'], [1, 2, 3])
-            mascara_v = np.isin(val['cruda'], [1, 2, 3]) if crudo else val['retenido'] & np.isin(val['y'], [1, 2, 3])
-            y = datos['cruda' if crudo else 'y'][mascara]
-            yv = val['cruda' if crudo else 'y'][mascara_v]
+            if args.nueve_clases:
+                from .dw_mensual import _clases
+                validas = np.arange(len(_clases()))
+                clave = 'cruda9' if crudo else 'y9'
+            else:
+                validas = [1, 2, 3]
+                clave = 'cruda' if crudo else 'y'
+            mascara = np.isin(datos[clave], validas)
+            mascara_v = np.isin(val[clave], validas)
+            if not crudo:
+                mascara &= datos['retenido']
+                mascara_v &= val['retenido']
+            y, yv = datos[clave][mascara], val[clave][mascara_v]
             if not len(y) or not len(yv):
                 raise ValueError(f'Sin etiquetas para {nombre}')
             if variante == 'xgboost':
@@ -182,9 +198,17 @@ def main():
             else:
                 modelo, resultado = entrenar(datos['x'][mascara], y, datos['peso'][mascara],
                                               val['x'][mascara_v], yv, cfg['estudiante'], semilla,
-                                              'sce' if variante == 'limpio_sce' else 'ce')
+                                              'sce' if variante == 'limpio_sce' else 'ce', clases_dw=args.nueve_clases)
             with modelo_ruta.open('wb') as archivo:
                 pickle.dump(modelo, archivo)
+            if args.nueve_clases:
+                from .dw_mensual import _clases
+                resultado['clases'] = _clases()
+                if variante == 'xgboost':
+                    from sklearn.metrics import f1_score
+                    presentes = np.unique(yv)
+                    resultado['mejor_f1_validacion'] = float(f1_score(yv, modelo.predict(val['x'][mascara_v]), labels=presentes, average='macro', zero_division=0))
+                resultado['soporte_validacion'] = np.bincount(yv, minlength=len(_clases())).tolist()
             resultado.update(hash=hash_config, anios_entrenamiento=entrenamiento, anios_validacion=validacion,
                              muestras_entrenamiento=int(mascara.sum()), muestras_validacion=int(mascara_v.sum()))
             ruta.write_text(json.dumps(resultado, indent=2, ensure_ascii=False) + '\n')

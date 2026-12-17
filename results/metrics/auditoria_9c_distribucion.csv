@@ -1,0 +1,505 @@
+isla,anio,clase,fuente,n,denominador_tierra,rotulo
+san_cristobal,2016,water,raw,6792,618554,agreement with Dynamic World
+san_cristobal,2016,water,clean,5836,618554,agreement with Dynamic World
+san_cristobal,2016,water,retained original,84,618554,agreement with Dynamic World
+san_cristobal,2016,water,retained clean,84,618554,agreement with Dynamic World
+san_cristobal,2016,trees,raw,207157,618554,agreement with Dynamic World
+san_cristobal,2016,trees,clean,207157,618554,agreement with Dynamic World
+san_cristobal,2016,trees,retained original,698,618554,agreement with Dynamic World
+san_cristobal,2016,trees,retained clean,698,618554,agreement with Dynamic World
+san_cristobal,2016,grass,raw,13375,618554,agreement with Dynamic World
+san_cristobal,2016,grass,clean,13375,618554,agreement with Dynamic World
+san_cristobal,2016,grass,retained original,239,618554,agreement with Dynamic World
+san_cristobal,2016,grass,retained clean,239,618554,agreement with Dynamic World
+san_cristobal,2016,flooded_vegetation,raw,4291,618554,agreement with Dynamic World
+san_cristobal,2016,flooded_vegetation,clean,4291,618554,agreement with Dynamic World
+san_cristobal,2016,flooded_vegetation,retained original,26,618554,agreement with Dynamic World
+san_cristobal,2016,flooded_vegetation,retained clean,26,618554,agreement with Dynamic World
+san_cristobal,2016,crops,raw,106204,618554,agreement with Dynamic World
+san_cristobal,2016,crops,clean,106198,618554,agreement with Dynamic World
+san_cristobal,2016,crops,retained original,509,618554,agreement with Dynamic World
+san_cristobal,2016,crops,retained clean,509,618554,agreement with Dynamic World
+san_cristobal,2016,shrub_and_scrub,raw,179482,618554,agreement with Dynamic World
+san_cristobal,2016,shrub_and_scrub,clean,179492,618554,agreement with Dynamic World
+san_cristobal,2016,shrub_and_scrub,retained original,2674,618554,agreement with Dynamic World
+san_cristobal,2016,shrub_and_scrub,retained clean,2674,618554,agreement with Dynamic World
+san_cristobal,2016,built,raw,5764,618554,agreement with Dynamic World
+san_cristobal,2016,built,clean,5757,618554,agreement with Dynamic World
+san_cristobal,2016,built,retained original,1011,618554,agreement with Dynamic World
+san_cristobal,2016,built,retained clean,1011,618554,agreement with Dynamic World
+san_cristobal,2016,bare,raw,42111,618554,agreement with Dynamic World
+san_cristobal,2016,bare,clean,48227,618554,agreement with Dynamic World
+san_cristobal,2016,bare,retained original,37,618554,agreement with Dynamic World
+san_cristobal,2016,bare,retained clean,195,618554,agreement with Dynamic World
+san_cristobal,2016,snow_and_ice,raw,5157,618554,agreement with Dynamic World
+san_cristobal,2016,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2016,snow_and_ice,retained original,158,618554,agreement with Dynamic World
+san_cristobal,2016,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2017,water,raw,5879,618554,agreement with Dynamic World
+san_cristobal,2017,water,clean,5697,618554,agreement with Dynamic World
+san_cristobal,2017,water,retained original,161,618554,agreement with Dynamic World
+san_cristobal,2017,water,retained clean,161,618554,agreement with Dynamic World
+san_cristobal,2017,trees,raw,277669,618554,agreement with Dynamic World
+san_cristobal,2017,trees,clean,277670,618554,agreement with Dynamic World
+san_cristobal,2017,trees,retained original,898,618554,agreement with Dynamic World
+san_cristobal,2017,trees,retained clean,898,618554,agreement with Dynamic World
+san_cristobal,2017,grass,raw,55002,618554,agreement with Dynamic World
+san_cristobal,2017,grass,clean,55002,618554,agreement with Dynamic World
+san_cristobal,2017,grass,retained original,0,618554,agreement with Dynamic World
+san_cristobal,2017,grass,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2017,flooded_vegetation,raw,4219,618554,agreement with Dynamic World
+san_cristobal,2017,flooded_vegetation,clean,4221,618554,agreement with Dynamic World
+san_cristobal,2017,flooded_vegetation,retained original,116,618554,agreement with Dynamic World
+san_cristobal,2017,flooded_vegetation,retained clean,116,618554,agreement with Dynamic World
+san_cristobal,2017,crops,raw,45155,618554,agreement with Dynamic World
+san_cristobal,2017,crops,clean,45140,618554,agreement with Dynamic World
+san_cristobal,2017,crops,retained original,931,618554,agreement with Dynamic World
+san_cristobal,2017,crops,retained clean,931,618554,agreement with Dynamic World
+san_cristobal,2017,shrub_and_scrub,raw,140849,618554,agreement with Dynamic World
+san_cristobal,2017,shrub_and_scrub,clean,140860,618554,agreement with Dynamic World
+san_cristobal,2017,shrub_and_scrub,retained original,2010,618554,agreement with Dynamic World
+san_cristobal,2017,shrub_and_scrub,retained clean,2010,618554,agreement with Dynamic World
+san_cristobal,2017,built,raw,4881,618554,agreement with Dynamic World
+san_cristobal,2017,built,clean,4871,618554,agreement with Dynamic World
+san_cristobal,2017,built,retained original,0,618554,agreement with Dynamic World
+san_cristobal,2017,built,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2017,bare,raw,29705,618554,agreement with Dynamic World
+san_cristobal,2017,bare,clean,35799,618554,agreement with Dynamic World
+san_cristobal,2017,bare,retained original,244,618554,agreement with Dynamic World
+san_cristobal,2017,bare,retained clean,260,618554,agreement with Dynamic World
+san_cristobal,2017,snow_and_ice,raw,5901,618554,agreement with Dynamic World
+san_cristobal,2017,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2017,snow_and_ice,retained original,16,618554,agreement with Dynamic World
+san_cristobal,2017,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2018,water,raw,5275,618554,agreement with Dynamic World
+san_cristobal,2018,water,clean,5228,618554,agreement with Dynamic World
+san_cristobal,2018,water,retained original,759,618554,agreement with Dynamic World
+san_cristobal,2018,water,retained clean,759,618554,agreement with Dynamic World
+san_cristobal,2018,trees,raw,343872,618554,agreement with Dynamic World
+san_cristobal,2018,trees,clean,343872,618554,agreement with Dynamic World
+san_cristobal,2018,trees,retained original,3870,618554,agreement with Dynamic World
+san_cristobal,2018,trees,retained clean,3870,618554,agreement with Dynamic World
+san_cristobal,2018,grass,raw,39260,618554,agreement with Dynamic World
+san_cristobal,2018,grass,clean,39260,618554,agreement with Dynamic World
+san_cristobal,2018,grass,retained original,241,618554,agreement with Dynamic World
+san_cristobal,2018,grass,retained clean,241,618554,agreement with Dynamic World
+san_cristobal,2018,flooded_vegetation,raw,5512,618554,agreement with Dynamic World
+san_cristobal,2018,flooded_vegetation,clean,5513,618554,agreement with Dynamic World
+san_cristobal,2018,flooded_vegetation,retained original,526,618554,agreement with Dynamic World
+san_cristobal,2018,flooded_vegetation,retained clean,526,618554,agreement with Dynamic World
+san_cristobal,2018,crops,raw,47011,618554,agreement with Dynamic World
+san_cristobal,2018,crops,clean,46992,618554,agreement with Dynamic World
+san_cristobal,2018,crops,retained original,1260,618554,agreement with Dynamic World
+san_cristobal,2018,crops,retained clean,1260,618554,agreement with Dynamic World
+san_cristobal,2018,shrub_and_scrub,raw,148596,618554,agreement with Dynamic World
+san_cristobal,2018,shrub_and_scrub,clean,148614,618554,agreement with Dynamic World
+san_cristobal,2018,shrub_and_scrub,retained original,8757,618554,agreement with Dynamic World
+san_cristobal,2018,shrub_and_scrub,retained clean,8757,618554,agreement with Dynamic World
+san_cristobal,2018,built,raw,5620,618554,agreement with Dynamic World
+san_cristobal,2018,built,clean,5610,618554,agreement with Dynamic World
+san_cristobal,2018,built,retained original,639,618554,agreement with Dynamic World
+san_cristobal,2018,built,retained clean,639,618554,agreement with Dynamic World
+san_cristobal,2018,bare,raw,22468,618554,agreement with Dynamic World
+san_cristobal,2018,bare,clean,23465,618554,agreement with Dynamic World
+san_cristobal,2018,bare,retained original,1234,618554,agreement with Dynamic World
+san_cristobal,2018,bare,retained clean,1313,618554,agreement with Dynamic World
+san_cristobal,2018,snow_and_ice,raw,940,618554,agreement with Dynamic World
+san_cristobal,2018,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2018,snow_and_ice,retained original,79,618554,agreement with Dynamic World
+san_cristobal,2018,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2019,water,raw,5417,618554,agreement with Dynamic World
+san_cristobal,2019,water,clean,5392,618554,agreement with Dynamic World
+san_cristobal,2019,water,retained original,1287,618554,agreement with Dynamic World
+san_cristobal,2019,water,retained clean,1291,618554,agreement with Dynamic World
+san_cristobal,2019,trees,raw,309649,618554,agreement with Dynamic World
+san_cristobal,2019,trees,clean,309654,618554,agreement with Dynamic World
+san_cristobal,2019,trees,retained original,46674,618554,agreement with Dynamic World
+san_cristobal,2019,trees,retained clean,46674,618554,agreement with Dynamic World
+san_cristobal,2019,grass,raw,35194,618554,agreement with Dynamic World
+san_cristobal,2019,grass,clean,35195,618554,agreement with Dynamic World
+san_cristobal,2019,grass,retained original,2842,618554,agreement with Dynamic World
+san_cristobal,2019,grass,retained clean,2842,618554,agreement with Dynamic World
+san_cristobal,2019,flooded_vegetation,raw,6744,618554,agreement with Dynamic World
+san_cristobal,2019,flooded_vegetation,clean,6744,618554,agreement with Dynamic World
+san_cristobal,2019,flooded_vegetation,retained original,1372,618554,agreement with Dynamic World
+san_cristobal,2019,flooded_vegetation,retained clean,1372,618554,agreement with Dynamic World
+san_cristobal,2019,crops,raw,68494,618554,agreement with Dynamic World
+san_cristobal,2019,crops,clean,68462,618554,agreement with Dynamic World
+san_cristobal,2019,crops,retained original,11818,618554,agreement with Dynamic World
+san_cristobal,2019,crops,retained clean,11818,618554,agreement with Dynamic World
+san_cristobal,2019,shrub_and_scrub,raw,163803,618554,agreement with Dynamic World
+san_cristobal,2019,shrub_and_scrub,clean,163831,618554,agreement with Dynamic World
+san_cristobal,2019,shrub_and_scrub,retained original,20804,618554,agreement with Dynamic World
+san_cristobal,2019,shrub_and_scrub,retained clean,20804,618554,agreement with Dynamic World
+san_cristobal,2019,built,raw,4920,618554,agreement with Dynamic World
+san_cristobal,2019,built,clean,4910,618554,agreement with Dynamic World
+san_cristobal,2019,built,retained original,1410,618554,agreement with Dynamic World
+san_cristobal,2019,built,retained clean,1406,618554,agreement with Dynamic World
+san_cristobal,2019,bare,raw,23801,618554,agreement with Dynamic World
+san_cristobal,2019,bare,clean,24366,618554,agreement with Dynamic World
+san_cristobal,2019,bare,retained original,6780,618554,agreement with Dynamic World
+san_cristobal,2019,bare,retained clean,6821,618554,agreement with Dynamic World
+san_cristobal,2019,snow_and_ice,raw,532,618554,agreement with Dynamic World
+san_cristobal,2019,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2019,snow_and_ice,retained original,41,618554,agreement with Dynamic World
+san_cristobal,2019,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2020,water,raw,5562,618554,agreement with Dynamic World
+san_cristobal,2020,water,clean,5491,618554,agreement with Dynamic World
+san_cristobal,2020,water,retained original,1492,618554,agreement with Dynamic World
+san_cristobal,2020,water,retained clean,1495,618554,agreement with Dynamic World
+san_cristobal,2020,trees,raw,318583,618554,agreement with Dynamic World
+san_cristobal,2020,trees,clean,318583,618554,agreement with Dynamic World
+san_cristobal,2020,trees,retained original,49835,618554,agreement with Dynamic World
+san_cristobal,2020,trees,retained clean,49835,618554,agreement with Dynamic World
+san_cristobal,2020,grass,raw,22540,618554,agreement with Dynamic World
+san_cristobal,2020,grass,clean,22540,618554,agreement with Dynamic World
+san_cristobal,2020,grass,retained original,4811,618554,agreement with Dynamic World
+san_cristobal,2020,grass,retained clean,4811,618554,agreement with Dynamic World
+san_cristobal,2020,flooded_vegetation,raw,7389,618554,agreement with Dynamic World
+san_cristobal,2020,flooded_vegetation,clean,7391,618554,agreement with Dynamic World
+san_cristobal,2020,flooded_vegetation,retained original,1634,618554,agreement with Dynamic World
+san_cristobal,2020,flooded_vegetation,retained clean,1634,618554,agreement with Dynamic World
+san_cristobal,2020,crops,raw,78749,618554,agreement with Dynamic World
+san_cristobal,2020,crops,clean,78732,618554,agreement with Dynamic World
+san_cristobal,2020,crops,retained original,32542,618554,agreement with Dynamic World
+san_cristobal,2020,crops,retained clean,32542,618554,agreement with Dynamic World
+san_cristobal,2020,shrub_and_scrub,raw,152928,618554,agreement with Dynamic World
+san_cristobal,2020,shrub_and_scrub,clean,152949,618554,agreement with Dynamic World
+san_cristobal,2020,shrub_and_scrub,retained original,46606,618554,agreement with Dynamic World
+san_cristobal,2020,shrub_and_scrub,retained clean,46606,618554,agreement with Dynamic World
+san_cristobal,2020,built,raw,5450,618554,agreement with Dynamic World
+san_cristobal,2020,built,clean,5441,618554,agreement with Dynamic World
+san_cristobal,2020,built,retained original,1427,618554,agreement with Dynamic World
+san_cristobal,2020,built,retained clean,1424,618554,agreement with Dynamic World
+san_cristobal,2020,bare,raw,26268,618554,agreement with Dynamic World
+san_cristobal,2020,bare,clean,27348,618554,agreement with Dynamic World
+san_cristobal,2020,bare,retained original,6860,618554,agreement with Dynamic World
+san_cristobal,2020,bare,retained clean,7039,618554,agreement with Dynamic World
+san_cristobal,2020,snow_and_ice,raw,1006,618554,agreement with Dynamic World
+san_cristobal,2020,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2020,snow_and_ice,retained original,179,618554,agreement with Dynamic World
+san_cristobal,2020,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2022,water,raw,5241,618554,agreement with Dynamic World
+san_cristobal,2022,water,clean,5183,618554,agreement with Dynamic World
+san_cristobal,2022,water,retained original,1121,618554,agreement with Dynamic World
+san_cristobal,2022,water,retained clean,1121,618554,agreement with Dynamic World
+san_cristobal,2022,trees,raw,232933,618554,agreement with Dynamic World
+san_cristobal,2022,trees,clean,232933,618554,agreement with Dynamic World
+san_cristobal,2022,trees,retained original,30111,618554,agreement with Dynamic World
+san_cristobal,2022,trees,retained clean,30111,618554,agreement with Dynamic World
+san_cristobal,2022,grass,raw,23909,618554,agreement with Dynamic World
+san_cristobal,2022,grass,clean,23909,618554,agreement with Dynamic World
+san_cristobal,2022,grass,retained original,261,618554,agreement with Dynamic World
+san_cristobal,2022,grass,retained clean,261,618554,agreement with Dynamic World
+san_cristobal,2022,flooded_vegetation,raw,5419,618554,agreement with Dynamic World
+san_cristobal,2022,flooded_vegetation,clean,5422,618554,agreement with Dynamic World
+san_cristobal,2022,flooded_vegetation,retained original,847,618554,agreement with Dynamic World
+san_cristobal,2022,flooded_vegetation,retained clean,847,618554,agreement with Dynamic World
+san_cristobal,2022,crops,raw,114970,618554,agreement with Dynamic World
+san_cristobal,2022,crops,clean,114957,618554,agreement with Dynamic World
+san_cristobal,2022,crops,retained original,17231,618554,agreement with Dynamic World
+san_cristobal,2022,crops,retained clean,17231,618554,agreement with Dynamic World
+san_cristobal,2022,shrub_and_scrub,raw,184454,618554,agreement with Dynamic World
+san_cristobal,2022,shrub_and_scrub,clean,184463,618554,agreement with Dynamic World
+san_cristobal,2022,shrub_and_scrub,retained original,19232,618554,agreement with Dynamic World
+san_cristobal,2022,shrub_and_scrub,retained clean,19232,618554,agreement with Dynamic World
+san_cristobal,2022,built,raw,5919,618554,agreement with Dynamic World
+san_cristobal,2022,built,clean,5910,618554,agreement with Dynamic World
+san_cristobal,2022,built,retained original,1474,618554,agreement with Dynamic World
+san_cristobal,2022,built,retained clean,1474,618554,agreement with Dynamic World
+san_cristobal,2022,bare,raw,34110,618554,agreement with Dynamic World
+san_cristobal,2022,bare,clean,36636,618554,agreement with Dynamic World
+san_cristobal,2022,bare,retained original,4871,618554,agreement with Dynamic World
+san_cristobal,2022,bare,retained clean,4978,618554,agreement with Dynamic World
+san_cristobal,2022,snow_and_ice,raw,2458,618554,agreement with Dynamic World
+san_cristobal,2022,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2022,snow_and_ice,retained original,107,618554,agreement with Dynamic World
+san_cristobal,2022,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2023,water,raw,5372,618554,agreement with Dynamic World
+san_cristobal,2023,water,clean,5338,618554,agreement with Dynamic World
+san_cristobal,2023,water,retained original,1517,618554,agreement with Dynamic World
+san_cristobal,2023,water,retained clean,1517,618554,agreement with Dynamic World
+san_cristobal,2023,trees,raw,352788,618554,agreement with Dynamic World
+san_cristobal,2023,trees,clean,352789,618554,agreement with Dynamic World
+san_cristobal,2023,trees,retained original,37184,618554,agreement with Dynamic World
+san_cristobal,2023,trees,retained clean,37184,618554,agreement with Dynamic World
+san_cristobal,2023,grass,raw,31002,618554,agreement with Dynamic World
+san_cristobal,2023,grass,clean,31002,618554,agreement with Dynamic World
+san_cristobal,2023,grass,retained original,1956,618554,agreement with Dynamic World
+san_cristobal,2023,grass,retained clean,1956,618554,agreement with Dynamic World
+san_cristobal,2023,flooded_vegetation,raw,8330,618554,agreement with Dynamic World
+san_cristobal,2023,flooded_vegetation,clean,8336,618554,agreement with Dynamic World
+san_cristobal,2023,flooded_vegetation,retained original,1407,618554,agreement with Dynamic World
+san_cristobal,2023,flooded_vegetation,retained clean,1409,618554,agreement with Dynamic World
+san_cristobal,2023,crops,raw,61021,618554,agreement with Dynamic World
+san_cristobal,2023,crops,clean,61010,618554,agreement with Dynamic World
+san_cristobal,2023,crops,retained original,9657,618554,agreement with Dynamic World
+san_cristobal,2023,crops,retained clean,9650,618554,agreement with Dynamic World
+san_cristobal,2023,shrub_and_scrub,raw,131326,618554,agreement with Dynamic World
+san_cristobal,2023,shrub_and_scrub,clean,131339,618554,agreement with Dynamic World
+san_cristobal,2023,shrub_and_scrub,retained original,19667,618554,agreement with Dynamic World
+san_cristobal,2023,shrub_and_scrub,retained clean,19672,618554,agreement with Dynamic World
+san_cristobal,2023,built,raw,5167,618554,agreement with Dynamic World
+san_cristobal,2023,built,clean,5158,618554,agreement with Dynamic World
+san_cristobal,2023,built,retained original,251,618554,agreement with Dynamic World
+san_cristobal,2023,built,retained clean,251,618554,agreement with Dynamic World
+san_cristobal,2023,bare,raw,22750,618554,agreement with Dynamic World
+san_cristobal,2023,bare,clean,23582,618554,agreement with Dynamic World
+san_cristobal,2023,bare,retained original,3693,618554,agreement with Dynamic World
+san_cristobal,2023,bare,retained clean,3766,618554,agreement with Dynamic World
+san_cristobal,2023,snow_and_ice,raw,798,618554,agreement with Dynamic World
+san_cristobal,2023,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2023,snow_and_ice,retained original,73,618554,agreement with Dynamic World
+san_cristobal,2023,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+san_cristobal,2024,water,raw,5221,618554,agreement with Dynamic World
+san_cristobal,2024,water,clean,5158,618554,agreement with Dynamic World
+san_cristobal,2024,water,retained original,1070,618554,agreement with Dynamic World
+san_cristobal,2024,water,retained clean,1070,618554,agreement with Dynamic World
+san_cristobal,2024,trees,raw,415747,618554,agreement with Dynamic World
+san_cristobal,2024,trees,clean,415748,618554,agreement with Dynamic World
+san_cristobal,2024,trees,retained original,48294,618554,agreement with Dynamic World
+san_cristobal,2024,trees,retained clean,48294,618554,agreement with Dynamic World
+san_cristobal,2024,grass,raw,18915,618554,agreement with Dynamic World
+san_cristobal,2024,grass,clean,18915,618554,agreement with Dynamic World
+san_cristobal,2024,grass,retained original,1099,618554,agreement with Dynamic World
+san_cristobal,2024,grass,retained clean,1099,618554,agreement with Dynamic World
+san_cristobal,2024,flooded_vegetation,raw,8284,618554,agreement with Dynamic World
+san_cristobal,2024,flooded_vegetation,clean,8284,618554,agreement with Dynamic World
+san_cristobal,2024,flooded_vegetation,retained original,1215,618554,agreement with Dynamic World
+san_cristobal,2024,flooded_vegetation,retained clean,1215,618554,agreement with Dynamic World
+san_cristobal,2024,crops,raw,38540,618554,agreement with Dynamic World
+san_cristobal,2024,crops,clean,38523,618554,agreement with Dynamic World
+san_cristobal,2024,crops,retained original,8929,618554,agreement with Dynamic World
+san_cristobal,2024,crops,retained clean,8913,618554,agreement with Dynamic World
+san_cristobal,2024,shrub_and_scrub,raw,105443,618554,agreement with Dynamic World
+san_cristobal,2024,shrub_and_scrub,clean,105468,618554,agreement with Dynamic World
+san_cristobal,2024,shrub_and_scrub,retained original,13796,618554,agreement with Dynamic World
+san_cristobal,2024,shrub_and_scrub,retained clean,13812,618554,agreement with Dynamic World
+san_cristobal,2024,built,raw,5360,618554,agreement with Dynamic World
+san_cristobal,2024,built,clean,5351,618554,agreement with Dynamic World
+san_cristobal,2024,built,retained original,1842,618554,agreement with Dynamic World
+san_cristobal,2024,built,retained clean,1842,618554,agreement with Dynamic World
+san_cristobal,2024,bare,raw,20351,618554,agreement with Dynamic World
+san_cristobal,2024,bare,clean,21107,618554,agreement with Dynamic World
+san_cristobal,2024,bare,retained original,3773,618554,agreement with Dynamic World
+san_cristobal,2024,bare,retained clean,3897,618554,agreement with Dynamic World
+san_cristobal,2024,snow_and_ice,raw,693,618554,agreement with Dynamic World
+san_cristobal,2024,snow_and_ice,clean,0,618554,agreement with Dynamic World
+san_cristobal,2024,snow_and_ice,retained original,124,618554,agreement with Dynamic World
+san_cristobal,2024,snow_and_ice,retained clean,0,618554,agreement with Dynamic World
+fernandina,2022,water,raw,273712,716741,agreement with Dynamic World
+fernandina,2022,water,clean,245862,716741,agreement with Dynamic World
+fernandina,2022,water,retained original,152648,716741,agreement with Dynamic World
+fernandina,2022,water,retained clean,152648,716741,agreement with Dynamic World
+fernandina,2022,trees,raw,45753,716741,agreement with Dynamic World
+fernandina,2022,trees,clean,47366,716741,agreement with Dynamic World
+fernandina,2022,trees,retained original,178,716741,agreement with Dynamic World
+fernandina,2022,trees,retained clean,601,716741,agreement with Dynamic World
+fernandina,2022,grass,raw,12458,716741,agreement with Dynamic World
+fernandina,2022,grass,clean,12661,716741,agreement with Dynamic World
+fernandina,2022,grass,retained original,930,716741,agreement with Dynamic World
+fernandina,2022,grass,retained clean,952,716741,agreement with Dynamic World
+fernandina,2022,flooded_vegetation,raw,22330,716741,agreement with Dynamic World
+fernandina,2022,flooded_vegetation,clean,22411,716741,agreement with Dynamic World
+fernandina,2022,flooded_vegetation,retained original,5776,716741,agreement with Dynamic World
+fernandina,2022,flooded_vegetation,retained clean,5779,716741,agreement with Dynamic World
+fernandina,2022,crops,raw,7440,716741,agreement with Dynamic World
+fernandina,2022,crops,clean,0,716741,agreement with Dynamic World
+fernandina,2022,crops,retained original,875,716741,agreement with Dynamic World
+fernandina,2022,crops,retained clean,0,716741,agreement with Dynamic World
+fernandina,2022,shrub_and_scrub,raw,99182,716741,agreement with Dynamic World
+fernandina,2022,shrub_and_scrub,clean,101104,716741,agreement with Dynamic World
+fernandina,2022,shrub_and_scrub,retained original,26254,716741,agreement with Dynamic World
+fernandina,2022,shrub_and_scrub,retained clean,26347,716741,agreement with Dynamic World
+fernandina,2022,built,raw,162,716741,agreement with Dynamic World
+fernandina,2022,built,clean,0,716741,agreement with Dynamic World
+fernandina,2022,built,retained original,7,716741,agreement with Dynamic World
+fernandina,2022,built,retained clean,0,716741,agreement with Dynamic World
+fernandina,2022,bare,raw,255327,716741,agreement with Dynamic World
+fernandina,2022,bare,clean,287337,716741,agreement with Dynamic World
+fernandina,2022,bare,retained original,21480,716741,agreement with Dynamic World
+fernandina,2022,bare,retained clean,21870,716741,agreement with Dynamic World
+fernandina,2022,snow_and_ice,raw,377,716741,agreement with Dynamic World
+fernandina,2022,snow_and_ice,clean,0,716741,agreement with Dynamic World
+fernandina,2022,snow_and_ice,retained original,49,716741,agreement with Dynamic World
+fernandina,2022,snow_and_ice,retained clean,0,716741,agreement with Dynamic World
+fernandina,2023,water,raw,286969,716741,agreement with Dynamic World
+fernandina,2023,water,clean,258080,716741,agreement with Dynamic World
+fernandina,2023,water,retained original,174423,716741,agreement with Dynamic World
+fernandina,2023,water,retained clean,174423,716741,agreement with Dynamic World
+fernandina,2023,trees,raw,77379,716741,agreement with Dynamic World
+fernandina,2023,trees,clean,77786,716741,agreement with Dynamic World
+fernandina,2023,trees,retained original,256,716741,agreement with Dynamic World
+fernandina,2023,trees,retained clean,256,716741,agreement with Dynamic World
+fernandina,2023,grass,raw,17869,716741,agreement with Dynamic World
+fernandina,2023,grass,clean,18140,716741,agreement with Dynamic World
+fernandina,2023,grass,retained original,214,716741,agreement with Dynamic World
+fernandina,2023,grass,retained clean,216,716741,agreement with Dynamic World
+fernandina,2023,flooded_vegetation,raw,22154,716741,agreement with Dynamic World
+fernandina,2023,flooded_vegetation,clean,22259,716741,agreement with Dynamic World
+fernandina,2023,flooded_vegetation,retained original,3682,716741,agreement with Dynamic World
+fernandina,2023,flooded_vegetation,retained clean,3682,716741,agreement with Dynamic World
+fernandina,2023,crops,raw,6316,716741,agreement with Dynamic World
+fernandina,2023,crops,clean,0,716741,agreement with Dynamic World
+fernandina,2023,crops,retained original,31,716741,agreement with Dynamic World
+fernandina,2023,crops,retained clean,0,716741,agreement with Dynamic World
+fernandina,2023,shrub_and_scrub,raw,80353,716741,agreement with Dynamic World
+fernandina,2023,shrub_and_scrub,clean,82154,716741,agreement with Dynamic World
+fernandina,2023,shrub_and_scrub,retained original,8051,716741,agreement with Dynamic World
+fernandina,2023,shrub_and_scrub,retained clean,8054,716741,agreement with Dynamic World
+fernandina,2023,built,raw,280,716741,agreement with Dynamic World
+fernandina,2023,built,clean,0,716741,agreement with Dynamic World
+fernandina,2023,built,retained original,5,716741,agreement with Dynamic World
+fernandina,2023,built,retained clean,0,716741,agreement with Dynamic World
+fernandina,2023,bare,raw,223579,716741,agreement with Dynamic World
+fernandina,2023,bare,clean,258322,716741,agreement with Dynamic World
+fernandina,2023,bare,retained original,21487,716741,agreement with Dynamic World
+fernandina,2023,bare,retained clean,21672,716741,agreement with Dynamic World
+fernandina,2023,snow_and_ice,raw,1842,716741,agreement with Dynamic World
+fernandina,2023,snow_and_ice,clean,0,716741,agreement with Dynamic World
+fernandina,2023,snow_and_ice,retained original,154,716741,agreement with Dynamic World
+fernandina,2023,snow_and_ice,retained clean,0,716741,agreement with Dynamic World
+fernandina,2024,water,raw,262950,716741,agreement with Dynamic World
+fernandina,2024,water,clean,237097,716741,agreement with Dynamic World
+fernandina,2024,water,retained original,162330,716741,agreement with Dynamic World
+fernandina,2024,water,retained clean,162330,716741,agreement with Dynamic World
+fernandina,2024,trees,raw,61386,716741,agreement with Dynamic World
+fernandina,2024,trees,clean,61964,716741,agreement with Dynamic World
+fernandina,2024,trees,retained original,202,716741,agreement with Dynamic World
+fernandina,2024,trees,retained clean,260,716741,agreement with Dynamic World
+fernandina,2024,grass,raw,9029,716741,agreement with Dynamic World
+fernandina,2024,grass,clean,9135,716741,agreement with Dynamic World
+fernandina,2024,grass,retained original,2466,716741,agreement with Dynamic World
+fernandina,2024,grass,retained clean,2475,716741,agreement with Dynamic World
+fernandina,2024,flooded_vegetation,raw,25612,716741,agreement with Dynamic World
+fernandina,2024,flooded_vegetation,clean,25727,716741,agreement with Dynamic World
+fernandina,2024,flooded_vegetation,retained original,6966,716741,agreement with Dynamic World
+fernandina,2024,flooded_vegetation,retained clean,6967,716741,agreement with Dynamic World
+fernandina,2024,crops,raw,5646,716741,agreement with Dynamic World
+fernandina,2024,crops,clean,0,716741,agreement with Dynamic World
+fernandina,2024,crops,retained original,1186,716741,agreement with Dynamic World
+fernandina,2024,crops,retained clean,0,716741,agreement with Dynamic World
+fernandina,2024,shrub_and_scrub,raw,101028,716741,agreement with Dynamic World
+fernandina,2024,shrub_and_scrub,clean,102061,716741,agreement with Dynamic World
+fernandina,2024,shrub_and_scrub,retained original,26860,716741,agreement with Dynamic World
+fernandina,2024,shrub_and_scrub,retained clean,27042,716741,agreement with Dynamic World
+fernandina,2024,built,raw,245,716741,agreement with Dynamic World
+fernandina,2024,built,clean,0,716741,agreement with Dynamic World
+fernandina,2024,built,retained original,0,716741,agreement with Dynamic World
+fernandina,2024,built,retained clean,0,716741,agreement with Dynamic World
+fernandina,2024,bare,raw,250465,716741,agreement with Dynamic World
+fernandina,2024,bare,clean,280757,716741,agreement with Dynamic World
+fernandina,2024,bare,retained original,26948,716741,agreement with Dynamic World
+fernandina,2024,bare,retained clean,27964,716741,agreement with Dynamic World
+fernandina,2024,snow_and_ice,raw,380,716741,agreement with Dynamic World
+fernandina,2024,snow_and_ice,clean,0,716741,agreement with Dynamic World
+fernandina,2024,snow_and_ice,retained original,80,716741,agreement with Dynamic World
+fernandina,2024,snow_and_ice,retained clean,0,716741,agreement with Dynamic World
+isabela,2022,water,raw,869453,5232099,agreement with Dynamic World
+isabela,2022,water,clean,763531,5232099,agreement with Dynamic World
+isabela,2022,water,retained original,319690,5232099,agreement with Dynamic World
+isabela,2022,water,retained clean,319690,5232099,agreement with Dynamic World
+isabela,2022,trees,raw,1173396,5232099,agreement with Dynamic World
+isabela,2022,trees,clean,1173527,5232099,agreement with Dynamic World
+isabela,2022,trees,retained original,37729,5232099,agreement with Dynamic World
+isabela,2022,trees,retained clean,37744,5232099,agreement with Dynamic World
+isabela,2022,grass,raw,128418,5232099,agreement with Dynamic World
+isabela,2022,grass,clean,128744,5232099,agreement with Dynamic World
+isabela,2022,grass,retained original,14963,5232099,agreement with Dynamic World
+isabela,2022,grass,retained clean,15081,5232099,agreement with Dynamic World
+isabela,2022,flooded_vegetation,raw,275857,5232099,agreement with Dynamic World
+isabela,2022,flooded_vegetation,clean,275878,5232099,agreement with Dynamic World
+isabela,2022,flooded_vegetation,retained original,49479,5232099,agreement with Dynamic World
+isabela,2022,flooded_vegetation,retained clean,49487,5232099,agreement with Dynamic World
+isabela,2022,crops,raw,49605,5232099,agreement with Dynamic World
+isabela,2022,crops,clean,48542,5232099,agreement with Dynamic World
+isabela,2022,crops,retained original,12036,5232099,agreement with Dynamic World
+isabela,2022,crops,retained clean,11681,5232099,agreement with Dynamic World
+isabela,2022,shrub_and_scrub,raw,1019545,5232099,agreement with Dynamic World
+isabela,2022,shrub_and_scrub,clean,1020055,5232099,agreement with Dynamic World
+isabela,2022,shrub_and_scrub,retained original,202661,5232099,agreement with Dynamic World
+isabela,2022,shrub_and_scrub,retained clean,202820,5232099,agreement with Dynamic World
+isabela,2022,built,raw,3617,5232099,agreement with Dynamic World
+isabela,2022,built,clean,3566,5232099,agreement with Dynamic World
+isabela,2022,built,retained original,1185,5232099,agreement with Dynamic World
+isabela,2022,built,retained clean,1185,5232099,agreement with Dynamic World
+isabela,2022,bare,raw,1630149,5232099,agreement with Dynamic World
+isabela,2022,bare,clean,1744697,5232099,agreement with Dynamic World
+isabela,2022,bare,retained original,147996,5232099,agreement with Dynamic World
+isabela,2022,bare,retained clean,148271,5232099,agreement with Dynamic World
+isabela,2022,snow_and_ice,raw,8500,5232099,agreement with Dynamic World
+isabela,2022,snow_and_ice,clean,0,5232099,agreement with Dynamic World
+isabela,2022,snow_and_ice,retained original,220,5232099,agreement with Dynamic World
+isabela,2022,snow_and_ice,retained clean,0,5232099,agreement with Dynamic World
+isabela,2023,water,raw,988547,5232099,agreement with Dynamic World
+isabela,2023,water,clean,877620,5232099,agreement with Dynamic World
+isabela,2023,water,retained original,414823,5232099,agreement with Dynamic World
+isabela,2023,water,retained clean,414823,5232099,agreement with Dynamic World
+isabela,2023,trees,raw,1669210,5232099,agreement with Dynamic World
+isabela,2023,trees,clean,1669403,5232099,agreement with Dynamic World
+isabela,2023,trees,retained original,57106,5232099,agreement with Dynamic World
+isabela,2023,trees,retained clean,57169,5232099,agreement with Dynamic World
+isabela,2023,grass,raw,240858,5232099,agreement with Dynamic World
+isabela,2023,grass,clean,241113,5232099,agreement with Dynamic World
+isabela,2023,grass,retained original,17800,5232099,agreement with Dynamic World
+isabela,2023,grass,retained clean,17876,5232099,agreement with Dynamic World
+isabela,2023,flooded_vegetation,raw,264015,5232099,agreement with Dynamic World
+isabela,2023,flooded_vegetation,clean,264039,5232099,agreement with Dynamic World
+isabela,2023,flooded_vegetation,retained original,58589,5232099,agreement with Dynamic World
+isabela,2023,flooded_vegetation,retained clean,58596,5232099,agreement with Dynamic World
+isabela,2023,crops,raw,28084,5232099,agreement with Dynamic World
+isabela,2023,crops,clean,27104,5232099,agreement with Dynamic World
+isabela,2023,crops,retained original,3900,5232099,agreement with Dynamic World
+isabela,2023,crops,retained clean,3524,5232099,agreement with Dynamic World
+isabela,2023,shrub_and_scrub,raw,544878,5232099,agreement with Dynamic World
+isabela,2023,shrub_and_scrub,clean,545205,5232099,agreement with Dynamic World
+isabela,2023,shrub_and_scrub,retained original,71487,5232099,agreement with Dynamic World
+isabela,2023,shrub_and_scrub,retained clean,71578,5232099,agreement with Dynamic World
+isabela,2023,built,raw,3730,5232099,agreement with Dynamic World
+isabela,2023,built,clean,3700,5232099,agreement with Dynamic World
+isabela,2023,built,retained original,88,5232099,agreement with Dynamic World
+isabela,2023,built,retained clean,88,5232099,agreement with Dynamic World
+isabela,2023,bare,raw,1333234,5232099,agreement with Dynamic World
+isabela,2023,bare,clean,1456050,5232099,agreement with Dynamic World
+isabela,2023,bare,retained original,116816,5232099,agreement with Dynamic World
+isabela,2023,bare,retained clean,117163,5232099,agreement with Dynamic World
+isabela,2023,snow_and_ice,raw,11678,5232099,agreement with Dynamic World
+isabela,2023,snow_and_ice,clean,0,5232099,agreement with Dynamic World
+isabela,2023,snow_and_ice,retained original,208,5232099,agreement with Dynamic World
+isabela,2023,snow_and_ice,retained clean,0,5232099,agreement with Dynamic World
+isabela,2024,water,raw,821873,5232099,agreement with Dynamic World
+isabela,2024,water,clean,735797,5232099,agreement with Dynamic World
+isabela,2024,water,retained original,405168,5232099,agreement with Dynamic World
+isabela,2024,water,retained clean,405168,5232099,agreement with Dynamic World
+isabela,2024,trees,raw,1678701,5232099,agreement with Dynamic World
+isabela,2024,trees,clean,1678819,5232099,agreement with Dynamic World
+isabela,2024,trees,retained original,106847,5232099,agreement with Dynamic World
+isabela,2024,trees,retained clean,106885,5232099,agreement with Dynamic World
+isabela,2024,grass,raw,125654,5232099,agreement with Dynamic World
+isabela,2024,grass,clean,125769,5232099,agreement with Dynamic World
+isabela,2024,grass,retained original,19523,5232099,agreement with Dynamic World
+isabela,2024,grass,retained clean,19525,5232099,agreement with Dynamic World
+isabela,2024,flooded_vegetation,raw,234278,5232099,agreement with Dynamic World
+isabela,2024,flooded_vegetation,clean,234293,5232099,agreement with Dynamic World
+isabela,2024,flooded_vegetation,retained original,64175,5232099,agreement with Dynamic World
+isabela,2024,flooded_vegetation,retained clean,64175,5232099,agreement with Dynamic World
+isabela,2024,crops,raw,31529,5232099,agreement with Dynamic World
+isabela,2024,crops,clean,30724,5232099,agreement with Dynamic World
+isabela,2024,crops,retained original,8373,5232099,agreement with Dynamic World
+isabela,2024,crops,retained clean,8133,5232099,agreement with Dynamic World
+isabela,2024,shrub_and_scrub,raw,789807,5232099,agreement with Dynamic World
+isabela,2024,shrub_and_scrub,clean,790117,5232099,agreement with Dynamic World
+isabela,2024,shrub_and_scrub,retained original,178636,5232099,agreement with Dynamic World
+isabela,2024,shrub_and_scrub,retained clean,178697,5232099,agreement with Dynamic World
+isabela,2024,built,raw,3053,5232099,agreement with Dynamic World
+isabela,2024,built,clean,3045,5232099,agreement with Dynamic World
+isabela,2024,built,retained original,195,5232099,agreement with Dynamic World
+isabela,2024,built,retained clean,195,5232099,agreement with Dynamic World
+isabela,2024,bare,raw,1530397,5232099,agreement with Dynamic World
+isabela,2024,bare,clean,1622034,5232099,agreement with Dynamic World
+isabela,2024,bare,retained original,194095,5232099,agreement with Dynamic World
+isabela,2024,bare,retained clean,194483,5232099,agreement with Dynamic World
+isabela,2024,snow_and_ice,raw,5306,5232099,agreement with Dynamic World
+isabela,2024,snow_and_ice,clean,0,5232099,agreement with Dynamic World
+isabela,2024,snow_and_ice,retained original,249,5232099,agreement with Dynamic World
+isabela,2024,snow_and_ice,retained clean,0,5232099,agreement with Dynamic World

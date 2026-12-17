@@ -1,0 +1,46 @@
+isla,clase,fuente,n_puntos_o_pixeles,puede_evaluar,rotulo
+san_cristobal,water,WorldCover intersection Esri,541037,True,independent validation
+san_cristobal,trees,WorldCover intersection Esri,541037,False,independent validation
+san_cristobal,grass,WorldCover intersection Esri,541037,False,independent validation
+san_cristobal,flooded_vegetation,WorldCover intersection Esri,541037,False,independent validation
+san_cristobal,crops,WorldCover intersection Esri,541037,False,independent validation
+san_cristobal,shrub_and_scrub,WorldCover intersection Esri,541037,False,independent validation
+san_cristobal,built,WorldCover intersection Esri,541037,False,independent validation
+san_cristobal,bare,WorldCover intersection Esri,541037,False,independent validation
+san_cristobal,snow_and_ice,WorldCover intersection Esri,541037,False,independent validation
+fernandina,water,WorldCover intersection Esri,513827,True,independent validation
+fernandina,trees,WorldCover intersection Esri,513827,False,independent validation
+fernandina,grass,WorldCover intersection Esri,513827,False,independent validation
+fernandina,flooded_vegetation,WorldCover intersection Esri,513827,False,independent validation
+fernandina,crops,WorldCover intersection Esri,513827,False,independent validation
+fernandina,shrub_and_scrub,WorldCover intersection Esri,513827,False,independent validation
+fernandina,built,WorldCover intersection Esri,513827,False,independent validation
+fernandina,bare,WorldCover intersection Esri,513827,False,independent validation
+fernandina,snow_and_ice,WorldCover intersection Esri,513827,False,independent validation
+fernandina,water,manual photointerpretation,448,True,independent validation
+fernandina,trees,manual photointerpretation,448,False,independent validation
+fernandina,grass,manual photointerpretation,448,False,independent validation
+fernandina,flooded_vegetation,manual photointerpretation,448,False,independent validation
+fernandina,crops,manual photointerpretation,448,False,independent validation
+fernandina,shrub_and_scrub,manual photointerpretation,448,False,independent validation
+fernandina,built,manual photointerpretation,448,False,independent validation
+fernandina,bare,manual photointerpretation,448,False,independent validation
+fernandina,snow_and_ice,manual photointerpretation,448,False,independent validation
+isabela,water,WorldCover intersection Esri,3603076,True,independent validation
+isabela,trees,WorldCover intersection Esri,3603076,False,independent validation
+isabela,grass,WorldCover intersection Esri,3603076,False,independent validation
+isabela,flooded_vegetation,WorldCover intersection Esri,3603076,False,independent validation
+isabela,crops,WorldCover intersection Esri,3603076,False,independent validation
+isabela,shrub_and_scrub,WorldCover intersection Esri,3603076,False,independent validation
+isabela,built,WorldCover intersection Esri,3603076,False,independent validation
+isabela,bare,WorldCover intersection Esri,3603076,False,independent validation
+isabela,snow_and_ice,WorldCover intersection Esri,3603076,False,independent validation
+isabela,water,manual photointerpretation,441,True,independent validation
+isabela,trees,manual photointerpretation,441,False,independent validation
+isabela,grass,manual photointerpretation,441,False,independent validation
+isabela,flooded_vegetation,manual photointerpretation,441,False,independent validation
+isabela,crops,manual photointerpretation,441,False,independent validation
+isabela,shrub_and_scrub,manual photointerpretation,441,False,independent validation
+isabela,built,manual photointerpretation,441,False,independent validation
+isabela,bare,manual photointerpretation,441,False,independent validation
+isabela,snow_and_ice,manual photointerpretation,441,False,independent validation

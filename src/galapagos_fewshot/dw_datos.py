@@ -12,6 +12,16 @@ from .mlp import Standardizer
 from .split import block_indices
 
 
+def etiquetas_dw(limpio, cubo):
+    """Conserva los códigos DW 0..8 y deriva las macroclases con el mapeo de fase A."""
+    y9 = limpio['etiquetas9']
+    y = a_tres_clases(y9)
+    if not np.array_equal(y, limpio['etiquetas3']):
+        raise ValueError('Las etiquetas limpias de 9 y 3 clases no coinciden')
+    cruda9 = moda_anual(cubo['conteos'])
+    return {'y9': y9, 'y': y, 'cruda9': cruda9, 'cruda': a_tres_clases(cruda9)}
+
+
 def cargar_isla(isla, anios, grupo, normalizador=None, *, maximo_por_anio=None, semilla=0):
     """Carga únicamente píxeles válidos del grupo; nunca ajusta el normalizador."""
     if isla not in ('san_cristobal', 'isabela', 'fernandina') or not anios:
@@ -37,7 +47,7 @@ def cargar_isla(isla, anios, grupo, normalizador=None, *, maximo_por_anio=None, 
         raise ValueError('Grupo incompatible con la isla')
     particion = RAIZ / 'results/stage1b_registro' / ('particiones_sc.csv' if isla == 'san_cristobal' else f'particiones_{isla}.csv')
     rng = np.random.default_rng(semilla)
-    resultado = {k: [] for k in ('x', 'y', 'cruda', 'peso', 'retenido', 'bloque', 'anio', 'referencia', 'fila', 'columna', 'f_valid', 'tierra')}
+    resultado = {k: [] for k in ('x', 'y', 'y9', 'cruda', 'cruda9', 'peso', 'retenido', 'bloque', 'anio', 'referencia', 'fila', 'columna', 'f_valid', 'tierra')}
     for anio in anios:
         rutas = [RAIZ / 'data/processed/dw_limpio' / f'{isla}_{anio}.npz',
                  RAIZ / 'data/processed/dw_cubo' / f'{isla}_{anio}.npz']
@@ -46,10 +56,10 @@ def cargar_isla(isla, anios, grupo, normalizador=None, *, maximo_por_anio=None, 
             if not ruta.is_file():
                 raise FileNotFoundError(f'Falta archivo del protocolo {isla} {anio}: {ruta}')
         with np.load(rutas[0]) as limpio, np.load(rutas[1]) as cubo:
-            etiquetas, peso, retenido = limpio['etiquetas3'], limpio['confianza'], limpio['retenido']
-            cruda = a_tres_clases(moda_anual(cubo['conteos']))
+            etiquetas = etiquetas_dw(limpio, cubo)
+            peso, retenido = limpio['confianza'], limpio['retenido']
             validez = cubo['meses_validos'].astype('float32') / 12
-            meta_limpio = (etiquetas.shape, Affine(*limpio['transform']), str(limpio['crs']))
+            meta_limpio = (etiquetas['y'].shape, Affine(*limpio['transform']), str(limpio['crs']))
             meta_cubo = (validez.shape, Affine(*cubo['transform']), str(cubo['crs']))
         capas = []
         for ruta in rutas[2:]:
@@ -88,7 +98,7 @@ def cargar_isla(isla, anios, grupo, normalizador=None, *, maximo_por_anio=None, 
             x[:, :12] = normalizador(x[:, :12])
         bx, by = block_indices(forma, transformada, cfg['particiones']['bloque_m'])
         fila, columna = np.unravel_index(indices, forma)
-        valores = dict(x=x, y=etiquetas.ravel()[indices], cruda=cruda.ravel()[indices],
+        valores = dict(x=x, **{k: v.ravel()[indices] for k, v in etiquetas.items()},
                        peso=peso.ravel()[indices], retenido=retenido.ravel()[indices],
                        bloque=bx.ravel()[indices] * 1000003 + by.ravel()[indices],
                        anio=np.full(len(indices), anio), referencia=referencia.ravel()[indices],

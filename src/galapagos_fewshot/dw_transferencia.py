@@ -8,6 +8,31 @@ from torch import nn
 from .stage1b_registro import bloques_isabela
 
 
+def probabilidades_macro(probabilidades):
+    """Suma las probabilidades DW según el mapeo de la fase A."""
+    from .dw_cubo import a_tres_clases
+    from .dw_mensual import _clases
+    n = len(_clases())
+    if probabilidades.ndim != 2 or probabilidades.shape[1] != n:
+        raise ValueError('Se requieren probabilidades de todas las clases DW')
+    destinos = a_tres_clases(np.arange(n))
+    return torch.stack([probabilidades[:, destinos == clase].sum(dim=1) for clase in (1, 2, 3)], dim=1)
+
+
+def nll_macro(logits, referencia):
+    """NLL de la probabilidad acumulada de la macroclase observada."""
+    from .dw_cubo import a_tres_clases
+    from .dw_mensual import _clases
+    n = len(_clases())
+    if logits.ndim != 2 or logits.shape[1] != n:
+        raise ValueError('Se requieren logits de todas las clases DW')
+    destino = torch.as_tensor(a_tres_clases(np.arange(n)), device=logits.device)
+    if referencia.ndim != 1 or len(referencia) != len(logits) or not torch.isin(referencia, destino).all():
+        raise ValueError('Referencia macroclase inválida')
+    mascara = destino.unsqueeze(0) == referencia.unsqueeze(1)
+    return (torch.logsumexp(logits, dim=1) - torch.logsumexp(logits.masked_fill(~mascara, -torch.inf), dim=1)).mean()
+
+
 def particion_fernandina(aoi, bloque_m, semilla, fracciones, grupos, minimo):
     return bloques_isabela(aoi, bloque_m, semilla, fracciones, grupos, minimo)[0]
 
@@ -48,7 +73,7 @@ def tta(modelo, x_adapt, lr, epocas, lote):
         for inicio in range(0, len(x_adapt), lote):
             logits = adaptado(torch.from_numpy(x_adapt[inicio:inicio + lote]))
             logp = torch.log_softmax(logits, dim=1)
-            perdida = -(logp.exp() * logp).sum(dim=1).mean()
+            perdida = -(logp.exp() * logp).sum(dim=1).mean() / np.log(logits.shape[1])
             optimizador.zero_grad()
             perdida.backward()
             optimizador.step()
@@ -85,16 +110,18 @@ def few_shot(modelo, x, referencia, adaptacion, k, semilla, lr, epocas, lote):
     rng = torch.Generator().manual_seed(semilla)
     for _ in range(epocas):
         for seleccion in torch.randperm(len(indices), generator=rng).split(lote):
-            loss = nn.functional.cross_entropy(adaptado(xt[seleccion]), yt[seleccion])
+            logits = adaptado(xt[seleccion])
+            loss = (nn.functional.cross_entropy(logits, yt[seleccion]) if logits.shape[1] == 3
+                    else nll_macro(logits, yt[seleccion] + 1))
             optimizador.zero_grad()
             loss.backward()
             optimizador.step()
     return adaptado.eval(), cantidades
 
 
-def zero_shot(modelo, x):
+def zero_shot(modelo, x, *, clases_dw=False):
     from .mlp import predict_proba
-    return predict_proba(modelo, x, device='cpu').argmax(axis=1) + 1
+    return predict_proba(modelo, x, device='cpu').argmax(axis=1) + (0 if clases_dw else 1)
 
 
 def main():
@@ -106,25 +133,27 @@ def main():
     import time
     import yaml
 
-    from .dw_cubo import RAIZ
+    from .dw_cubo import RAIZ, a_tres_clases
     from .dw_datos import cargar_isla
-    from .dw_evaluacion import metricas_bloques
+    from .dw_evaluacion import metricas_bloques, metricas_nueve_clases
     from .dw_tta_estadisticas import huella_origen
     from .mlp import Standardizer
 
     parser = argparse.ArgumentParser()
     parser.add_argument('--isla', choices=['isabela', 'fernandina'], required=True)
+    parser.add_argument('--nueve-clases', action='store_true', help='Evaluar v3 sin sobrescribir v1/v2')
     args = parser.parse_args()
+    sufijo = '_9c' if args.nueve_clases else ''
     cfg = yaml.safe_load((RAIZ / 'configs/dw_destilacion.yaml').read_text())
     etapa = yaml.safe_load((RAIZ / 'configs/stage1b.yaml').read_text())
-    normalizador = Standardizer.from_json(RAIZ / 'results/models/dw_standardizer.json')
+    normalizador = Standardizer.from_json(RAIZ / f'results/models/dw_standardizer{sufijo}.json')
     ruta_origen = RAIZ / 'results/models/dw_tta_origen.json'
     if json.loads(ruta_origen.read_text()).get('hash_origen') != huella_origen():
         raise ValueError('Estadísticos TTA obsoletos; ejecutar python -m galapagos_fewshot.dw_tta_estadisticas')
     origen = Standardizer.from_json(ruta_origen)
     archivos = [RAIZ / 'configs/dw_destilacion.yaml', RAIZ / 'configs/stage1b.yaml',
                 RAIZ / f'results/stage1b_registro/particiones_{args.isla}.csv',
-                RAIZ / 'results/models/dw_standardizer.json', RAIZ / 'results/models/dw_tta_origen.json',
+                RAIZ / f'results/models/dw_standardizer{sufijo}.json', RAIZ / 'results/models/dw_tta_origen.json',
                 RAIZ / 'src/galapagos_fewshot/dw_transferencia.py',
                 RAIZ / 'src/galapagos_fewshot/dw_evaluacion.py', RAIZ / 'src/galapagos_fewshot/dw_datos.py',
                 RAIZ / f'data/reference/aoi_{args.isla}.geojson',
@@ -134,7 +163,7 @@ def main():
         archivos += [RAIZ / f'data/processed/{carpeta}/{args.isla}_{a}.npz' for carpeta in ('dw_cubo', 'dw_limpio')]
         archivos += [RAIZ / f'data/interim/1b/{args.isla}_{a}_{t}.tif' for t in ('calida', 'garua')]
     for variante in ('crudo_ce', 'limpio_ce', 'limpio_sce', 'xgboost'):
-        archivos += [RAIZ / f'results/models/dw_student_{variante}_{s}.pkl' for s in cfg['estudiante']['semillas']]
+        archivos += [RAIZ / f'results/models/dw_student_{variante}_{s}{sufijo}.pkl' for s in cfg['estudiante']['semillas']]
     hash_ = hashlib.sha256()
     for ruta in archivos:
         if not ruta.is_file():
@@ -157,15 +186,24 @@ def main():
     destino = RAIZ / 'results/metrics'; destino.mkdir(parents=True, exist_ok=True)
 
     def ya_calculado(nombre):
-        ruta = destino / f'dw_transferencia_{args.isla}_{nombre}.json'
+        ruta = destino / f'dw_transferencia_{args.isla}_{nombre}{sufijo}.json'
         return ruta.exists() and json.loads(ruta.read_text()).get('hash') == huella
 
     def guardar(nombre, pred, extra=None):
-        ruta = destino / f'dw_transferencia_{args.isla}_{nombre}.json'
+        ruta = destino / f'dw_transferencia_{args.isla}_{nombre}{sufijo}.json'
         if ya_calculado(nombre):
             return
         inicio = time.perf_counter()
-        met = metricas_bloques(y, pred, bloques, intervalo['remuestreos'], intervalo['semilla'])
+        pred_macro = a_tres_clases(pred) if args.nueve_clases else pred
+        met = metricas_bloques(y, pred_macro, bloques, intervalo['remuestreos'], intervalo['semilla'], solo_presentes=args.nueve_clases)
+        if args.nueve_clases:
+            met['dw_crudo_9c'] = metricas_nueve_clases(ev['cruda9'][comun], pred, bloques,
+                                                       intervalo['remuestreos'], intervalo['semilla'])
+            limpio = ev['retenido'][comun]
+            if limpio.any():
+                met['dw_limpio_9c'] = metricas_nueve_clases(ev['y9'][comun][limpio], pred[limpio], bloques[limpio],
+                                                            intervalo['remuestreos'], intervalo['semilla'])
+
         met.update(hash=huella, isla=args.isla, escenario=nombre, anio_evaluacion=2024,
                    pixeles_comunes=int(len(y)), segundos_evaluacion=time.perf_counter() - inicio)
         if extra:
@@ -174,14 +212,14 @@ def main():
         print(f'{args.isla} {nombre}: {met["segundos_evaluacion"]:.1f} s', flush=True)
 
     if not ya_calculado('dw_crudo'):
-        guardar('dw_crudo', ev['cruda'][comun])
+        guardar('dw_crudo', ev['cruda9' if args.nueve_clases else 'cruda'][comun])
     for variante in ('crudo_ce', 'limpio_ce', 'limpio_sce', 'xgboost'):
         for semilla in cfg['estudiante']['semillas']:
             nombre = f'{variante}_{semilla}'
-            with (RAIZ / f'results/models/dw_student_{nombre}.pkl').open('rb') as archivo:
+            with (RAIZ / f'results/models/dw_student_{nombre}{sufijo}.pkl').open('rb') as archivo:
                 modelo = pickle.load(archivo)
             if not ya_calculado(nombre):
-                pred = modelo.predict(x) if variante == 'xgboost' else zero_shot(modelo, x)
+                pred = modelo.predict(x) if variante == 'xgboost' else zero_shot(modelo, x, clases_dw=args.nueve_clases)
                 guardar(nombre, pred)
             if variante != 'limpio_sce':
                 continue
@@ -189,7 +227,7 @@ def main():
             if not ya_calculado(f'tta_{semilla}'):
                 xa, xe = recalibrar_entrada(adapt['x'], x, origen)
                 modelo_tta = tta(modelo, xa, p['lr'], p['epocas'], p['lote'])
-                guardar(f'tta_{semilla}', zero_shot(modelo_tta, xe))
+                guardar(f'tta_{semilla}', zero_shot(modelo_tta, xe, clases_dw=args.nueve_clases))
             p = cfg['transferencia']['few_shot']
             for k in p['k']:
                 if ya_calculado(f'few_shot_{k}_{semilla}'):
@@ -197,7 +235,7 @@ def main():
                 ajustado, cantidades = few_shot(modelo, adapt['x'], adapt['referencia'],
                                                 np.ones(len(adapt['x']), dtype=bool), k, semilla,
                                                 p['lr'], p['epocas'], p['lote'])
-                guardar(f'few_shot_{k}_{semilla}', zero_shot(ajustado, x), {'muestras_por_clase': cantidades})
+                guardar(f'few_shot_{k}_{semilla}', zero_shot(ajustado, x, clases_dw=args.nueve_clases), {'muestras_por_clase': cantidades})
 
 
 if __name__ == '__main__':
