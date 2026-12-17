@@ -35,6 +35,7 @@ deep = [
   "torchgeo",
   "terratorch",
   "xgboost",
+  "lightgbm",
 ]
 dev = ["pytest", "jupyter", "nbconvert", "ipykernel", "ipyleaflet"]
 

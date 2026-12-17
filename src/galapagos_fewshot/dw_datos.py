@@ -22,7 +22,7 @@ def etiquetas_dw(limpio, cubo):
     return {'y9': y9, 'y': y, 'cruda9': cruda9, 'cruda': a_tres_clases(cruda9)}
 
 
-def cargar_isla(isla, anios, grupo, normalizador=None, *, maximo_por_anio=None, semilla=0):
+def cargar_isla(isla, anios, grupo, normalizador=None, *, maximo_por_anio=None, semilla=0, todos_los_bloques=False):
     """Carga únicamente píxeles válidos del grupo; nunca ajusta el normalizador."""
     if isla not in ('san_cristobal', 'isabela', 'fernandina') or not anios:
         raise ValueError('Isla o años inválidos')
@@ -84,7 +84,8 @@ def cargar_isla(isla, anios, grupo, normalizador=None, *, maximo_por_anio=None, 
                 raise ValueError(f'Referencia no alineada: {isla}')
             referencia = src.read(1)
         tierra = mascara_terrestre(RAIZ / cfg['islas']['aoi'][isla], forma, transformada, crs)
-        dentro = mascara_bloques(forma, transformada, cfg['particiones']['bloque_m'], particion, grupo)
+        # todos_los_bloques solo sirve para predecir puntos ciegos en bloques sin grupo (borde de costa); nunca para entrenar ni evaluar
+        dentro = np.ones(forma, dtype=bool) if todos_los_bloques else mascara_bloques(forma, transformada, cfg['particiones']['bloque_m'], particion, grupo)
         minimo = cfg['composicion']['min_observaciones_por_pixel_temporada_anio']
         valido = tierra & dentro & np.isfinite(dem[0]) & np.isfinite(dem[1])
         for capa in capas:

@@ -1,0 +1,19 @@
+# Rivales en 3 clases (plan 82/83). Hiperparámetros fijados a priori; no se ajustan con Isabela ni Fernandina.
+# Semillas, particiones, normalizador y calendario few-shot vienen de configs/dw_destilacion.yaml y stage1b.yaml.
+rf: {n_estimators: 300}
+knn: {k: 15, maximo_entrenamiento: 200000}
+lgbm: {n_estimators: 300, learning_rate: 0.1, num_leaves: 63}
+salidas:
+  metricas: results/metrics/rivales_3c
+  modelos: results/models/rivales_3c
+cnn:
+  anchura_base: 16
+  lote: 32
+  epocas_max: 60
+  epocas_min: 5
+  paciencia: 8
+  lr: 0.001
+  lr_encoder_preentrenado: 0.0001
+  pesos_resnet18: results/models/pretrained/resnet18_imagenet1k_v1.pth
+  semillas: [0, 1, 2]
+  few_shot: {lr: 0.001, epocas: 100, lote: 16}
