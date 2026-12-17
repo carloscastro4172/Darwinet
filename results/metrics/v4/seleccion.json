@@ -1,0 +1,33 @@
+{
+  "Q*": "sqrt",
+  "q*": "q0.50",
+  "puntuaciones": {
+    "prop": 0.49429405873969867,
+    "sqrt": 0.4894831124343321,
+    "eq": 0.48211118446944273,
+    "q0.25": 0.4755877833821051,
+    "q0.50": 0.5010806811526437,
+    "q0.75": 0.4849277191751549,
+    "q1.00": 0.47506155593960436
+  },
+  "excluidas": {
+    "prop": [
+      "clase 5: pérdida superior a 0.05"
+    ],
+    "eq": [
+      "clase 5: pérdida superior a 0.05"
+    ],
+    "q0.25": [
+      "clase 5: pérdida superior a 0.05"
+    ],
+    "q0.75": [
+      "clase 5: pérdida superior a 0.05"
+    ],
+    "q1.00": [
+      "clase 5: pérdida superior a 0.05"
+    ]
+  },
+  "sha256_rejilla": "1ff46d6bae7d0f1cf0346b344690072446e7b86b8d569fc2edefe97c16568722",
+  "sha256_preregistro": "b79d976b249b1b196c858f5fd2ea812ffae0eaf8cb156a3e914f068cdd81c884",
+  "sha256_codigo": "b5806a1f9858550d8da2d8498034cf78c24ce83f6bca47bd6b493b3fb5c20be0"
+}

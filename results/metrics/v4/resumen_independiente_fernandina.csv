@@ -1,0 +1,57 @@
+destino,experimento,clase,fuente,f1_mean,f1_std
+fernandina,E0,1,WorldCover intersection Esri,0.6418939139455151,0.048959039856316514
+fernandina,E0,1,manual photointerpretation,0.585969289730029,0.057512292115403194
+fernandina,E0,2,WorldCover intersection Esri,0.6241607655303336,0.024250188877383623
+fernandina,E0,2,manual photointerpretation,0.39515437529319064,0.020608629917935675
+fernandina,E0,3,WorldCover intersection Esri,0.17327246355935497,0.0882772693785792
+fernandina,E0,3,manual photointerpretation,0.16872390729848225,0.035973813889401615
+fernandina,E0,macro_con_soporte,WorldCover intersection Esri,0.47977571434506794,0.04386000639567469
+fernandina,E0,macro_con_soporte,manual photointerpretation,0.38328252410723396,0.03231281955798186
+fernandina,E0r,1,WorldCover intersection Esri,0.6418939139455151,0.048959039856316514
+fernandina,E0r,1,manual photointerpretation,0.585969289730029,0.057512292115403194
+fernandina,E0r,2,WorldCover intersection Esri,0.6241607655303336,0.024250188877383623
+fernandina,E0r,2,manual photointerpretation,0.39515437529319064,0.020608629917935675
+fernandina,E0r,3,WorldCover intersection Esri,0.17327246355935497,0.0882772693785792
+fernandina,E0r,3,manual photointerpretation,0.16872390729848225,0.035973813889401615
+fernandina,E0r,macro_con_soporte,WorldCover intersection Esri,0.47977571434506794,0.04386000639567469
+fernandina,E0r,macro_con_soporte,manual photointerpretation,0.38328252410723396,0.03231281955798186
+fernandina,E1,1,WorldCover intersection Esri,0.5605701509238974,0.12012950521452645
+fernandina,E1,1,manual photointerpretation,0.5410762199949132,0.07458480046452576
+fernandina,E1,2,WorldCover intersection Esri,0.5932657536496533,0.05104967250609357
+fernandina,E1,2,manual photointerpretation,0.379418725718596,0.029137936684095755
+fernandina,E1,3,WorldCover intersection Esri,0.1492693338842907,0.0467684655812562
+fernandina,E1,3,manual photointerpretation,0.17100963220007542,0.036383655185773384
+fernandina,E1,macro_con_soporte,WorldCover intersection Esri,0.43436841281928046,0.05458371730645661
+fernandina,E1,macro_con_soporte,manual photointerpretation,0.3638348593045282,0.03567789499228796
+fernandina,E2,1,WorldCover intersection Esri,0.7221646273797161,0.018372848370797758
+fernandina,E2,1,manual photointerpretation,0.6390070269032412,0.028692378391858068
+fernandina,E2,2,WorldCover intersection Esri,0.6731901224492324,0.010497600809691024
+fernandina,E2,2,manual photointerpretation,0.42594965489341163,0.0108374166245012
+fernandina,E2,3,WorldCover intersection Esri,0.12460962830748305,0.028967497343724342
+fernandina,E2,3,manual photointerpretation,0.14798707402038697,0.021089565416930925
+fernandina,E2,macro_con_soporte,WorldCover intersection Esri,0.5066547927121439,0.016300140122389437
+fernandina,E2,macro_con_soporte,manual photointerpretation,0.4043145852723466,0.019389068109854114
+fernandina,E2b,1,WorldCover intersection Esri,0.6565608048586723,0.06749220270237435
+fernandina,E2b,1,manual photointerpretation,0.5962293649858122,0.04993350653568672
+fernandina,E2b,2,WorldCover intersection Esri,0.6392350043489221,0.03484891124860473
+fernandina,E2b,2,manual photointerpretation,0.4074253323718959,0.021012415426444275
+fernandina,E2b,3,WorldCover intersection Esri,0.11204822894553601,0.023924908946549327
+fernandina,E2b,3,manual photointerpretation,0.14087345654961977,0.016740495641517923
+fernandina,E2b,macro_con_soporte,WorldCover intersection Esri,0.46928134605104355,0.04085491716999923
+fernandina,E2b,macro_con_soporte,manual photointerpretation,0.381509384635776,0.0285429095392188
+fernandina,E3,1,WorldCover intersection Esri,0.4844689707034206,0.20825132052921116
+fernandina,E3,1,manual photointerpretation,0.47414935379134365,0.16189305887907135
+fernandina,E3,2,WorldCover intersection Esri,0.5740930688864616,0.07315718795469761
+fernandina,E3,2,manual photointerpretation,0.3655985515115503,0.050954607225035774
+fernandina,E3,3,WorldCover intersection Esri,0.1346293826424309,0.029617839993758555
+fernandina,E3,3,manual photointerpretation,0.1581942389266905,0.03210836458825942
+fernandina,E3,macro_con_soporte,WorldCover intersection Esri,0.3977304740774377,0.09953211042024339
+fernandina,E3,macro_con_soporte,manual photointerpretation,0.3326473814098615,0.07784853786112751
+fernandina,E3_seedmuestra,1,WorldCover intersection Esri,0.5177280751518885,0.13623866615176206
+fernandina,E3_seedmuestra,1,manual photointerpretation,0.49761114400535894,0.10608125953426024
+fernandina,E3_seedmuestra,2,WorldCover intersection Esri,0.5769287673326836,0.04702380521399421
+fernandina,E3_seedmuestra,2,manual photointerpretation,0.36615050531930454,0.03260215068235891
+fernandina,E3_seedmuestra,3,WorldCover intersection Esri,0.14074899676986674,0.02798346133644775
+fernandina,E3_seedmuestra,3,manual photointerpretation,0.16354883666595513,0.026981534249070228
+fernandina,E3_seedmuestra,macro_con_soporte,WorldCover intersection Esri,0.41180194641814627,0.06356683847730404
+fernandina,E3_seedmuestra,macro_con_soporte,manual photointerpretation,0.3424368286635395,0.049191670949012785

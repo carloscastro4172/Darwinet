@@ -1,0 +1,246 @@
+{
+  "candidato": "E2",
+  "post_hoc": true,
+  "no_confirmatorio": true,
+  "advertencia": "selected on the same targets after seeing them; hypothesis only",
+  "D1": {
+    "cumple": false,
+    "destinos": [
+      {
+        "destino": "sc_prueba",
+        "delta": 0.028132900342034528,
+        "ic95_inferior": 0.006168466910453254,
+        "ic95_superior": 0.04081803580692966,
+        "desv_base": 0.012588018092447206,
+        "cumple": false
+      },
+      {
+        "destino": "isabela",
+        "delta": 0.024868329944084278,
+        "ic95_inferior": 0.019685195323213785,
+        "ic95_superior": 0.03009330831695137,
+        "desv_base": 0.016152362255092773,
+        "cumple": true
+      },
+      {
+        "destino": "fernandina",
+        "delta": 0.006677768780070592,
+        "ic95_inferior": -0.0071966988638812075,
+        "ic95_superior": 0.019207743939577283,
+        "desv_base": 0.014045271014771198,
+        "cumple": false
+      }
+    ]
+  },
+  "D2": {
+    "cumple": false,
+    "clases": [
+      {
+        "destino": "sc_prueba",
+        "clase": 1,
+        "proporcion": 0.6298146268497249,
+        "delta": 0.046789762149118785,
+        "ic95_inferior": 0.010341516007751166,
+        "ic95_superior": 0.10030262897300936,
+        "cumple": true
+      },
+      {
+        "destino": "sc_prueba",
+        "clase": 4,
+        "proporcion": 0.05903093113948395,
+        "delta": -0.008240118432021326,
+        "ic95_inferior": -0.029015262561171658,
+        "ic95_superior": 0.014520282618420633,
+        "cumple": true
+      },
+      {
+        "destino": "sc_prueba",
+        "clase": 5,
+        "proporcion": 0.22055131150168278,
+        "delta": -0.004230005035751383,
+        "ic95_inferior": -0.02453908649902179,
+        "ic95_superior": 0.011707239399284405,
+        "cumple": true
+      },
+      {
+        "destino": "isabela",
+        "clase": 0,
+        "proporcion": 0.16458728693586258,
+        "delta": 0.058849022965487524,
+        "ic95_inferior": 0.03890981516353874,
+        "ic95_superior": 0.08127064421019928,
+        "cumple": true
+      },
+      {
+        "destino": "isabela",
+        "clase": 1,
+        "proporcion": 0.25183846656063397,
+        "delta": 0.0682946327482461,
+        "ic95_inferior": 0.05196370817166543,
+        "ic95_superior": 0.08511289407927553,
+        "cumple": true
+      },
+      {
+        "destino": "isabela",
+        "clase": 3,
+        "proporcion": 0.06221850239633009,
+        "delta": 0.06989057694363465,
+        "ic95_inferior": 0.05299312451345673,
+        "ic95_superior": 0.0870539039127857,
+        "cumple": true
+      },
+      {
+        "destino": "isabela",
+        "clase": 5,
+        "proporcion": 0.17695629660726275,
+        "delta": -0.055853767622668915,
+        "ic95_inferior": -0.07363722415790981,
+        "ic95_superior": -0.038342161339336295,
+        "cumple": false
+      },
+      {
+        "destino": "isabela",
+        "clase": 7,
+        "proporcion": 0.31849074244517045,
+        "delta": 0.06666906054022254,
+        "ic95_inferior": 0.054343665006648466,
+        "ic95_superior": 0.08010777960056349,
+        "cumple": true
+      },
+      {
+        "destino": "fernandina",
+        "clase": 0,
+        "proporcion": 0.3021690844728257,
+        "delta": 0.03521233014601474,
+        "ic95_inferior": 0.014955596299445064,
+        "ic95_superior": 0.057199362906127794,
+        "cumple": true
+      },
+      {
+        "destino": "fernandina",
+        "clase": 1,
+        "proporcion": 0.09150412993683626,
+        "delta": 0.05382478137667521,
+        "ic95_inferior": 0.002009157203692802,
+        "ic95_superior": 0.09017166099646517,
+        "cumple": true
+      },
+      {
+        "destino": "fernandina",
+        "clase": 5,
+        "proporcion": 0.16160199902825015,
+        "delta": -0.09580563169890755,
+        "ic95_inferior": -0.13630976652966617,
+        "ic95_superior": -0.05841380157793831,
+        "cumple": false
+      },
+      {
+        "destino": "fernandina",
+        "clase": 7,
+        "proporcion": 0.4131220934268064,
+        "delta": 0.05427732333096652,
+        "ic95_inferior": 0.03755100938343682,
+        "ic95_superior": 0.07336414145766933,
+        "cumple": true
+      }
+    ]
+  },
+  "D3": {
+    "cumple": true,
+    "fuentes": [
+      {
+        "destino": "sc_prueba",
+        "fuente": "WorldCover intersection Esri",
+        "f1_base": 0.6937187970658069,
+        "f1_candidato": 0.7028361303090378,
+        "delta": 0.00911733324323094,
+        "cumple": true
+      },
+      {
+        "destino": "isabela",
+        "fuente": "WorldCover intersection Esri",
+        "f1_base": 0.5676002121543157,
+        "f1_candidato": 0.575732774429399,
+        "delta": 0.0081325622750833,
+        "cumple": true
+      },
+      {
+        "destino": "isabela",
+        "fuente": "manual photointerpretation",
+        "f1_base": 0.451270826107684,
+        "f1_candidato": 0.4642347615318694,
+        "delta": 0.012963935424185391,
+        "cumple": true
+      },
+      {
+        "destino": "fernandina",
+        "fuente": "WorldCover intersection Esri",
+        "f1_base": 0.47977571434506794,
+        "f1_candidato": 0.5066547927121439,
+        "delta": 0.026879078367075926,
+        "cumple": true
+      },
+      {
+        "destino": "fernandina",
+        "fuente": "manual photointerpretation",
+        "f1_base": 0.38328252410723396,
+        "f1_candidato": 0.4043145852723466,
+        "delta": 0.021032061165112637,
+        "cumple": true
+      }
+    ]
+  },
+  "D4": {
+    "cumple": true,
+    "clases": [
+      {
+        "clase": 0,
+        "base": 429,
+        "candidato": 756,
+        "disponible": 756,
+        "cumple": true
+      },
+      {
+        "clase": 2,
+        "base": 194,
+        "candidato": 402,
+        "disponible": 402,
+        "cumple": true
+      },
+      {
+        "clase": 3,
+        "base": 597,
+        "candidato": 1068,
+        "disponible": 1068,
+        "cumple": true
+      },
+      {
+        "clase": 6,
+        "base": 192,
+        "candidato": 317,
+        "disponible": 317,
+        "cumple": true
+      },
+      {
+        "clase": 8,
+        "base": 0,
+        "candidato": 0,
+        "disponible": 0,
+        "cumple": true
+      }
+    ],
+    "anios_built": [
+      2016,
+      2018,
+      2019,
+      2020,
+      2022
+    ]
+  },
+  "D5": {
+    "cumple": true,
+    "e0_pixeles": 48580.4,
+    "candidato_pixeles": 36131.0
+  },
+  "resultado_hipotetico": "no sufficient evidence / negative result"
+}

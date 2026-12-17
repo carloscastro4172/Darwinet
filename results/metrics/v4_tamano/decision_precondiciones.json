@@ -1,0 +1,14 @@
+{
+  "estado": "inconclusa_no_evaluable",
+  "destinos_confirmatorios_minimos": 2,
+  "islas_confirmatorias": [],
+  "isla_anios_inventariados": 38,
+  "isla_anios_con_insumos_listos": 14,
+  "isla_anios_confirmatorios": 0,
+  "rango_comun_viable": true,
+  "motivos": [
+    "destinos_confirmatorios_insuficientes"
+  ],
+  "plan": "docs/plans/76-etapa-19b1-filtro-vs-tamano-preregistro.md",
+  "sha256_plan": "4fd4315f877036cf3eeb6ce798f97ab87f65b112f9ebd4e4a209d30d106a15f3"
+}

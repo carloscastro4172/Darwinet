@@ -1,0 +1,39 @@
+{
+  "experimento": "E3",
+  "semilla": 1,
+  "conteos_clase": [
+    1298,
+    7018,
+    945,
+    1502,
+    4406,
+    4857,
+    801,
+    3349,
+    0
+  ],
+  "n_entrenamiento": 24176,
+  "retenidos_clase": [
+    4245,
+    124088,
+    2248,
+    5688,
+    48923,
+    59426,
+    1616,
+    28255,
+    0
+  ],
+  "mejor_epoca": 31,
+  "mejor_f1_validacion": 0.6275053577198642,
+  "dispositivo": "cpu",
+  "segundos": 1.6422202720059431,
+  "anios_built": [
+    2016,
+    2018,
+    2019,
+    2020,
+    2022
+  ],
+  "e0_equivale_e0r": null
+}

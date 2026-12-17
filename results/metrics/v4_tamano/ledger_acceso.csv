@@ -1,0 +1,39 @@
+isla,grupo,anio,clasificacion,tipo_acceso,evidencia,teselas_dw_mensual_locales,insumos_listos,insumos_faltantes
+san_cristobal,prueba,2014,visto,sin_certificacion_de_independencia,,0,False,dw_cubo | dw_limpio
+san_cristobal,prueba,2015,visto,sin_certificacion_de_independencia,,1,False,dw_cubo | dw_limpio
+san_cristobal,prueba,2016,visto,analisis_previo,results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2016.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2017,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2017.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2018,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2018.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2019,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2019.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2020,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2020.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2021,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv,1,False,dw_cubo | dw_limpio
+san_cristobal,prueba,2022,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2022.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2023,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2023.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2024,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_san_cristobal_2024.json | results/stage1b_mediciones/G9_dynamic_world_cobertura_DV2_media_probabilidad.csv | results/metrics/auditoria_9c_embudo.csv,1,True,
+san_cristobal,prueba,2025,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/stage1b_mediciones/G9_dynamic_world_cobertura_DV2_media_probabilidad.csv,1,False,dw_cubo | dw_limpio
+san_cristobal,prueba,2026,visto,sin_certificacion_de_independencia,,1,False,dw_cubo | dw_limpio
+isabela,evaluacion,2014,visto,sin_certificacion_de_independencia,,0,False,dw_cubo | dw_limpio
+isabela,evaluacion,2015,visto,sin_certificacion_de_independencia,,6,False,dw_cubo | dw_limpio
+isabela,evaluacion,2016,visto,sin_certificacion_de_independencia,,6,False,dw_cubo | dw_limpio
+isabela,evaluacion,2017,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv,1,False,dw_cubo | dw_limpio
+isabela,evaluacion,2018,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv,0,False,dw_cubo | dw_limpio
+isabela,evaluacion,2019,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv,4,False,dw_cubo | dw_limpio
+isabela,evaluacion,2020,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv,2,False,dw_cubo | dw_limpio
+isabela,evaluacion,2021,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv,2,False,dw_cubo | dw_limpio
+isabela,evaluacion,2022,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_isabela_2022.json | results/metrics/auditoria_9c_embudo.csv,6,True,
+isabela,evaluacion,2023,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_isabela_2023.json | results/metrics/auditoria_9c_embudo.csv,6,True,
+isabela,evaluacion,2024,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/metrics/dw_calidad.json | results/metrics/dw_limpieza_isabela_2024.json | results/stage1b_mediciones/G9_dynamic_world_cobertura_DV2_media_probabilidad.csv | results/metrics/auditoria_9c_embudo.csv,6,True,
+isabela,evaluacion,2025,visto,analisis_previo,results/stage1b_mediciones/G10_cobertura_obs_feb_may.csv | results/stage1b_mediciones/G9_dynamic_world_cobertura_DV2_media_probabilidad.csv,0,False,dw_cubo | dw_limpio
+isabela,evaluacion,2026,visto,sin_certificacion_de_independencia,,2,False,dw_cubo | dw_limpio
+fernandina,evaluacion,2015,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2016,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2017,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2018,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2019,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2020,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2021,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2022,visto,analisis_previo,results/metrics/dw_calidad.json | results/metrics/dw_limpieza_fernandina_2022.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+fernandina,evaluacion,2023,visto,analisis_previo,results/metrics/dw_calidad.json | results/metrics/dw_limpieza_fernandina_2023.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+fernandina,evaluacion,2024,visto,analisis_previo,results/metrics/dw_calidad.json | results/metrics/dw_limpieza_fernandina_2024.json | results/metrics/auditoria_9c_embudo.csv,1,True,
+fernandina,evaluacion,2025,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio
+fernandina,evaluacion,2026,visto,sin_certificacion_de_independencia,,1,False,landsat_calida | landsat_garua | dw_cubo | dw_limpio

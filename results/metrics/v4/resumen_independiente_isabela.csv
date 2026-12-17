@@ -1,0 +1,57 @@
+destino,experimento,clase,fuente,f1_mean,f1_std
+isabela,E0,1,WorldCover intersection Esri,0.6483999830263671,0.04216164618399645
+isabela,E0,1,manual photointerpretation,0.5286100718525,0.03513162414785676
+isabela,E0,2,WorldCover intersection Esri,0.8525398541883165,0.013480539973344956
+isabela,E0,2,manual photointerpretation,0.5888691421802307,0.015694873371007664
+isabela,E0,3,WorldCover intersection Esri,0.20186079924826322,0.0929597447327645
+isabela,E0,3,manual photointerpretation,0.2363332642903214,0.07677794185456975
+isabela,E0,macro_con_soporte,WorldCover intersection Esri,0.5676002121543157,0.026020287537008073
+isabela,E0,macro_con_soporte,manual photointerpretation,0.451270826107684,0.022506290499938592
+isabela,E0r,1,WorldCover intersection Esri,0.6483999830263671,0.04216164618399645
+isabela,E0r,1,manual photointerpretation,0.5286100718525,0.03513162414785676
+isabela,E0r,2,WorldCover intersection Esri,0.8525398541883165,0.013480539973344956
+isabela,E0r,2,manual photointerpretation,0.5888691421802307,0.015694873371007664
+isabela,E0r,3,WorldCover intersection Esri,0.20186079924826322,0.0929597447327645
+isabela,E0r,3,manual photointerpretation,0.2363332642903214,0.07677794185456975
+isabela,E0r,macro_con_soporte,WorldCover intersection Esri,0.5676002121543157,0.026020287537008073
+isabela,E0r,macro_con_soporte,manual photointerpretation,0.451270826107684,0.022506290499938592
+isabela,E1,1,WorldCover intersection Esri,0.6323904542497572,0.0783550512208487
+isabela,E1,1,manual photointerpretation,0.5173227018977187,0.07752705347996838
+isabela,E1,2,WorldCover intersection Esri,0.8478885341079702,0.020071825786214602
+isabela,E1,2,manual photointerpretation,0.5836774277062011,0.027592104662228674
+isabela,E1,3,WorldCover intersection Esri,0.18931183410972813,0.050196383973262565
+isabela,E1,3,manual photointerpretation,0.23421086296127078,0.05870158158402473
+isabela,E1,macro_con_soporte,WorldCover intersection Esri,0.5565302741558185,0.03708741274865868
+isabela,E1,macro_con_soporte,manual photointerpretation,0.44507033085506353,0.037804907673286904
+isabela,E2,1,WorldCover intersection Esri,0.7054102981857991,0.016418545028724675
+isabela,E2,1,manual photointerpretation,0.5961184252781553,0.023348375535994444
+isabela,E2,2,WorldCover intersection Esri,0.8708374387889304,0.005232626979022876
+isabela,E2,2,manual photointerpretation,0.6185864142277981,0.008449650779269896
+isabela,E2,3,WorldCover intersection Esri,0.15095058631346725,0.037352017244538405
+isabela,E2,3,manual photointerpretation,0.17799944508965462,0.027657000877509542
+isabela,E2,macro_con_soporte,WorldCover intersection Esri,0.575732774429399,0.013840115205231754
+isabela,E2,macro_con_soporte,manual photointerpretation,0.4642347615318694,0.01766159418413766
+isabela,E2b,1,WorldCover intersection Esri,0.6631255966524755,0.07262177875240476
+isabela,E2b,1,manual photointerpretation,0.5498837106334167,0.06003885808693948
+isabela,E2b,2,WorldCover intersection Esri,0.8621822142432827,0.013463264692869133
+isabela,E2b,2,manual photointerpretation,0.6032127402610759,0.01818212073630371
+isabela,E2b,3,WorldCover intersection Esri,0.12114028414148388,0.04223427984226607
+isabela,E2b,3,manual photointerpretation,0.15529660863921446,0.028088955850297824
+isabela,E2b,macro_con_soporte,WorldCover intersection Esri,0.5488160316790807,0.04170183954898734
+isabela,E2b,macro_con_soporte,manual photointerpretation,0.436131019844569,0.03312348004976646
+isabela,E3,1,WorldCover intersection Esri,0.617095892544851,0.08559450017187156
+isabela,E3,1,manual photointerpretation,0.5205263486248201,0.08297344459396776
+isabela,E3,2,WorldCover intersection Esri,0.8455199826148162,0.019874364474151304
+isabela,E3,2,manual photointerpretation,0.5900044698995947,0.027549665054659354
+isabela,E3,3,WorldCover intersection Esri,0.14400195430617968,0.03457158384044275
+isabela,E3,3,manual photointerpretation,0.1739573696038586,0.03641447487596011
+isabela,E3,macro_con_soporte,WorldCover intersection Esri,0.5355392764886157,0.04384993754299853
+isabela,E3,macro_con_soporte,manual photointerpretation,0.4281627293760911,0.04591991770715698
+isabela,E3_seedmuestra,1,WorldCover intersection Esri,0.6291495638339683,0.06319180176641669
+isabela,E3_seedmuestra,1,manual photointerpretation,0.5170896265321081,0.05799923102163598
+isabela,E3_seedmuestra,2,WorldCover intersection Esri,0.8477464745530836,0.015043119194920391
+isabela,E3_seedmuestra,2,manual photointerpretation,0.5861421747314004,0.01818175549998078
+isabela,E3_seedmuestra,3,WorldCover intersection Esri,0.14865843899592077,0.030721266468265555
+isabela,E3_seedmuestra,3,manual photointerpretation,0.1821483782022745,0.026587395549570358
+isabela,E3_seedmuestra,macro_con_soporte,WorldCover intersection Esri,0.5418514924609908,0.031810991598182486
+isabela,E3_seedmuestra,macro_con_soporte,manual photointerpretation,0.4284600598219277,0.031115580375705203

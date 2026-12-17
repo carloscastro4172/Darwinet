@@ -1,0 +1,13 @@
+presupuesto_fuente: results/metrics/dw_student_limpio_sce_0_9c.json
+esquemas_cuota: [prop, sqrt, eq]
+filtros: [v3, q0.25, q0.50, q0.75, q1.00]
+cuantiles: [0.25, 0.50, 0.75, 1.00]
+semillas_modelo: [0, 1, 2, 3, 4]
+semillas_seleccion: [0, 1, 2]
+semilla_muestra: 0
+soporte_minimo: 30
+guarda_soporte: 1000
+guarda_perdida_f1: 0.05
+delta: 0.02
+empate: 0.005
+tau: 0.5

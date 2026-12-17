@@ -1,0 +1,211 @@
+territorio,experimento,semilla,fuente,n_tierra,n_validos,n_predichos,n_sin_prediccion,n_poblacion,n_crops,n_built,km2_denominador,nota,km2_crops,km2_built,km2_predichos
+evaluation blocks,E0,0,E0,288718,288140,288140,578,288140,66085,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,59.47650000000001,0.0,259.326
+evaluation blocks,E0,0,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0,0,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0,0,E0,716741,715383,715383,1358,715383,190611,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,171.5499,0.0,643.8447000000001
+full land,E0,0,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0,0,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0,1,E0,288718,288140,288140,578,288140,34511,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,31.059900000000003,0.0,259.326
+evaluation blocks,E0,1,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0,1,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0,1,E0,716741,715383,715383,1358,715383,107967,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,97.17030000000001,0.0,643.8447000000001
+full land,E0,1,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0,1,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0,2,E0,288718,288140,288140,578,288140,42251,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,38.0259,0.0,259.326
+evaluation blocks,E0,2,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0,2,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0,2,E0,716741,715383,715383,1358,715383,129346,1,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,116.41140000000001,0.0009000000000000001,643.8447000000001
+full land,E0,2,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0,2,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0,3,E0,288718,288140,288140,578,288140,52882,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,47.5938,0.0,259.326
+evaluation blocks,E0,3,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0,3,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0,3,E0,716741,715383,715383,1358,715383,158810,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,142.929,0.0,643.8447000000001
+full land,E0,3,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0,3,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0,4,E0,288718,288140,288140,578,288140,47173,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,42.45570000000001,0.0,259.326
+evaluation blocks,E0,4,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0,4,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0,4,E0,716741,715383,715383,1358,715383,146717,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,132.04530000000003,0.0,643.8447000000001
+full land,E0,4,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0,4,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0r,0,E0r,288718,288140,288140,578,288140,66085,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,59.47650000000001,0.0,259.326
+evaluation blocks,E0r,0,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0r,0,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0r,0,E0r,716741,715383,715383,1358,715383,190611,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,171.5499,0.0,643.8447000000001
+full land,E0r,0,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0r,0,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0r,1,E0r,288718,288140,288140,578,288140,34511,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,31.059900000000003,0.0,259.326
+evaluation blocks,E0r,1,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0r,1,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0r,1,E0r,716741,715383,715383,1358,715383,107967,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,97.17030000000001,0.0,643.8447000000001
+full land,E0r,1,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0r,1,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0r,2,E0r,288718,288140,288140,578,288140,42251,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,38.0259,0.0,259.326
+evaluation blocks,E0r,2,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0r,2,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0r,2,E0r,716741,715383,715383,1358,715383,129346,1,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,116.41140000000001,0.0009000000000000001,643.8447000000001
+full land,E0r,2,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0r,2,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0r,3,E0r,288718,288140,288140,578,288140,52882,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,47.5938,0.0,259.326
+evaluation blocks,E0r,3,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0r,3,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0r,3,E0r,716741,715383,715383,1358,715383,158810,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,142.929,0.0,643.8447000000001
+full land,E0r,3,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0r,3,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E0r,4,E0r,288718,288140,288140,578,288140,47173,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,42.45570000000001,0.0,259.326
+evaluation blocks,E0r,4,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E0r,4,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E0r,4,E0r,716741,715383,715383,1358,715383,146717,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,132.04530000000003,0.0,643.8447000000001
+full land,E0r,4,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E0r,4,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E1,0,E1,288718,288140,288140,578,288140,79066,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,71.1594,0.0,259.326
+evaluation blocks,E1,0,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E1,0,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E1,0,E1,716741,715383,715383,1358,715383,214492,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,193.04280000000003,0.0,643.8447000000001
+full land,E1,0,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E1,0,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E1,1,E1,288718,288140,288140,578,288140,100046,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,90.04140000000001,0.0,259.326
+evaluation blocks,E1,1,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E1,1,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E1,1,E1,716741,715383,715383,1358,715383,257063,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,231.35670000000002,0.0,643.8447000000001
+full land,E1,1,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E1,1,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E1,2,E1,288718,288140,288140,578,288140,45278,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,40.75020000000001,0.0,259.326
+evaluation blocks,E1,2,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E1,2,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E1,2,E1,716741,715383,715383,1358,715383,136393,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,122.75370000000001,0.0,643.8447000000001
+full land,E1,2,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E1,2,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E1,3,E1,288718,288140,288140,578,288140,80987,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,72.8883,0.0,259.326
+evaluation blocks,E1,3,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E1,3,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E1,3,E1,716741,715383,715383,1358,715383,218235,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,196.41150000000002,0.0,643.8447000000001
+full land,E1,3,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E1,3,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E1,4,E1,288718,288140,288140,578,288140,58338,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,52.504200000000004,0.0,259.326
+evaluation blocks,E1,4,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E1,4,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E1,4,E1,716741,715383,715383,1358,715383,165425,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,148.88250000000002,0.0,643.8447000000001
+full land,E1,4,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E1,4,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2,0,E2,288718,288140,288140,578,288140,51896,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,46.7064,0.0,259.326
+evaluation blocks,E2,0,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2,0,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2,0,E2,716741,715383,715383,1358,715383,138750,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,124.87500000000001,0.0,643.8447000000001
+full land,E2,0,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2,0,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2,1,E2,288718,288140,288140,578,288140,23513,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,21.161700000000003,0.0,259.326
+evaluation blocks,E2,1,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2,1,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2,1,E2,716741,715383,715383,1358,715383,73029,22,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,65.7261,0.0198,643.8447000000001
+full land,E2,1,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2,1,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2,2,E2,288718,288140,288140,578,288140,36144,1,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,32.5296,0.0009000000000000001,259.326
+evaluation blocks,E2,2,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2,2,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2,2,E2,716741,715383,715383,1358,715383,114108,3,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,102.69720000000001,0.0027,643.8447000000001
+full land,E2,2,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2,2,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2,3,E2,288718,288140,288140,578,288140,26117,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,23.505300000000002,0.0,259.326
+evaluation blocks,E2,3,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2,3,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2,3,E2,716741,715383,715383,1358,715383,83836,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,75.45240000000001,0.0,643.8447000000001
+full land,E2,3,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2,3,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2,4,E2,288718,288140,288140,578,288140,42984,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,38.6856,0.0,259.326
+evaluation blocks,E2,4,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2,4,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2,4,E2,716741,715383,715383,1358,715383,126286,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,113.65740000000001,0.0,643.8447000000001
+full land,E2,4,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2,4,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3,0,E3,288718,288140,288140,578,288140,64743,8,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,58.2687,0.007200000000000001,259.326
+evaluation blocks,E3,0,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3,0,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3,0,E3,716741,715383,715383,1358,715383,177901,33,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,160.11090000000002,0.029700000000000004,643.8447000000001
+full land,E3,0,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3,0,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3,1,E3,288718,288140,288140,578,288140,101407,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,91.26630000000002,0.0,259.326
+evaluation blocks,E3,1,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3,1,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3,1,E3,716741,715383,715383,1358,715383,263867,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,237.48030000000003,0.0,643.8447000000001
+full land,E3,1,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3,1,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3,2,E3,288718,288140,288140,578,288140,95435,1,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,85.89150000000001,0.0009000000000000001,259.326
+evaluation blocks,E3,2,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3,2,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3,2,E3,716741,715383,715383,1358,715383,249726,2,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,224.75340000000003,0.0018000000000000002,643.8447000000001
+full land,E3,2,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3,2,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3,3,E3,288718,288140,288140,578,288140,48561,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,43.7049,0.0,259.326
+evaluation blocks,E3,3,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3,3,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3,3,E3,716741,715383,715383,1358,715383,137450,8,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,123.70500000000001,0.007200000000000001,643.8447000000001
+full land,E3,3,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3,3,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3,4,E3,288718,288140,288140,578,288140,50205,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,45.18450000000001,0.0,259.326
+evaluation blocks,E3,4,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3,4,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3,4,E3,716741,715383,715383,1358,715383,151679,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,136.5111,0.0,643.8447000000001
+full land,E3,4,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3,4,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2b,0,E2b,288718,288140,288140,578,288140,51120,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,46.008,0.0,259.326
+evaluation blocks,E2b,0,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2b,0,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2b,0,E2b,716741,715383,715383,1358,715383,136223,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,122.60070000000002,0.0,643.8447000000001
+full land,E2b,0,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2b,0,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2b,1,E2b,288718,288140,288140,578,288140,46566,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,41.909400000000005,0.0,259.326
+evaluation blocks,E2b,1,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2b,1,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2b,1,E2b,716741,715383,715383,1358,715383,139226,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,125.30340000000001,0.0,643.8447000000001
+full land,E2b,1,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2b,1,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2b,2,E2b,288718,288140,288140,578,288140,34905,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,31.414500000000004,0.0,259.326
+evaluation blocks,E2b,2,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2b,2,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2b,2,E2b,716741,715383,715383,1358,715383,105294,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,94.76460000000002,0.0,643.8447000000001
+full land,E2b,2,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2b,2,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2b,3,E2b,288718,288140,288140,578,288140,67689,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,60.920100000000005,0.0,259.326
+evaluation blocks,E2b,3,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2b,3,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2b,3,E2b,716741,715383,715383,1358,715383,194244,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,174.8196,0.0,643.8447000000001
+full land,E2b,3,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2b,3,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E2b,4,E2b,288718,288140,288140,578,288140,72052,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,64.8468,0.0,259.326
+evaluation blocks,E2b,4,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E2b,4,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E2b,4,E2b,716741,715383,715383,1358,715383,200159,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,180.1431,0.0,643.8447000000001
+full land,E2b,4,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E2b,4,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3_seedmuestra,0,E3_seedmuestra,288718,288140,288140,578,288140,64743,8,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,58.2687,0.007200000000000001,259.326
+evaluation blocks,E3_seedmuestra,0,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3_seedmuestra,0,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3_seedmuestra,0,E3_seedmuestra,716741,715383,715383,1358,715383,177901,33,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,160.11090000000002,0.029700000000000004,643.8447000000001
+full land,E3_seedmuestra,0,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3_seedmuestra,0,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3_seedmuestra,1,E3_seedmuestra,288718,288140,288140,578,288140,82102,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,73.8918,0.0,259.326
+evaluation blocks,E3_seedmuestra,1,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3_seedmuestra,1,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3_seedmuestra,1,E3_seedmuestra,716741,715383,715383,1358,715383,220943,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,198.8487,0.0,643.8447000000001
+full land,E3_seedmuestra,1,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3_seedmuestra,1,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3_seedmuestra,2,E3_seedmuestra,288718,288140,288140,578,288140,101273,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,91.1457,0.0,259.326
+evaluation blocks,E3_seedmuestra,2,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3_seedmuestra,2,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3_seedmuestra,2,E3_seedmuestra,716741,715383,715383,1358,715383,264715,1,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,238.2435,0.0009000000000000001,643.8447000000001
+full land,E3_seedmuestra,2,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3_seedmuestra,2,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3_seedmuestra,3,E3_seedmuestra,288718,288140,288140,578,288140,68255,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,61.429500000000004,0.0,259.326
+evaluation blocks,E3_seedmuestra,3,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3_seedmuestra,3,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3_seedmuestra,3,E3_seedmuestra,716741,715383,715383,1358,715383,184407,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,165.96630000000002,0.0,643.8447000000001
+full land,E3_seedmuestra,3,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3_seedmuestra,3,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001
+evaluation blocks,E3_seedmuestra,4,E3_seedmuestra,288718,288140,288140,578,288140,93187,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,83.8683,0.0,259.326
+evaluation blocks,E3_seedmuestra,4,DW raw,288718,288140,288140,578,288140,1925,165,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,1.7325000000000002,0.14850000000000002,259.326
+evaluation blocks,E3_seedmuestra,4,DW clean,288718,288140,288140,578,288140,0,0,259.8462,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,259.326
+full land,E3_seedmuestra,4,E3_seedmuestra,716741,715383,715383,1358,715383,247102,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,222.39180000000002,0.0,643.8447000000001
+full land,E3_seedmuestra,4,DW raw,716741,715383,715383,1358,715383,5619,245,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,5.0571,0.22050000000000003,643.8447000000001
+full land,E3_seedmuestra,4,DW clean,716741,715383,715383,1358,715383,0,0,645.0669,Same predicted pixels; absent pseudo-label does not imply actual absence,0.0,0.0,643.8447000000001

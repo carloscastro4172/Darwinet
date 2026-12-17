@@ -1,0 +1,132 @@
+{
+  "n0": 24176,
+  "n_elegibles": {
+    "v3": 136122,
+    "alt": 274489
+  },
+  "n_comun": 136122,
+  "rango_comun_viable": true,
+  "rejilla": [
+    24176,
+    48352,
+    96704,
+    136122
+  ],
+  "e3_viable": false,
+  "entrenamientos_previstos_si_se_autoriza": 45,
+  "n_pool_ajuste": 901812,
+  "n_pool_entradas_validas": 508572,
+  "elegibilidad": {
+    "v3": {
+      "antes_cruce": 225643,
+      "despues_cruce": 136122
+    },
+    "alt": {
+      "antes_cruce": 450907,
+      "despues_cruce": 274489
+    }
+  },
+  "por_anio": [
+    {
+      "anio": 2016,
+      "pool_ajuste": 7471,
+      "pool_entradas_validas": 7248,
+      "v3_antes_cruce": 2627,
+      "v3_despues_cruce": 2550,
+      "alt_antes_cruce": 4539,
+      "alt_despues_cruce": 4399
+    },
+    {
+      "anio": 2017,
+      "pool_ajuste": 8399,
+      "pool_entradas_validas": 7876,
+      "v3_antes_cruce": 1958,
+      "v3_despues_cruce": 1838,
+      "alt_antes_cruce": 3999,
+      "alt_despues_cruce": 3731
+    },
+    {
+      "anio": 2018,
+      "pool_ajuste": 122622,
+      "pool_entradas_validas": 53510,
+      "v3_antes_cruce": 11350,
+      "v3_despues_cruce": 7760,
+      "alt_antes_cruce": 28758,
+      "alt_despues_cruce": 17636
+    },
+    {
+      "anio": 2019,
+      "pool_ajuste": 227642,
+      "pool_entradas_validas": 153562,
+      "v3_antes_cruce": 63651,
+      "v3_despues_cruce": 45132,
+      "alt_antes_cruce": 127595,
+      "alt_despues_cruce": 88092
+    },
+    {
+      "anio": 2020,
+      "pool_ajuste": 312412,
+      "pool_entradas_validas": 91988,
+      "v3_antes_cruce": 95450,
+      "v3_despues_cruce": 33799,
+      "alt_antes_cruce": 174695,
+      "alt_despues_cruce": 61613
+    },
+    {
+      "anio": 2022,
+      "pool_ajuste": 223266,
+      "pool_entradas_validas": 194388,
+      "v3_antes_cruce": 50607,
+      "v3_despues_cruce": 45043,
+      "alt_antes_cruce": 111321,
+      "alt_despues_cruce": 99018
+    }
+  ],
+  "clases": [
+    "water",
+    "trees",
+    "grass",
+    "flooded_vegetation",
+    "crops",
+    "shrub_and_scrub",
+    "built",
+    "bare",
+    "snow_and_ice"
+  ],
+  "elegibles_por_clase_limpia": {
+    "v3": {
+      "water": 2313,
+      "trees": 65682,
+      "grass": 1115,
+      "flooded_vegetation": 3008,
+      "crops": 21554,
+      "shrub_and_scrub": 27260,
+      "built": 910,
+      "bare": 14280,
+      "snow_and_ice": 0
+    },
+    "alt": {
+      "water": 4245,
+      "trees": 124088,
+      "grass": 2248,
+      "flooded_vegetation": 5688,
+      "crops": 48923,
+      "shrub_and_scrub": 59426,
+      "built": 1616,
+      "bare": 28255,
+      "snow_and_ice": 0
+    }
+  },
+  "cuantil_v3": 0.25,
+  "filtro_alt": "q0.50",
+  "semilla_desempate_alt": 0,
+  "tau": 0.5,
+  "semillas_modelo": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "presupuesto_fuente": "results/metrics/dw_student_limpio_sce_0_9c.json"
+}

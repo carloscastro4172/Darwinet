@@ -1,0 +1,8 @@
+{
+  "plan": "docs/plans/70-etapa-19b-v4-plan-y-preregistro.md",
+  "sha256_plan": "e4dfa011de0f2cf5eec1f30756f49250dade243327831883f11fc10f30bc0479",
+  "config": "configs/dw_v4.yaml",
+  "sha256_config": "85437bb6a497bc12c620c1e12c29992c27db23f1b0eaf3c770f3b751c2beefa8",
+  "fecha": "2026-12-15T03:43:07.193641+00:00",
+  "git_head": "cc384911d76a5efbcd91fa3cdc27c2c588b3a2c5"
+}
