@@ -1,0 +1,95 @@
+{
+  "protocolo": "19D-v1",
+  "isla": "san_cristobal",
+  "anio": 2024,
+  "seleccion_ejecutada": true,
+  "n_casos": 168,
+  "n_primarios": 160,
+  "n_controles": 8,
+  "clases": [
+    {
+      "codigo": 0,
+      "clase": "water",
+      "crudo": 5221,
+      "limpio": 5158,
+      "retenido": 1070,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 1,
+      "clase": "trees",
+      "crudo": 415747,
+      "limpio": 415748,
+      "retenido": 48294,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 2,
+      "clase": "grass",
+      "crudo": 18915,
+      "limpio": 18915,
+      "retenido": 1099,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 3,
+      "clase": "flooded_vegetation",
+      "crudo": 8284,
+      "limpio": 8284,
+      "retenido": 1215,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 4,
+      "clase": "crops",
+      "crudo": 38540,
+      "limpio": 38523,
+      "retenido": 8913,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 5,
+      "clase": "shrub_and_scrub",
+      "crudo": 105443,
+      "limpio": 105468,
+      "retenido": 13812,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 6,
+      "clase": "built",
+      "crudo": 5360,
+      "limpio": 5351,
+      "retenido": 1842,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 7,
+      "clase": "bare",
+      "crudo": 20351,
+      "limpio": 21107,
+      "retenido": 3897,
+      "presente_para_muestreo": true
+    },
+    {
+      "codigo": 8,
+      "clase": "snow_and_ice",
+      "crudo": 693,
+      "limpio": 0,
+      "retenido": 0,
+      "presente_para_muestreo": false
+    }
+  ],
+  "hashes_insumos": {
+    "raster_landsat": "2515b6539789ffcf9f5daa9b8d3c89cac5a98c12870e6ad6ac6e1cea6d5ba6ef",
+    "cube_dw": "ae0da7405102d106ce8e706f2ac807ec1337a0d081c9786f75506d0283d094e4",
+    "mapa_filtrado_dw": "a48b1d16ea0e1747528eda871d1021d4cb56ee07bf34c50d3c4549f606fc6900",
+    "particiones": "0ac6e8359d9d34db1d75d6c24978ebe8232a7ea5de1bd9de7b6f2468d9f567ce",
+    "modelo_v3": "61e62178d0ed634aa4821c0be1af527005b02d55a20a7091cac5c6e1a21acfe2",
+    "manifiesto_v3": "a1910f231f7f4dc387132ae91eae269b1844bed0c9bce388b602d2e5e89bac2e",
+    "landsat_calida": "0c5d050a3a2894765448d25cd7019b767f99b83ec2cea35fda3de17ffc94d6a6",
+    "landsat_garua": "f21201ba94bf1715a140c76c386b25c7921eaf9f1c440197db6bb9465379e0b5"
+  },
+  "fecha_utc": "2026-12-16T00:32:09.990248+00:00",
+  "estimador_insular": false
+}

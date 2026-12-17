@@ -1,0 +1,6 @@
+{
+  "estado": "PRELIMINAR_NO_USAR_PARA_SELECCION",
+  "motivo": "La primera corrida incluyó una precedencia incorrecta en cruces de clase; se conserva sin sobrescribir por trazabilidad. La metodología corregida se recalcula en preflight_v2b.json con ambas predicciones v3 directas antes de omisiones DW.",
+  "sha256_preflight_v2": "8413b9dbb6713cf0ac82c75fe6cad485d97b39b9a46280da22f4063e0d7042c3",
+  "reemplazo_metodologico": "preflight_v2b.json; aun sujeto a auditoria adversarial y sin sorteo"
+}

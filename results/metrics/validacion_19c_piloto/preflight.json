@@ -1,0 +1,93 @@
+{
+  "config_sha256": "b6db9d45165397f9a4917c9d947ed258bf312ff262c9abcaff4f6d11fb67285b",
+  "modelo_y_normalizador_sha256": {
+    "results/models/dw_student_limpio_sce_0_9c.pkl": "61e62178d0ed634aa4821c0be1af527005b02d55a20a7091cac5c6e1a21acfe2",
+    "results/models/dw_standardizer_9c.json": "0f5e8a387928ef05e599729369c450db54a0e050cbf81a7b031f8c57b58ac02b"
+  },
+  "esquema": "piloto enriquecido; no estima exactitud insular",
+  "seleccion_por_isla_y_estrato": 5,
+  "islas": {
+    "san_cristobal": {
+      "isla": "san_cristobal",
+      "grupo": "validacion",
+      "bloques_particion": 33,
+      "celdas_validas_sin_referencia_historica": 53575,
+      "superficie_celdas_validas_km2": 48.2175,
+      "N_por_estrato": {
+        "built": 1740,
+        "crops": 7756,
+        "trees": 19681,
+        "grass": 10993,
+        "shrub_and_scrub": 7943,
+        "ambiguo": 0
+      },
+      "fuente_particion": "results/stage1b_registro/particiones_sc.csv",
+      "entradas_2024": [
+        "data/interim/1b/san_cristobal_2024_calida.tif",
+        "data/interim/1b/san_cristobal_2024_garua.tif",
+        "data/interim/dem30/san_cristobal_elevacion.tif",
+        "data/interim/dem30/san_cristobal_pendiente.tif"
+      ],
+      "prediccion_solo_en_bloques_permitidos": true
+    },
+    "isabela": {
+      "isla": "isabela",
+      "grupo": "adaptacion",
+      "bloques_particion": 781,
+      "celdas_validas_sin_referencia_historica": 2417660,
+      "superficie_celdas_validas_km2": 2175.894,
+      "N_por_estrato": {
+        "built": 33218,
+        "crops": 461680,
+        "trees": 108775,
+        "grass": 359727,
+        "shrub_and_scrub": 744628,
+        "ambiguo": 16
+      },
+      "fuente_particion": "results/stage1b_registro/particiones_isabela.csv",
+      "entradas_2024": [
+        "data/interim/1b/isabela_2024_calida.tif",
+        "data/interim/1b/isabela_2024_garua.tif",
+        "data/interim/dem30/isabela_elevacion.tif",
+        "data/interim/dem30/isabela_pendiente.tif"
+      ],
+      "prediccion_solo_en_bloques_permitidos": true
+    },
+    "fernandina": {
+      "isla": "fernandina",
+      "grupo": "adaptacion",
+      "bloques_particion": 100,
+      "celdas_validas_sin_referencia_historica": 397808,
+      "superficie_celdas_validas_km2": 358.0272,
+      "N_por_estrato": {
+        "built": 0,
+        "crops": 121342,
+        "trees": 2551,
+        "grass": 8009,
+        "shrub_and_scrub": 125393,
+        "ambiguo": 0
+      },
+      "fuente_particion": "results/stage1b_registro/particiones_fernandina.csv",
+      "entradas_2024": [
+        "data/interim/1b/fernandina_2024_calida.tif",
+        "data/interim/1b/fernandina_2024_garua.tif",
+        "data/interim/dem30/fernandina_elevacion.tif",
+        "data/interim/dem30/fernandina_pendiente.tif"
+      ],
+      "prediccion_solo_en_bloques_permitidos": true
+    }
+  },
+  "fernandina_dominio_final": {
+    "bloques_evaluacion_con_punto_historico_excluidos": 8,
+    "bloques_evaluacion_totales": 73,
+    "bloques_adaptacion": 100,
+    "area_final_remanente_km2": 20.20748297688824,
+    "porcentaje_area_aoi": 3.1326662569181054,
+    "rango": "solo geometría del dominio final Fernandina; no es representativo de toda la isla"
+  },
+  "hashes_particiones": {
+    "san_cristobal": "0ac6e8359d9d34db1d75d6c24978ebe8232a7ea5de1bd9de7b6f2468d9f567ce",
+    "isabela": "4b615299ab6abaa6e50bc3e389bd25a3c0e3e6ef30c8b05e36a986dffaf4e444",
+    "fernandina": "b64b56d13a254e33f2ec7a3f9c5c55ae9dc112a23cb49c9e1e38d374af9aedcf"
+  }
+}

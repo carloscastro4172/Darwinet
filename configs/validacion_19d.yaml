@@ -1,0 +1,38 @@
+version: 1
+isla: san_cristobal
+anio: 2024
+semilla: 1904
+muestras_por_clase: 20
+controles_negativos_por_clase: 1
+submuestra_revision_independiente: 0.2
+bloque_m: 1920
+clases: [water, trees, grass, flooded_vegetation, crops, shrub_and_scrub, built, bare, snow_and_ice]
+rejilla:
+  raster_landsat: data/interim/san_cristobal_landsat30.tif
+  cube_dw: data/processed/dw_cubo/san_cristobal_2024.npz
+  mapa_filtrado_dw: data/processed/dw_limpio/san_cristobal_2024.npz
+  particiones: results/stage1b_registro/particiones_sc.csv
+  modelo_v3: results/models/dw_student_limpio_sce_0_9c.pkl
+  manifiesto_v3: results/metrics/v4/manifiesto_v3.json
+  landsat_calida: data/interim/1b/san_cristobal_2024_calida.tif
+  landsat_garua: data/interim/1b/san_cristobal_2024_garua.tif
+muestreo:
+  estratos_confianza: terciles_por_clase_y_particion
+  balance_espacial: bloques_registrados
+  grupos: [entrenamiento, validacion, prueba]
+sentinel2:
+  cloud_max: 30
+  max_escenas_temporada: 6
+  max_escenas_serie_ndvi: 36
+  lado_m: 960
+  ventanas:
+    calida: {inicio: "02-01", fin: "05-31"}
+    garua: {inicio: "06-01", fin: "12-31"}
+wayback:
+  catalogo: https://s3-us-west-2.amazonaws.com/config.maptiles.arcgis.com/waybackconfig.json
+  releases_desde: 2023
+  zoom: 18
+salidas:
+  datos: data/reference/validacion_dw_19d/piloto_v1
+  metricas: results/metrics/validacion_dw_19d/piloto_v1.json
+  figuras: results/figures/validacion_dw_19d

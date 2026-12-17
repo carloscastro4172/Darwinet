@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "sha256_preflight_v2b": "5f71fb976d68e92cc792261c4f4ab5ddd688d3c2c227071026474c815de050a2",
+  "formula_prioridad": "q_h/N_h + (1-q_h/N_h)*n_residual/N_residual",
+  "formula_residual": "n_residual/N_residual",
+  "islas": {
+    "san_cristobal": {
+      "N_total": 53575,
+      "suma_q_directo": 25,
+      "N_residual": 53550,
+      "n_residual": 5,
+      "pi_residual": 9.337068160597572e-05,
+      "pi_marginal_prioridades": {
+        "built": 0.0026532954878486638,
+        "crops": 0.0006502355898920049,
+        "trees": 0.00035301924803505754,
+        "grass": 0.0005497406630383783,
+        "shrub_and_scrub": 0.0007713654126328228,
+        "ambiguo": null
+      }
+    },
+    "isabela": {
+      "N_total": 2417660,
+      "suma_q_directo": 30,
+      "N_residual": 2417630,
+      "n_residual": 0,
+      "pi_residual": 0.0,
+      "pi_marginal_prioridades": {
+        "built": 0.00014622020763269483,
+        "crops": 1.0498401093513458e-05,
+        "trees": 4.5984199828938775e-05,
+        "grass": 1.39025597392992e-05,
+        "shrub_and_scrub": 6.8480205111910355e-06,
+        "ambiguo": 0.45454545454545453
+      }
+    },
+    "fernandina": {
+      "N_total": 397808,
+      "suma_q_directo": 25,
+      "N_residual": 397783,
+      "n_residual": 5,
+      "pi_residual": 1.2569667381461751e-05,
+      "pi_marginal_prioridades": {
+        "built": 0.06667839835622269,
+        "crops": 5.269306564861546e-05,
+        "trees": 0.001972560710761741,
+        "grass": 0.0006376399451240661,
+        "shrub_and_scrub": 5.3533955508740155e-05,
+        "ambiguo": null
+      }
+    }
+  },
+  "estado": "diseno_sin_sorteo; sujeto a revision adversarial"
+}

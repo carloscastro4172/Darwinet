@@ -1,0 +1,9 @@
+{
+  "estado": "aprobado",
+  "sha256_preflight_v3": "d727fb988df8d735b8ad8513c2c28a789c14991f4d60d9c9ace2b1dbca089c49",
+  "sha256_preflight_v3_pi": "ca8a1de8af80ff4085996f72bfc71e1a0037bbf655e42db858ec26d399dbcf0c",
+  "config_sha256": "754a201582d651031e927fec8722b229e98b66cce4553e0dfda5cb6b030edd7b",
+  "auditoria_codex": "audit_19c1_adversarial",
+  "dictamen": "preflight, cuotas, pi, ledgers y guard revisados independientemente; selección autorizada",
+  "fecha": "2026-12-15"
+}

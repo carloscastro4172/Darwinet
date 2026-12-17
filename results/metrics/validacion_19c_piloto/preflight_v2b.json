@@ -1,0 +1,5745 @@
+{
+  "version": "2b",
+  "estado": "preflight_revisable_sin_sorteo",
+  "preflight_v1": "preliminar; excluido del sorteo por omitir candidatos DW crudos",
+  "config_sha256": "7e7f2d2825e59ece48f5e63aee21aed1ed77655e1758c853c700786b90d2ade9",
+  "modelo_y_normalizador_sha256": {
+    "results/models/dw_student_limpio_sce_0_9c.pkl": "61e62178d0ed634aa4821c0be1af527005b02d55a20a7091cac5c6e1a21acfe2",
+    "results/models/dw_standardizer_9c.json": "0f5e8a387928ef05e599729369c450db54a0e050cbf81a7b031f8c57b58ac02b"
+  },
+  "metodo": {
+    "cuota_por_estrato": 5,
+    "precedencia": [
+      "built_directo_v3",
+      "crops_directo_v3",
+      "built_omision_dw_crudo_fuera_de_directos",
+      "crops_omision_dw_crudo_fuera_de_directos",
+      "trees_v3",
+      "grass_v3",
+      "shrub_and_scrub_v3",
+      "ambiguo_entropia"
+    ],
+    "built_crops": "union_deduplicada_prediccion_v3_y_dw_crudo",
+    "completar_solo_faltante_ambiguo": true,
+    "residual": "SRS_sin_reemplazo_de_todas_las_celdas_validas_no_seleccionadas",
+    "estimador_insular": false,
+    "probabilidad_marginal": "prioridad: q_h/N_h +(1-q_h/N_h)*n_res/(N_total-sum(q_h)); residual: n_res/(N_total-sum(q_h))"
+  },
+  "cupo_por_estrato": 5,
+  "incluye_dw_crudo_omision": true,
+  "coordenadas_y_marco_completo_persistidos": false,
+  "seleccion_ejecutada": false,
+  "islas": {
+    "san_cristobal": {
+      "isla": "san_cristobal",
+      "grupo": "validacion",
+      "bloques_particion": 33,
+      "celdas_validas_sin_referencia_historica": 53575,
+      "superficie_celdas_validas_km2": 48.2175,
+      "N_por_estrato": {
+        "built": 1953,
+        "crops": 8978,
+        "trees": 19255,
+        "grass": 10955,
+        "shrub_and_scrub": 7374,
+        "ambiguo": 0,
+        "residual": 5060
+      },
+      "N_builtin_directo": 1740,
+      "N_built_omision_DW": 213,
+      "N_crops_directo": 7756,
+      "N_crops_omision_DW": 1222,
+      "entropia_maxima": 0.6932258009910583,
+      "fuente_particion": "results/stage1b_registro/particiones_sc.csv",
+      "entradas_2024": [
+        "data/interim/1b/san_cristobal_2024_calida.tif",
+        "data/interim/1b/san_cristobal_2024_garua.tif",
+        "data/interim/dem30/san_cristobal_elevacion.tif",
+        "data/interim/dem30/san_cristobal_pendiente.tif"
+      ],
+      "n_ventanas_permitidas_particion": 33,
+      "n_ventanas_raster_leidas": 33,
+      "ventanas_raster_leidas": [
+        {
+          "bloque_x": 109,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 109,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 111,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 111,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 112,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 113,
+          "bloque_y": 5153,
+          "filas": 51,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 114,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 115,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 115,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 116,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 116,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 117,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 117,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 118,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 118,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 119,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 119,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 119,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 120,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 120,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 121,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 121,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 123,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 123,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 123,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 124,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 124,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 124,
+          "bloque_y": 5168,
+          "filas": 57,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 128,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 128,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 128,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 129,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 130,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 34
+        }
+      ],
+      "hash_sha256_bytes_ventanas_leidas_por_entrada": {
+        "data/interim/1b/san_cristobal_2024_calida.tif": "2a15e36ea49a56bf6dc9dbce05a72e8b20a087d25f00f20644611c5a82308dc1",
+        "data/interim/1b/san_cristobal_2024_garua.tif": "060dd35e6ce760f603df98487e9d2395b4fbb9e11a92e0083cd2c15e652fa6be",
+        "data/interim/dem30/san_cristobal_elevacion.tif": "6cae09409a222be93c045f3ec54c951eca6b9d79cf9eb3155e4398165f00498f",
+        "data/interim/dem30/san_cristobal_pendiente.tif": "e27a824b93ec23f8f09d882b1f113bfd17f1fae37ad74e0615ccf1de6de054d6"
+      },
+      "prediccion_solo_en_bloques_permitidos": true,
+      "origen_built_crops": {
+        "built": {
+          "v3_directa": 1740,
+          "omision_dw": 213
+        },
+        "crops": {
+          "v3_directa": 7756,
+          "omision_dw": 1222
+        }
+      },
+      "N_total_marco": 53575,
+      "q_directo_por_estrato": {
+        "built": 5,
+        "crops": 5,
+        "trees": 5,
+        "grass": 5,
+        "shrub_and_scrub": 5,
+        "ambiguo": 0
+      },
+      "N_residual_despues_de_fase_directa": 53550,
+      "n_residual_potencial": 5,
+      "pi_residual_potencial": 9.337068160597572e-05,
+      "pi_marginal_potencial_por_estrato": {
+        "built": 0.0026532954878486638,
+        "crops": 0.0006502355898920049,
+        "trees": 0.00035301924803505754,
+        "grass": 0.0005497406630383783,
+        "shrub_and_scrub": 0.0007713654126328228,
+        "ambiguo": null
+      },
+      "tamano_piloto_potencial": 30,
+      "seleccion_realizada": false
+    },
+    "isabela": {
+      "isla": "isabela",
+      "grupo": "adaptacion",
+      "bloques_particion": 781,
+      "celdas_validas_sin_referencia_historica": 2417660,
+      "superficie_celdas_validas_km2": 2175.894,
+      "N_por_estrato": {
+        "built": 34195,
+        "crops": 476263,
+        "trees": 108733,
+        "grass": 359646,
+        "shrub_and_scrub": 730138,
+        "ambiguo": 11,
+        "residual": 708674
+      },
+      "N_builtin_directo": 33222,
+      "N_built_omision_DW": 973,
+      "N_crops_directo": 461681,
+      "N_crops_omision_DW": 14582,
+      "entropia_maxima": 0.8421007394790649,
+      "fuente_particion": "results/stage1b_registro/particiones_isabela.csv",
+      "entradas_2024": [
+        "data/interim/1b/isabela_2024_calida.tif",
+        "data/interim/1b/isabela_2024_garua.tif",
+        "data/interim/dem30/isabela_elevacion.tif",
+        "data/interim/dem30/isabela_pendiente.tif"
+      ],
+      "n_ventanas_permitidas_particion": 781,
+      "n_ventanas_raster_leidas": 781,
+      "ventanas_raster_leidas": [
+        {
+          "bloque_x": 342,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 344,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 344,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5211,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5213,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5211,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5213,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5211,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5211,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5213,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5201,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5203,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5205,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5213,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5215,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5201,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5204,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5205,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5211,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5213,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 354,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5196,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5205,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5211,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5215,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 355,
+          "bloque_y": 5216,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5196,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5203,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5211,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5216,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 356,
+          "bloque_y": 5217,
+          "filas": 54,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5204,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5205,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 357,
+          "bloque_y": 5212,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5196,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5203,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5204,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 358,
+          "bloque_y": 5214,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5201,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5204,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 359,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5196,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5197,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5201,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5204,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5209,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 360,
+          "bloque_y": 5210,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5149,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5197,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5201,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5205,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 361,
+          "bloque_y": 5208,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5149,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5196,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5197,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5201,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5204,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5205,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5206,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 362,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5149,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5196,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5197,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5203,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5205,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 363,
+          "bloque_y": 5207,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5198,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5199,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5200,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5201,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5203,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 364,
+          "bloque_y": 5204,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5194,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5195,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5196,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5197,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5202,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 365,
+          "bloque_y": 5203,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5148,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5149,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 366,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5149,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 367,
+          "bloque_y": 5193,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5177,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5178,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 368,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5176,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 369,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5176,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5177,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5178,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 370,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5174,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5177,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5178,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 371,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5150,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5172,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5174,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5176,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5177,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5178,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 372,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5151,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5173,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5174,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5175,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5177,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5178,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 373,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5172,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5173,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5175,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 374,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5152,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5172,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5173,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5174,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5175,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5176,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 375,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5175,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 376,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5173,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5176,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5177,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5178,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 377,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5172,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5174,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5177,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5178,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5179,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 378,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 379,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5153,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5158,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 380,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5157,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 381,
+          "bloque_y": 5172,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5154,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5170,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5171,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 382,
+          "bloque_y": 5172,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5156,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5159,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5161,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 383,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5155,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5168,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 384,
+          "bloque_y": 5169,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 385,
+          "bloque_y": 5160,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 385,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 385,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 385,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 385,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 385,
+          "bloque_y": 5166,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 385,
+          "bloque_y": 5167,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 386,
+          "bloque_y": 5162,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 386,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 386,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 386,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 387,
+          "bloque_y": 5163,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 387,
+          "bloque_y": 5164,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 387,
+          "bloque_y": 5165,
+          "filas": 64,
+          "columnas": 64
+        }
+      ],
+      "hash_sha256_bytes_ventanas_leidas_por_entrada": {
+        "data/interim/1b/isabela_2024_calida.tif": "e5ca2ea522e508f3519acf7d563315002fb78e84782e8cdb98ccb10d3d3878db",
+        "data/interim/1b/isabela_2024_garua.tif": "bb6d397327476ebf92995e707d8c230595e107f9afc03e2f58a7c8fe3c046513",
+        "data/interim/dem30/isabela_elevacion.tif": "45351d1b37d6fa1d989cc9d810feea4084733e9e69dd07f8982c1c3063918f9a",
+        "data/interim/dem30/isabela_pendiente.tif": "6dda1e6d86d83ba0549580b3d4a4ca8aea5d4f7bb467f62f3fc7d3aba31a6ebe"
+      },
+      "prediccion_solo_en_bloques_permitidos": true,
+      "origen_built_crops": {
+        "built": {
+          "v3_directa": 33222,
+          "omision_dw": 973
+        },
+        "crops": {
+          "v3_directa": 461681,
+          "omision_dw": 14582
+        }
+      },
+      "N_total_marco": 2417660,
+      "q_directo_por_estrato": {
+        "built": 5,
+        "crops": 5,
+        "trees": 5,
+        "grass": 5,
+        "shrub_and_scrub": 5,
+        "ambiguo": 5
+      },
+      "N_residual_despues_de_fase_directa": 2417630,
+      "n_residual_potencial": 0,
+      "pi_residual_potencial": 0.0,
+      "pi_marginal_potencial_por_estrato": {
+        "built": 0.00014622020763269483,
+        "crops": 1.0498401093513458e-05,
+        "trees": 4.5984199828938775e-05,
+        "grass": 1.39025597392992e-05,
+        "shrub_and_scrub": 6.8480205111910355e-06,
+        "ambiguo": 0.45454545454545453
+      },
+      "tamano_piloto_potencial": 30,
+      "seleccion_realizada": false
+    },
+    "fernandina": {
+      "isla": "fernandina",
+      "grupo": "adaptacion",
+      "bloques_particion": 100,
+      "celdas_validas_sin_referencia_historica": 397808,
+      "superficie_celdas_validas_km2": 358.0272,
+      "N_por_estrato": {
+        "built": 75,
+        "crops": 124614,
+        "trees": 2551,
+        "grass": 7999,
+        "shrub_and_scrub": 122056,
+        "ambiguo": 0,
+        "residual": 140513
+      },
+      "N_builtin_directo": 0,
+      "N_built_omision_DW": 75,
+      "N_crops_directo": 121342,
+      "N_crops_omision_DW": 3272,
+      "entropia_maxima": 0.6059134006500244,
+      "fuente_particion": "results/stage1b_registro/particiones_fernandina.csv",
+      "entradas_2024": [
+        "data/interim/1b/fernandina_2024_calida.tif",
+        "data/interim/1b/fernandina_2024_garua.tif",
+        "data/interim/dem30/fernandina_elevacion.tif",
+        "data/interim/dem30/fernandina_pendiente.tif"
+      ],
+      "n_ventanas_permitidas_particion": 100,
+      "n_ventanas_raster_leidas": 100,
+      "ventanas_raster_leidas": [
+        {
+          "bloque_x": 338,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 338,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 339,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 339,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 339,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 339,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 339,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 339,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 339,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 340,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 340,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 340,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 340,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 340,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 341,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 341,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 341,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 341,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 341,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 341,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 341,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 342,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 343,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 343,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 343,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 343,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 343,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 344,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 344,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 344,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 344,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 345,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 346,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 347,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5179,
+          "filas": 55,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 348,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5180,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 349,
+          "bloque_y": 5192,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 350,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5181,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5185,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 351,
+          "bloque_y": 5191,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5182,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5186,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 352,
+          "bloque_y": 5190,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5183,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5184,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5187,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5188,
+          "filas": 64,
+          "columnas": 64
+        },
+        {
+          "bloque_x": 353,
+          "bloque_y": 5189,
+          "filas": 64,
+          "columnas": 64
+        }
+      ],
+      "hash_sha256_bytes_ventanas_leidas_por_entrada": {
+        "data/interim/1b/fernandina_2024_calida.tif": "3b3431767e32adf89c5ea16a608685714bd001764ffa57d2a49974c23b58c0e0",
+        "data/interim/1b/fernandina_2024_garua.tif": "29124abdbd97c59835056bf3b1b23c7aef621db8a53bed7676dce2caf2c9adce",
+        "data/interim/dem30/fernandina_elevacion.tif": "1dbcaae87ba147e33924a3da035a84615a8db9d6530592bbdeb0849a35bc8c64",
+        "data/interim/dem30/fernandina_pendiente.tif": "8b601cb3021d2df197b8d8ce52e3bb5b3c5f08e83f107fdb92ee7e5cd53579c5"
+      },
+      "prediccion_solo_en_bloques_permitidos": true,
+      "origen_built_crops": {
+        "built": {
+          "v3_directa": 0,
+          "omision_dw": 75
+        },
+        "crops": {
+          "v3_directa": 121342,
+          "omision_dw": 3272
+        }
+      },
+      "N_total_marco": 397808,
+      "q_directo_por_estrato": {
+        "built": 5,
+        "crops": 5,
+        "trees": 5,
+        "grass": 5,
+        "shrub_and_scrub": 5,
+        "ambiguo": 0
+      },
+      "N_residual_despues_de_fase_directa": 397783,
+      "n_residual_potencial": 5,
+      "pi_residual_potencial": 1.2569667381461751e-05,
+      "pi_marginal_potencial_por_estrato": {
+        "built": 0.06667839835622269,
+        "crops": 5.269306564861546e-05,
+        "trees": 0.001972560710761741,
+        "grass": 0.0006376399451240661,
+        "shrub_and_scrub": 5.3533955508740155e-05,
+        "ambiguo": null
+      },
+      "tamano_piloto_potencial": 30,
+      "seleccion_realizada": false
+    }
+  },
+  "hashes_particiones": {
+    "san_cristobal": "0ac6e8359d9d34db1d75d6c24978ebe8232a7ea5de1bd9de7b6f2468d9f567ce",
+    "isabela": "4b615299ab6abaa6e50bc3e389bd25a3c0e3e6ef30c8b05e36a986dffaf4e444",
+    "fernandina": "b64b56d13a254e33f2ec7a3f9c5c55ae9dc112a23cb49c9e1e38d374af9aedcf"
+  },
+  "fernandina_dominio_final": {
+    "bloques_evaluacion_con_punto_historico_excluidos": 8,
+    "bloques_evaluacion_totales": 73,
+    "bloques_adaptacion": 100,
+    "area_final_remanente_km2": 20.20748297688824,
+    "porcentaje_area_aoi": 3.1326662569181054,
+    "rango": "solo geometría del dominio final Fernandina; no es representativo de toda la isla"
+  },
+  "limitacion": "Wayback no precargado ni usado para elegibilidad; cobertura y fecha de adquisición se registran por celda durante anotación, sin reemplazo por fallo VHR."
+}

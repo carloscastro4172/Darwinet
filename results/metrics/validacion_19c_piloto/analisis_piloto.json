@@ -1,0 +1,14 @@
+{
+  "estado": "pendiente_dos_lecturas",
+  "cohen_kappa": null,
+  "tiempo_medio_segundos": null,
+  "tiempo_mediano_segundos": null,
+  "acuerdo_total": null,
+  "abstencion_porcentaje": null,
+  "porcentaje_pares_completos": null,
+  "n_pares_completos": 0,
+  "matriz_desacuerdos": null,
+  "acuerdo_por_clase": null,
+  "clases_identificables": [],
+  "esfuerzo_proyectado_horas": null
+}

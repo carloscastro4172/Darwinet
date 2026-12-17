@@ -1,0 +1,204 @@
+{
+  "version": 2,
+  "estado": "preflight_revisable_sin_sorteo",
+  "preflight_v1": "preliminar; excluido del sorteo por omitir candidatos DW crudos",
+  "config_sha256": "b36258a7577d369f3bb9a47f8e9c4b1b49a1684523c9bcba5f9c30011241d185",
+  "modelo_y_normalizador_sha256": {
+    "results/models/dw_student_limpio_sce_0_9c.pkl": "61e62178d0ed634aa4821c0be1af527005b02d55a20a7091cac5c6e1a21acfe2",
+    "results/models/dw_standardizer_9c.json": "0f5e8a387928ef05e599729369c450db54a0e050cbf81a7b031f8c57b58ac02b"
+  },
+  "metodo": {
+    "cuota_por_estrato": 5,
+    "precedencia": [
+      "built_directo_v3",
+      "built_omision_dw_crudo",
+      "crops_directo_v3",
+      "crops_omision_dw_crudo",
+      "trees_v3",
+      "grass_v3",
+      "shrub_and_scrub_v3",
+      "ambiguo_entropia"
+    ],
+    "built_crops": "union_deduplicada_prediccion_v3_y_dw_crudo",
+    "completar_solo_faltante_ambiguo": true,
+    "residual": "SRS_sin_reemplazo_de_todas_las_celdas_validas_no_seleccionadas",
+    "estimador_insular": false,
+    "probabilidad_marginal": "prioridad: q_h/N_h +(1-q_h/N_h)*n_res/(N_total-sum(q_h)); residual: n_res/(N_total-sum(q_h))"
+  },
+  "cupo_por_estrato": 5,
+  "incluye_dw_crudo_omision": true,
+  "coordenadas_y_marco_completo_persistidos": false,
+  "seleccion_ejecutada": false,
+  "islas": {
+    "san_cristobal": {
+      "isla": "san_cristobal",
+      "grupo": "validacion",
+      "bloques_particion": 33,
+      "celdas_validas_sin_referencia_historica": 53575,
+      "superficie_celdas_validas_km2": 48.2175,
+      "N_por_estrato": {
+        "built": 1794,
+        "crops": 9137,
+        "trees": 19255,
+        "grass": 10955,
+        "shrub_and_scrub": 7374,
+        "ambiguo": 0,
+        "residual": 5060
+      },
+      "N_builtin_directo": 1581,
+      "N_built_omision_DW": 213,
+      "N_crops_directo": 7756,
+      "N_crops_omision_DW": 1381,
+      "entropia_maxima": 0.6932258009910583,
+      "fuente_particion": "results/stage1b_registro/particiones_sc.csv",
+      "entradas_2024": [
+        "data/interim/1b/san_cristobal_2024_calida.tif",
+        "data/interim/1b/san_cristobal_2024_garua.tif",
+        "data/interim/dem30/san_cristobal_elevacion.tif",
+        "data/interim/dem30/san_cristobal_pendiente.tif"
+      ],
+      "prediccion_solo_en_bloques_permitidos": true,
+      "origen_built_crops": {
+        "built": {
+          "v3_directa": 1581,
+          "omision_dw": 213
+        },
+        "crops": {
+          "v3_directa": 7756,
+          "omision_dw": 1381
+        }
+      },
+      "N_total_marco": 53575,
+      "q_directo_por_estrato": {
+        "built": 5,
+        "crops": 5,
+        "trees": 5,
+        "grass": 5,
+        "shrub_and_scrub": 5,
+        "ambiguo": 0
+      },
+      "N_residual_despues_de_fase_directa": 53550,
+      "n_residual_potencial": 5,
+      "tamano_piloto_potencial": 30,
+      "seleccion_realizada": false
+    },
+    "isabela": {
+      "isla": "isabela",
+      "grupo": "adaptacion",
+      "bloques_particion": 781,
+      "celdas_validas_sin_referencia_historica": 2417660,
+      "superficie_celdas_validas_km2": 2175.894,
+      "N_por_estrato": {
+        "built": 34146,
+        "crops": 476312,
+        "trees": 108733,
+        "grass": 359646,
+        "shrub_and_scrub": 730138,
+        "ambiguo": 11,
+        "residual": 708674
+      },
+      "N_builtin_directo": 33173,
+      "N_built_omision_DW": 973,
+      "N_crops_directo": 461681,
+      "N_crops_omision_DW": 14631,
+      "entropia_maxima": 0.8421007394790649,
+      "fuente_particion": "results/stage1b_registro/particiones_isabela.csv",
+      "entradas_2024": [
+        "data/interim/1b/isabela_2024_calida.tif",
+        "data/interim/1b/isabela_2024_garua.tif",
+        "data/interim/dem30/isabela_elevacion.tif",
+        "data/interim/dem30/isabela_pendiente.tif"
+      ],
+      "prediccion_solo_en_bloques_permitidos": true,
+      "origen_built_crops": {
+        "built": {
+          "v3_directa": 33173,
+          "omision_dw": 973
+        },
+        "crops": {
+          "v3_directa": 461681,
+          "omision_dw": 14631
+        }
+      },
+      "N_total_marco": 2417660,
+      "q_directo_por_estrato": {
+        "built": 5,
+        "crops": 5,
+        "trees": 5,
+        "grass": 5,
+        "shrub_and_scrub": 5,
+        "ambiguo": 5
+      },
+      "N_residual_despues_de_fase_directa": 2417630,
+      "n_residual_potencial": 0,
+      "tamano_piloto_potencial": 30,
+      "seleccion_realizada": false
+    },
+    "fernandina": {
+      "isla": "fernandina",
+      "grupo": "adaptacion",
+      "bloques_particion": 100,
+      "celdas_validas_sin_referencia_historica": 397808,
+      "superficie_celdas_validas_km2": 358.0272,
+      "N_por_estrato": {
+        "built": 75,
+        "crops": 124614,
+        "trees": 2551,
+        "grass": 7999,
+        "shrub_and_scrub": 122056,
+        "ambiguo": 0,
+        "residual": 140513
+      },
+      "N_builtin_directo": 0,
+      "N_built_omision_DW": 75,
+      "N_crops_directo": 121342,
+      "N_crops_omision_DW": 3272,
+      "entropia_maxima": 0.6059134006500244,
+      "fuente_particion": "results/stage1b_registro/particiones_fernandina.csv",
+      "entradas_2024": [
+        "data/interim/1b/fernandina_2024_calida.tif",
+        "data/interim/1b/fernandina_2024_garua.tif",
+        "data/interim/dem30/fernandina_elevacion.tif",
+        "data/interim/dem30/fernandina_pendiente.tif"
+      ],
+      "prediccion_solo_en_bloques_permitidos": true,
+      "origen_built_crops": {
+        "built": {
+          "v3_directa": 0,
+          "omision_dw": 75
+        },
+        "crops": {
+          "v3_directa": 121342,
+          "omision_dw": 3272
+        }
+      },
+      "N_total_marco": 397808,
+      "q_directo_por_estrato": {
+        "built": 5,
+        "crops": 5,
+        "trees": 5,
+        "grass": 5,
+        "shrub_and_scrub": 5,
+        "ambiguo": 0
+      },
+      "N_residual_despues_de_fase_directa": 397783,
+      "n_residual_potencial": 5,
+      "tamano_piloto_potencial": 30,
+      "seleccion_realizada": false
+    }
+  },
+  "hashes_particiones": {
+    "san_cristobal": "0ac6e8359d9d34db1d75d6c24978ebe8232a7ea5de1bd9de7b6f2468d9f567ce",
+    "isabela": "4b615299ab6abaa6e50bc3e389bd25a3c0e3e6ef30c8b05e36a986dffaf4e444",
+    "fernandina": "b64b56d13a254e33f2ec7a3f9c5c55ae9dc112a23cb49c9e1e38d374af9aedcf"
+  },
+  "fernandina_dominio_final": {
+    "bloques_evaluacion_con_punto_historico_excluidos": 8,
+    "bloques_evaluacion_totales": 73,
+    "bloques_adaptacion": 100,
+    "area_final_remanente_km2": 20.20748297688824,
+    "porcentaje_area_aoi": 3.1326662569181054,
+    "rango": "solo geometría del dominio final Fernandina; no es representativo de toda la isla"
+  },
+  "limitacion": "Wayback no precargado ni usado para elegibilidad; cobertura y fecha de adquisición se registran por celda durante anotación, sin reemplazo por fallo VHR."
+}

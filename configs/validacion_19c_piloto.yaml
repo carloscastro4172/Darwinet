@@ -1,0 +1,34 @@
+anio: 2024
+semilla: 1901
+maximo_celdas_por_isla: 30
+umbral_entropia_normalizada: 0.8
+clases: [water, trees, grass, flooded_vegetation, crops, shrub_and_scrub, built, bare, snow_and_ice]
+estratos_prioritarios: [built_directo, built_omision_dw, crops_directo, crops_omision_dw, trees, grass, shrub_and_scrub, ambiguo]
+metodo_muestreo:
+  cuotas: {built_directo: 4, built_omision_dw: 4, crops_directo: 4, crops_omision_dw: 4, trees: 4, grass: 3, shrub_and_scrub: 3, ambiguo: 4}
+  precedencia: [built_directo_v3, crops_directo_v3, built_omision_dw_fuera_de_ambos_directos, crops_omision_dw_fuera_de_ambos_directos, trees_v3, grass_v3, shrub_and_scrub_v3, ambiguo_entropia]
+  built_crops: estratos_directo_y_omision_separados
+  completar_deficits_por_estratos_vacios: true
+  residual: SRS_sin_reemplazo_de_todas_las_celdas_validas_no_seleccionadas
+  estimador_insular: false
+  probabilidad_marginal: "prioridad: q_h/N_h +(1-q_h/N_h)*n_res/(N_total-sum(q_h)); residual: n_res/(N_total-sum(q_h))"
+lectores: [A, B]
+vhr:
+  proveedor: Esri World Imagery Wayback
+  url: https://livingatlas.arcgis.com/wayback/
+  fecha_adquisicion_requerida: true
+  fecha_publicacion_es_sustituto: false
+sentinel2:
+  lado_m: 640
+  cloud_max: 30
+  max_escenas: 10
+  hilos: 4
+  ventanas:
+    calida: {inicio: "02-01", fin: "05-31"}
+    garua: {inicio: "06-01", fin: "12-31"}
+estudio_completo:
+  lecturas_primarias: 2052
+  segundas_lecturas: 1119
+  revisiones_adicionales: 168
+  minutos_revision: 6
+  preparacion_horas: 16

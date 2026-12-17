@@ -1,0 +1,89 @@
+{
+  "sha256_preflight_v3": "d727fb988df8d735b8ad8513c2c28a789c14991f4d60d9c9ace2b1dbca089c49",
+  "formula_prioridad": "q_h/N_h + (1-q_h/N_h)*n_residual/N_residual",
+  "formula_residual": "n_residual/N_residual",
+  "islas": {
+    "san_cristobal": {
+      "N_total_marco": 53575,
+      "q_directo_por_estrato": {
+        "built_directo": 4,
+        "built_omision_dw": 4,
+        "crops_directo": 4,
+        "crops_omision_dw": 4,
+        "trees": 4,
+        "grass": 3,
+        "shrub_and_scrub": 3,
+        "ambiguo": 0
+      },
+      "N_residual_despues_de_fase_directa": 53549,
+      "n_residual_potencial": 4,
+      "pi_residual_potencial": 7.469794020429886e-05,
+      "pi_marginal_potencial_por_estrato": {
+        "built_directo": 0.002373376795514174,
+        "built_omision_dw": 0.018852637884989195,
+        "crops_directo": 0.0005903891738607175,
+        "crops_omision_dw": 0.0033477758520203244,
+        "trees": 0.0002824206723901822,
+        "grass": 0.000348525042548378,
+        "shrub_and_scrub": 0.00048150237554188863,
+        "ambiguo": null
+      },
+      "tamano_piloto_potencial": 30
+    },
+    "isabela": {
+      "N_total_marco": 2417660,
+      "q_directo_por_estrato": {
+        "built_directo": 4,
+        "built_omision_dw": 4,
+        "crops_directo": 4,
+        "crops_omision_dw": 4,
+        "trees": 4,
+        "grass": 3,
+        "shrub_and_scrub": 3,
+        "ambiguo": 4
+      },
+      "N_residual_despues_de_fase_directa": 2417630,
+      "n_residual_potencial": 0,
+      "pi_residual_potencial": 0.0,
+      "pi_marginal_potencial_por_estrato": {
+        "built_directo": 0.00012040214315814821,
+        "built_omision_dw": 0.0041109969167523125,
+        "crops_directo": 8.66399093746548e-06,
+        "crops_omision_dw": 0.000274310794129749,
+        "trees": 3.678735986315102e-05,
+        "grass": 8.34153584357952e-06,
+        "shrub_and_scrub": 4.108812306714621e-06,
+        "ambiguo": 0.36363636363636365
+      },
+      "tamano_piloto_potencial": 30
+    },
+    "fernandina": {
+      "N_total_marco": 397808,
+      "q_directo_por_estrato": {
+        "built_directo": 0,
+        "built_omision_dw": 4,
+        "crops_directo": 4,
+        "crops_omision_dw": 4,
+        "trees": 4,
+        "grass": 3,
+        "shrub_and_scrub": 3,
+        "ambiguo": 0
+      },
+      "N_residual_despues_de_fase_directa": 397786,
+      "n_residual_potencial": 8,
+      "pi_residual_potencial": 2.0111316134806153e-05,
+      "pi_marginal_potencial_por_estrato": {
+        "built_directo": null,
+        "built_omision_dw": 0.053352372045940955,
+        "crops_directo": 5.3075331518889654e-05,
+        "crops_omision_dw": 0.0012425806177043235,
+        "trees": 0.0015880923254391812,
+        "grass": 0.0003951506543085273,
+        "shrub_and_scrub": 4.468970364587973e-05,
+        "ambiguo": null
+      },
+      "tamano_piloto_potencial": 30
+    }
+  },
+  "estado": "diseno_sin_sorteo"
+}

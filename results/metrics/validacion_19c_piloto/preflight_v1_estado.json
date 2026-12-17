@@ -1,0 +1,7 @@
+{
+  "estado": "PRELIMINAR_NO_USAR_PARA_SELECCION",
+  "motivo": "Omitió la unión de candidatos de built/crops con omisiones detectadas en Dynamic World crudo. Reemplazado metodológicamente por preflight_v2, que no debe sortear antes de revisión adversarial.",
+  "archivo_historico": "preflight.json",
+  "conteos": "solo referencia histórica; los conteos de built/crops son predicción v3 directa y no conforman marco prerregistrado.",
+  "hash_sha256": "86ad71a309e7b12357f8f7881647906f4d105f19d65a535dbb8f82b0a5d81c5d"
+}
