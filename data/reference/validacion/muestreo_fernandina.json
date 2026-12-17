@@ -1,0 +1,59 @@
+{
+  "isla": "fernandina",
+  "anio": 2024,
+  "estratos": {
+    "E1": {
+      "N_h": 199016,
+      "area_m2": 179114400.0,
+      "n_h": 150,
+      "deficit": 0,
+      "W_h": 179114400.0
+    },
+    "E2": {
+      "N_h": 92423,
+      "area_m2": 83180700.0,
+      "n_h": 100,
+      "deficit": 0,
+      "W_h": 83180700.0
+    },
+    "E3": {
+      "N_h": 178911,
+      "area_m2": 161019900.0,
+      "n_h": 100,
+      "deficit": 0,
+      "W_h": 161019900.0
+    },
+    "E4a": {
+      "N_h": 16531,
+      "area_m2": 14877900.0,
+      "n_h": 50,
+      "deficit": 0,
+      "W_h": 14877900.0
+    },
+    "E4b": {
+      "N_h": 228502,
+      "area_m2": 205651800.0,
+      "n_h": 50,
+      "deficit": 0,
+      "W_h": 205651800.0
+    }
+  },
+  "modelo": "results/models/dw_student_crudo_ce_3.pkl",
+  "semilla_modelo": 3,
+  "regla_modelo": "mediana_f1_validacion_san_cristobal_2023",
+  "fuente_dw": "data/processed/dw_cubo/fernandina_2024.npz",
+  "distancia_minima_m": 100,
+  "ic_aproximado_por_distancia_minima": true,
+  "area_mapeada_pixeles": {
+    "dw": [
+      250535,
+      202250,
+      262598
+    ],
+    "modelo": [
+      313722,
+      383536,
+      18125
+    ]
+  }
+}

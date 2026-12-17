@@ -1,0 +1,19 @@
+anio: 2024
+semilla: 42
+distancia_minima_m: 100
+modelo:
+  variante: crudo_ce
+  seleccion_semilla: mediana_f1_validacion_san_cristobal_2023
+cuotas:
+  E1: 150
+  E2: 100
+  E3: 100
+  E4a: 50
+  E4b: 50
+bootstrap_replicas: 2000
+sentinel2:
+  anio: 2024
+  cloud_max: 30
+  lado_m: 640
+  hilos: 8
+  max_escenas: 10

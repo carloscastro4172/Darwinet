@@ -1,0 +1,59 @@
+{
+  "isla": "isabela",
+  "anio": 2024,
+  "estratos": {
+    "E1": {
+      "N_h": 572046,
+      "area_m2": 514841400.0,
+      "n_h": 150,
+      "deficit": 0,
+      "W_h": 514841400.0
+    },
+    "E2": {
+      "N_h": 685536,
+      "area_m2": 616982400.0,
+      "n_h": 100,
+      "deficit": 0,
+      "W_h": 616982400.0
+    },
+    "E3": {
+      "N_h": 1804126,
+      "area_m2": 1623713400.0,
+      "n_h": 100,
+      "deficit": 0,
+      "W_h": 1623713400.0
+    },
+    "E4a": {
+      "N_h": 62245,
+      "area_m2": 56020500.0,
+      "n_h": 50,
+      "deficit": 0,
+      "W_h": 56020500.0
+    },
+    "E4b": {
+      "N_h": 914829,
+      "area_m2": 823346100.0,
+      "n_h": 50,
+      "deficit": 0,
+      "W_h": 823346100.0
+    }
+  },
+  "modelo": "results/models/dw_student_crudo_ce_3.pkl",
+  "semilla_modelo": 3,
+  "regla_modelo": "mediana_f1_validacion_san_cristobal_2023",
+  "fuente_dw": "data/processed/dw_cubo/isabela_2024.npz",
+  "distancia_minima_m": 100,
+  "ic_aproximado_por_distancia_minima": true,
+  "area_mapeada_pixeles": {
+    "dw": [
+      1333480,
+      1909115,
+      796187
+    ],
+    "modelo": [
+      1348914,
+      2611066,
+      78802
+    ]
+  }
+}

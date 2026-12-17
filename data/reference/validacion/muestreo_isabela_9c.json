@@ -1,0 +1,32 @@
+{
+  "isla": "isabela",
+  "anio": 2024,
+  "modelo": "results/models/dw_student_crudo_ce_4_9c.pkl",
+  "semilla_modelo": 4,
+  "regla_modelo": "mediana_f1_validacion_san_cristobal_2023",
+  "area_mapeada_pixeles": {
+    "modelo": [
+      54102,
+      1314596,
+      553750,
+      58003,
+      143341,
+      457754,
+      19023,
+      1438213,
+      0
+    ],
+    "dw": [
+      796187,
+      898246,
+      61455,
+      220006,
+      29040,
+      700368,
+      1946,
+      1330334,
+      1200
+    ]
+  },
+  "nota": "Mismos puntos y estratos E1–E4b definidos con v2; los pesos W_h del diseño no cambian."
+}

@@ -1,0 +1,32 @@
+{
+  "isla": "fernandina",
+  "anio": 2024,
+  "modelo": "results/models/dw_student_crudo_ce_4_9c.pkl",
+  "semilla_modelo": 4,
+  "regla_modelo": "mediana_f1_validacion_san_cristobal_2023",
+  "area_mapeada_pixeles": {
+    "modelo": [
+      13962,
+      123624,
+      120492,
+      1539,
+      22733,
+      93773,
+      1,
+      339259,
+      0
+    ],
+    "dw": [
+      262598,
+      61356,
+      8959,
+      25568,
+      5619,
+      100748,
+      245,
+      249910,
+      380
+    ]
+  },
+  "nota": "Mismos puntos y estratos E1–E4b definidos con v2; los pesos W_h del diseño no cambian."
+}
