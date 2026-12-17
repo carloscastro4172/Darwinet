@@ -8,6 +8,10 @@ data/processed/*
 *.jp2
 *.nc
 *.zarr/
+*.parte
+DARWINET_DATASET/
+# Marco de candidatos 19C (328 MB, regenerable): supera el límite de GitHub
+data/reference/validacion_19c_piloto/preflight/marco_candidatos.csv
 
 # Modelos y checkpoints
 results/models/*
