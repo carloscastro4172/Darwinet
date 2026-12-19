@@ -29,21 +29,13 @@ export EE_PROJECT=<proyecto de Google Cloud registrado en Earth Engine>
 El proyecto está en modo restringido por cuota: puede devolver errores 429. El código reintenta con espera creciente; no lances dos servidores contra el mismo proyecto a la vez.
 
 ## 4. Datos
-**Los compuestos Landsat (~10 GB, 210 ventanas) los descarga el propio servidor** al lanzar el guion; no se copian. Lo demás son entradas de etapas anteriores que no están en git y se copian una sola vez (~2,6 GB). Desde la máquina local, en la raíz del repositorio (`SERVIDOR` es tu host):
+Las entradas de etapas anteriores no están en git (~2,6 GB) y los compuestos Landsat ya descargados (~4,3 GB) ahorran tiempo. Un solo comando desde la máquina local, en la raíz del repositorio y con la descarga local detenida:
 ```bash
-R=SERVIDOR:~/Darwinet
-ssh SERVIDOR "mkdir -p ~/Darwinet/data/interim/1b ~/Darwinet/data/processed ~/Darwinet/data/reference ~/Darwinet/DARWINET_DATASET"
-rsync -avh --partial --progress data/interim/dem30                       $R/data/interim/             # DEM y pendiente a 30 m (51 MB)
-rsync -avh --partial --progress data/processed/dw_cubo data/processed/dw_limpio $R/data/processed/    # conteos y etiquetas limpias (0,2 GB)
-rsync -avh --partial --progress --include='referencias_*_30m.tif' --exclude='*' data/reference/ $R/data/reference/   # referencias a 30 m (1 MB)
-rsync -avh --partial --progress --include='san_cristobal_201[6-9]_*.tif' --include='san_cristobal_2020_*.tif' \
-      --include='san_cristobal_202[234]_*.tif' --include='fernandina_202[234]_*.tif' --include='isabela_202[234]_*.tif' \
-      --exclude='*' data/interim/1b/ $R/data/interim/1b/                                                # compuestos anuales de los años del protocolo (0,6 GB)
-rsync -avh --partial --progress --include='dw_mensual_san_cristobal_201[89].tif' --include='dw_mensual_san_cristobal_2020.tif' \
-      --include='dw_mensual_san_cristobal_202[234].tif' --include='dw_mensual_fernandina_2024.tif' \
-      --include='dw_mensual_isabela_2024-*.tif' --exclude='*' DARWINET_DATASET/ $R/DARWINET_DATASET/    # votos mensuales de DW (1,7 GB, años 2018-2020 y 2022-2024)
+scripts/servidor/enviar_datos.sh USUARIO@SERVIDOR:~/Darwinet        # DRY=1 para simular
 ```
-`cargar_isla` exige los archivos de **todos** los años del protocolo de cada isla (`configs/dw_destilacion.yaml`), aunque se entrene con un subconjunto; por eso se copian los compuestos anuales de 2016 a 2024 (sin 2021). Se verificó con un clon limpio de la rama con solo estas entradas: `anual14` semilla 0 corre completo en 27 s y reproduce las métricas del resultado local (solo difieren los tiempos). `data/reference/validacion*` y los AOI ya vienen en el clon.
+Copia: DEM y pendiente a 30 m, `dw_cubo`, `dw_limpio`, las referencias a 30 m, los compuestos anuales de los años del protocolo, los votos mensuales de DW (San Cristóbal 2018-2020 y 2022-2024; Fernandina e Isabela 2024) y las ventanas Landsat completas (sin `*.parte`). Es reanudable: si se corta, se lanza igual. El servidor descarga después las ventanas que falten (el total son 210, ~10 GB). Si prefieres que baje todas, no copies `landsat_ventanas`.
+
+`cargar_isla` exige los archivos de **todos** los años del protocolo de cada isla (`configs/dw_destilacion.yaml`), aunque se entrene con un subconjunto. Verificado en una copia con esta estructura a partir de un clon de GitHub: las pruebas pasan, `anual14` semilla 0 corre en 27 s con las mismas métricas que en local, y la descarga reanuda sola.
 
 Regenerar estas entradas en el servidor no es parte del guion: los votos de DW y los compuestos anuales salen de etapas anteriores con sus propios comandos y habría que verificar que reproducen los mismos archivos.
 
