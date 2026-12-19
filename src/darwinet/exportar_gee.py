@@ -50,15 +50,18 @@ def compuerta_b2(imagen):
     return imagen.updateMask(imagen.select('SR_B2').lte(UMBRAL_B2))
 
 
+def preparar_landsat(img, bandas):
+    """Reflectancia de superficie enmascarada por QA; la comparten todos los compuestos Landsat."""
+    mascara = mascara_qa(img.select('QA_PIXEL'), img.select('QA_RADSAT'))
+    return img.select(bandas, list(BANDAS[:6])).multiply(0.0000275).add(-0.2).updateMask(mascara)
+
+
 def construir_imagen(geom, config, crs, transformacion):
     bandas = config['bandas']['landsat']
-    def preparar(img):
-        mascara = mascara_qa(img.select('QA_PIXEL'), img.select('QA_RADSAT'))
-        return img.select(bandas, list(BANDAS[:6])).multiply(0.0000275).add(-0.2).updateMask(mascara)
-
     coleccion = (ee.ImageCollection('LANDSAT/LC08/C02/T1_L2')
                  .merge(ee.ImageCollection('LANDSAT/LC09/C02/T1_L2'))
-                 .filterBounds(geom).filterDate('2023-02-01', '2023-06-01').map(preparar))
+                 .filterBounds(geom).filterDate('2023-02-01', '2023-06-01')
+                 .map(lambda img: preparar_landsat(img, bandas)))
     tierra = (ee.ImageCollection('COPERNICUS/DEM/GLO30').select('DEM').mosaic()
               .unmask(0).gt(config['referencias']['dem']['elevacion_mar_m']).rename('land'))
     wc = ee.ImageCollection('ESA/WorldCover/v200').first().select('Map').unmask(0)
