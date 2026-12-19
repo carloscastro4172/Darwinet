@@ -1,0 +1,3064 @@
+{
+  "san_cristobal": {
+    "2016": {
+      "mes": {
+        "1": {
+          "escenas": 4,
+          "frac_ge1": 0.27012468268168716,
+          "frac_ge3": 0.0029666839994057378,
+          "obs_media": 0.47086323499964544,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "2": {
+          "escenas": 4,
+          "frac_ge1": 0.892602284691854,
+          "frac_ge3": 0.22098596371105805,
+          "obs_media": 1.9738769515479986,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "3": {
+          "escenas": 4,
+          "frac_ge1": 0.20066699421237263,
+          "frac_ge3": 0,
+          "obs_media": 0.35737197861290765,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "4": {
+          "escenas": 4,
+          "frac_ge1": 0.8902807338531009,
+          "frac_ge3": 0.08371904733452627,
+          "obs_media": 1.6322644093196308,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "5": {
+          "escenas": 4,
+          "frac_ge1": 0.8111895480353716,
+          "frac_ge3": 0.37741824007027897,
+          "obs_media": 2.2097026937337336,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "6": {
+          "escenas": 4,
+          "frac_ge1": 0.5554398693908137,
+          "frac_ge3": 0.0595492626588207,
+          "obs_media": 1.031825391762967,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "7": {
+          "escenas": 0,
+          "frac_ge1": 0.0,
+          "frac_ge3": 0.0,
+          "obs_media": 0.0,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "8": {
+          "escenas": 2,
+          "frac_ge1": 0.583764263175573,
+          "frac_ge3": 0,
+          "obs_media": 1.0579970876153817,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "9": {
+          "escenas": 2,
+          "frac_ge1": 0.027112649615988346,
+          "frac_ge3": 0,
+          "obs_media": 0.028965691673179927,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "10": {
+          "escenas": 4,
+          "frac_ge1": 0.3167978262484419,
+          "frac_ge3": 0,
+          "obs_media": 0.5152245168364414,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "11": {
+          "escenas": 4,
+          "frac_ge1": 0.9279258484429606,
+          "frac_ge3": 0.36962234276191286,
+          "obs_media": 2.384394499331453,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "12": {
+          "escenas": 2,
+          "frac_ge1": 0.8021964402214284,
+          "frac_ge3": 0,
+          "obs_media": 1.4131959807961878,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 12,
+          "frac_ge1": 0.9229321221409055,
+          "frac_ge3": 0.43594247576107975,
+          "obs_media": 2.8021121651605485,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "2": {
+          "escenas": 12,
+          "frac_ge1": 0.9461330968652507,
+          "frac_ge3": 0.7552125386756924,
+          "obs_media": 4.873792494816329,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "3": {
+          "escenas": 4,
+          "frac_ge1": 0.5858045270745996,
+          "frac_ge3": 0.012969477692441861,
+          "obs_media": 1.0869627792885614,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        },
+        "4": {
+          "escenas": 10,
+          "frac_ge1": 0.9623166336160401,
+          "frac_ge3": 0.7417037005936195,
+          "obs_media": 4.312814996964083,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 38,
+          "frac_ge1": 0.9985587450666288,
+          "frac_ge3": 0.9491700269034256,
+          "obs_media": 13.075682436229522,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 34,
+          "frac_ge1": 0.9731823635611996,
+          "frac_ge3": 0.8721409054795144,
+          "obs_media": 9.030091142216742,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "2": {
+          "escenas": 36,
+          "frac_ge1": 0.9975292772570777,
+          "frac_ge3": 0.9182632837681591,
+          "obs_media": 10.871186427334921,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "3": {
+          "escenas": 36,
+          "frac_ge1": 0.9889074843520891,
+          "frac_ge3": 0.8572037312757975,
+          "obs_media": 8.690868075516928,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "4": {
+          "escenas": 36,
+          "frac_ge1": 0.9953931315522596,
+          "frac_ge3": 0.8944651167860584,
+          "obs_media": 9.055925233184556,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "5": {
+          "escenas": 36,
+          "frac_ge1": 0.9961909691046615,
+          "frac_ge3": 0.905846186205293,
+          "obs_media": 9.650516974511204,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "6": {
+          "escenas": 36,
+          "frac_ge1": 0.9963968626665718,
+          "frac_ge3": 0.9113281022911516,
+          "obs_media": 9.180300891236525,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "7": {
+          "escenas": 33,
+          "frac_ge1": 0.9963968626665718,
+          "frac_ge3": 0.9111736821197189,
+          "obs_media": 8.701743797355519,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "8": {
+          "escenas": 33,
+          "frac_ge1": 0.9936945096665006,
+          "frac_ge3": 0.8862448163267949,
+          "obs_media": 9.36444714752638,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "9": {
+          "escenas": 35,
+          "frac_ge1": 0.9936945096665006,
+          "frac_ge3": 0.8862448163267949,
+          "obs_media": 9.39341283919956,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "10": {
+          "escenas": 38,
+          "frac_ge1": 0.9950842912093943,
+          "frac_ge3": 0.8930550486716239,
+          "obs_media": 9.901843373134042,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "11": {
+          "escenas": 40,
+          "frac_ge1": 0.99853300837139,
+          "frac_ge3": 0.9402908670460493,
+          "obs_media": 12.275743760213942,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2015,
+            2016
+          ]
+        },
+        "12": {
+          "escenas": 38,
+          "frac_ge1": 0.9985587450666288,
+          "frac_ge3": 0.9491700269034256,
+          "obs_media": 13.075682436229522,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016
+          ]
+        }
+      }
+    },
+    "2017": {
+      "mes": {
+        "1": {
+          "escenas": 4,
+          "frac_ge1": 0.5481908011601098,
+          "frac_ge3": 0,
+          "obs_media": 0.9223978081621066,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "2": {
+          "escenas": 4,
+          "frac_ge1": 0.6798651841253642,
+          "frac_ge3": 0.24156583264971324,
+          "obs_media": 1.6838149089546757,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "3": {
+          "escenas": 2,
+          "frac_ge1": 0.5033861416676901,
+          "frac_ge3": 0,
+          "obs_media": 0.8463042913062863,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "4": {
+          "escenas": 4,
+          "frac_ge1": 0.8948817484642764,
+          "frac_ge3": 0.23594584676351513,
+          "obs_media": 1.963778376977387,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "5": {
+          "escenas": 2,
+          "frac_ge1": 0.3319626945088591,
+          "frac_ge3": 0,
+          "obs_media": 0.5598866656869907,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "6": {
+          "escenas": 4,
+          "frac_ge1": 0.5123696613010538,
+          "frac_ge3": 0.0114848236259229,
+          "obs_media": 0.908083058270301,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "7": {
+          "escenas": 4,
+          "frac_ge1": 0.02238385988256802,
+          "frac_ge3": 0,
+          "obs_media": 0.02394229247543813,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "8": {
+          "escenas": 1,
+          "frac_ge1": 0.012711303314321163,
+          "frac_ge3": 0,
+          "obs_media": 0.012711303314321163,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "9": {
+          "escenas": 3,
+          "frac_ge1": 0.2574816068418031,
+          "frac_ge3": 0.02225547919102403,
+          "obs_media": 0.4194813864145781,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "10": {
+          "escenas": 3,
+          "frac_ge1": 0.6685674814130597,
+          "frac_ge3": 0.015138828780528775,
+          "obs_media": 1.205032240509518,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "11": {
+          "escenas": 3,
+          "frac_ge1": 0.5987973191850815,
+          "frac_ge3": 0.004264721793389448,
+          "obs_media": 1.0663438511300734,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "12": {
+          "escenas": 2,
+          "frac_ge1": 0.37737120752133296,
+          "frac_ge3": 0,
+          "obs_media": 0.6391696151163029,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 10,
+          "frac_ge1": 0.8471327101083245,
+          "frac_ge3": 0.5664476053367616,
+          "obs_media": 3.452517008423066,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "2": {
+          "escenas": 10,
+          "frac_ge1": 0.9307513338673108,
+          "frac_ge3": 0.5706270427871043,
+          "obs_media": 3.431748100934676,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "3": {
+          "escenas": 8,
+          "frac_ge1": 0.2785366458243175,
+          "frac_ge3": 0.029618091665428635,
+          "obs_media": 0.4561349822043374,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        },
+        "4": {
+          "escenas": 8,
+          "frac_ge1": 0.8002169351088086,
+          "frac_ge3": 0.5414196280351137,
+          "obs_media": 2.9105457067558933,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 36,
+          "frac_ge1": 0.9908634731902358,
+          "frac_ge3": 0.8815339918159334,
+          "obs_media": 10.250945798317973,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 38,
+          "frac_ge1": 0.9993823193142695,
+          "frac_ge3": 0.9544717861226126,
+          "obs_media": 13.527217009391986,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "2": {
+          "escenas": 38,
+          "frac_ge1": 0.9832711480947982,
+          "frac_ge3": 0.9353751582554438,
+          "obs_media": 13.237154966798657,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "3": {
+          "escenas": 36,
+          "frac_ge1": 0.9843778259900654,
+          "frac_ge3": 0.9373311470935904,
+          "obs_media": 13.726087279492042,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "4": {
+          "escenas": 36,
+          "frac_ge1": 0.99853300837139,
+          "frac_ge3": 0.949118553512948,
+          "obs_media": 14.057601247149798,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "5": {
+          "escenas": 34,
+          "frac_ge1": 0.9985072716761513,
+          "frac_ge3": 0.9417578586746592,
+          "obs_media": 12.407785219103044,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "6": {
+          "escenas": 34,
+          "frac_ge1": 0.9985072716761513,
+          "frac_ge3": 0.9427873264842102,
+          "obs_media": 12.284042885610395,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "7": {
+          "escenas": 38,
+          "frac_ge1": 0.9985072716761513,
+          "frac_ge3": 0.9427873264842102,
+          "obs_media": 12.307985178085834,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "8": {
+          "escenas": 37,
+          "frac_ge1": 0.9985072716761513,
+          "frac_ge3": 0.9423546472195489,
+          "obs_media": 11.26269939378476,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "9": {
+          "escenas": 38,
+          "frac_ge1": 0.9985072716761513,
+          "frac_ge3": 0.9424318573052652,
+          "obs_media": 11.653215088526165,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "10": {
+          "escenas": 37,
+          "frac_ge1": 0.9985072716761513,
+          "frac_ge3": 0.9394415561031698,
+          "obs_media": 12.343022812199234,
+          "error": null,
+          "intentos": 2,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "11": {
+          "escenas": 36,
+          "frac_ge1": 0.9957791819808413,
+          "frac_ge3": 0.8972848493020616,
+          "obs_media": 11.024972163997855,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2016,
+            2017
+          ]
+        },
+        "12": {
+          "escenas": 36,
+          "frac_ge1": 0.9908634731902358,
+          "frac_ge3": 0.8815339918159334,
+          "obs_media": 10.250945798317973,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017
+          ]
+        }
+      }
+    },
+    "2018": {
+      "mes": {
+        "1": {
+          "escenas": 4,
+          "frac_ge1": 0.7993251333867311,
+          "frac_ge3": 0.1944346768359249,
+          "obs_media": 1.623565305400709,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "2": {
+          "escenas": 4,
+          "frac_ge1": 0.7067011894995894,
+          "frac_ge3": 0.1314380090819248,
+          "obs_media": 1.445887336657774,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "3": {
+          "escenas": 2,
+          "frac_ge1": 0.3656213463985586,
+          "frac_ge3": 0,
+          "obs_media": 0.6247201260553065,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "4": {
+          "escenas": 4,
+          "frac_ge1": 0.9221612324223418,
+          "frac_ge3": 0.1802329665467372,
+          "obs_media": 2.0289172461292018,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "5": {
+          "escenas": 2,
+          "frac_ge1": 0.5521572800733792,
+          "frac_ge3": 0,
+          "obs_media": 0.9165644600259676,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "6": {
+          "escenas": 2,
+          "frac_ge1": 0.3446019350765117,
+          "frac_ge3": 0,
+          "obs_media": 0.6030068332439791,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "7": {
+          "escenas": 2,
+          "frac_ge1": 0.08373893019320096,
+          "frac_ge3": 0,
+          "obs_media": 0.11112237021438784,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "8": {
+          "escenas": 2,
+          "frac_ge1": 0.20537156117380354,
+          "frac_ge3": 0,
+          "obs_media": 0.382384312040979,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "9": {
+          "escenas": 2,
+          "frac_ge1": 0.030374750505448533,
+          "frac_ge3": 0,
+          "obs_media": 0.031482235826448705,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "10": {
+          "escenas": 4,
+          "frac_ge1": 0.9667851294787905,
+          "frac_ge3": 0.15326010251077132,
+          "obs_media": 1.9419009748858311,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "11": {
+          "escenas": 4,
+          "frac_ge1": 0.1207522341470033,
+          "frac_ge3": 5.147339047754392e-05,
+          "obs_media": 0.1590450051029308,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "12": {
+          "escenas": 4,
+          "frac_ge1": 0.41623553496799354,
+          "frac_ge3": 0.01142164256231713,
+          "obs_media": 0.6973547319992507,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 10,
+          "frac_ge1": 0.9280295017214318,
+          "frac_ge3": 0.633967875759788,
+          "obs_media": 3.694172768113789,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "2": {
+          "escenas": 8,
+          "frac_ge1": 0.9648770815435395,
+          "frac_ge3": 0.605521560689348,
+          "obs_media": 3.54848853939915,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "3": {
+          "escenas": 6,
+          "frac_ge1": 0.2975842225782072,
+          "frac_ge3": 0.012894488027491243,
+          "obs_media": 0.5249889180818152,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        },
+        "4": {
+          "escenas": 12,
+          "frac_ge1": 0.971560951761157,
+          "frac_ge3": 0.4036204162441138,
+          "obs_media": 2.7983007119880132,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 36,
+          "frac_ge1": 0.9977351708189879,
+          "frac_ge3": 0.9378973543888435,
+          "obs_media": 10.565950937582775,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 36,
+          "frac_ge1": 0.9929996188950538,
+          "frac_ge3": 0.882723228992398,
+          "obs_media": 10.952113295556584,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "2": {
+          "escenas": 36,
+          "frac_ge1": 0.9971432268284961,
+          "frac_ge3": 0.8982113703306577,
+          "obs_media": 10.714185723259687,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "3": {
+          "escenas": 36,
+          "frac_ge1": 0.9968858598761084,
+          "frac_ge3": 0.8937428744679071,
+          "obs_media": 10.492601558008712,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "4": {
+          "escenas": 36,
+          "frac_ge1": 0.9845837195519755,
+          "frac_ge3": 0.894024766976934,
+          "obs_media": 10.557740427160523,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "5": {
+          "escenas": 36,
+          "frac_ge1": 0.9860764478758244,
+          "frac_ge3": 0.9029211855593525,
+          "obs_media": 10.914418221499503,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "6": {
+          "escenas": 34,
+          "frac_ge1": 0.9860764478758244,
+          "frac_ge3": 0.8998842555211775,
+          "obs_media": 10.60934199647318,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "7": {
+          "escenas": 32,
+          "frac_ge1": 0.9860764478758244,
+          "frac_ge3": 0.8998842555211775,
+          "obs_media": 10.696522074212135,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "8": {
+          "escenas": 33,
+          "frac_ge1": 0.9860764478758244,
+          "frac_ge3": 0.8998842555211775,
+          "obs_media": 11.066195082938794,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "9": {
+          "escenas": 32,
+          "frac_ge1": 0.9860764478758244,
+          "frac_ge3": 0.8999099922164162,
+          "obs_media": 10.678195932350658,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "10": {
+          "escenas": 33,
+          "frac_ge1": 0.997941064380898,
+          "frac_ge3": 0.9384635616840964,
+          "obs_media": 11.41506466672698,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "11": {
+          "escenas": 34,
+          "frac_ge1": 0.9977351708189879,
+          "frac_ge3": 0.9378973543888435,
+          "obs_media": 10.507765820699818,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2017,
+            2018
+          ]
+        },
+        "12": {
+          "escenas": 36,
+          "frac_ge1": 0.9977351708189879,
+          "frac_ge3": 0.9378973543888435,
+          "obs_media": 10.565950937582775,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018
+          ]
+        }
+      }
+    },
+    "2019": {
+      "mes": {
+        "1": {
+          "escenas": 1,
+          "frac_ge1": 0.17741942966863786,
+          "frac_ge3": 0,
+          "obs_media": 0.17741942966863786,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "2": {
+          "escenas": 2,
+          "frac_ge1": 0.8059032308333282,
+          "frac_ge3": 0,
+          "obs_media": 1.3058956612170824,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "3": {
+          "escenas": 4,
+          "frac_ge1": 0.5023724186599319,
+          "frac_ge3": 0.0814033503323365,
+          "obs_media": 0.9334790198497558,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "4": {
+          "escenas": 4,
+          "frac_ge1": 0.9710546958265779,
+          "frac_ge3": 0.04865819973128878,
+          "obs_media": 1.1724904602649657,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "5": {
+          "escenas": 4,
+          "frac_ge1": 0.5921323225439722,
+          "frac_ge3": 0.12918831913340625,
+          "obs_media": 1.244696323144696,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "6": {
+          "escenas": 3,
+          "frac_ge1": 0.4059483255605149,
+          "frac_ge3": 0.018371862343601653,
+          "obs_media": 0.5346446196378858,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "7": {
+          "escenas": 2,
+          "frac_ge1": 0.5358975425190394,
+          "frac_ge3": 0,
+          "obs_media": 0.9183660286926807,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "8": {
+          "escenas": 0,
+          "frac_ge1": 0.0,
+          "frac_ge3": 0.0,
+          "obs_media": 0.0,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "9": {
+          "escenas": 4,
+          "frac_ge1": 0.4041812743438858,
+          "frac_ge3": 0.0204236320593232,
+          "obs_media": 0.6807737399314017,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "10": {
+          "escenas": 4,
+          "frac_ge1": 0.5469101230193847,
+          "frac_ge3": 0,
+          "obs_media": 0.9871857499047243,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "11": {
+          "escenas": 0,
+          "frac_ge1": 0.0,
+          "frac_ge3": 0.0,
+          "obs_media": 0.0,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "12": {
+          "escenas": 0,
+          "frac_ge1": 0.0,
+          "frac_ge3": 0.0,
+          "obs_media": 0.0,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 7,
+          "frac_ge1": 0.8851922359556373,
+          "frac_ge3": 0.3833017495300786,
+          "obs_media": 2.3551638710896405,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "2": {
+          "escenas": 11,
+          "frac_ge1": 0.9987389019333002,
+          "frac_ge3": 0.5357339378798934,
+          "obs_media": 2.951831403047548,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "3": {
+          "escenas": 6,
+          "frac_ge1": 0.6838817234340783,
+          "frac_ge3": 0.18947799118937073,
+          "obs_media": 1.5991397686240834,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        },
+        "4": {
+          "escenas": 4,
+          "frac_ge1": 0.5469101230193847,
+          "frac_ge3": 0,
+          "obs_media": 0.9871857499047243,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 28,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9743147781517055,
+          "obs_media": 7.893320792666,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 33,
+          "frac_ge1": 0.9973491203904064,
+          "frac_ge3": 0.9269077855218878,
+          "obs_media": 9.058174822204867,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "2": {
+          "escenas": 31,
+          "frac_ge1": 0.999099215666643,
+          "frac_ge3": 0.9492472369891417,
+          "obs_media": 8.91818314676416,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "3": {
+          "escenas": 33,
+          "frac_ge1": 0.9992278991428368,
+          "frac_ge3": 0.9773002347994031,
+          "obs_media": 9.226942040558626,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "4": {
+          "escenas": 33,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9880279958724395,
+          "obs_media": 8.370515254694384,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "5": {
+          "escenas": 35,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9890104311330443,
+          "obs_media": 8.698647117813113,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "6": {
+          "escenas": 36,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9902200558092664,
+          "obs_media": 8.630284904207025,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "7": {
+          "escenas": 36,
+          "frac_ge1": 1,
+          "frac_ge3": 0.990271529199744,
+          "obs_media": 9.437528562685314,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "8": {
+          "escenas": 34,
+          "frac_ge1": 1,
+          "frac_ge3": 0.990271529199744,
+          "obs_media": 9.055144250644334,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "9": {
+          "escenas": 36,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9907090530188032,
+          "obs_media": 9.704435754749285,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "10": {
+          "escenas": 36,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9743919882374219,
+          "obs_media": 8.749720529768185,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "11": {
+          "escenas": 32,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9743919882374219,
+          "obs_media": 8.590675524665253,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2018,
+            2019
+          ]
+        },
+        "12": {
+          "escenas": 28,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9743147781517055,
+          "obs_media": 7.893320792666,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019
+          ]
+        }
+      }
+    },
+    "2020": {
+      "mes": {
+        "1": {
+          "escenas": 0,
+          "frac_ge1": 0.0,
+          "frac_ge3": 0.0,
+          "obs_media": 0.0,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "2": {
+          "escenas": 4,
+          "frac_ge1": 0.6049383974537025,
+          "frac_ge3": 0.0854400752843754,
+          "obs_media": 1.1890001970118786,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "3": {
+          "escenas": 4,
+          "frac_ge1": 0.648467122431579,
+          "frac_ge3": 0.21668854117548306,
+          "obs_media": 1.5645073613004084,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "4": {
+          "escenas": 4,
+          "frac_ge1": 0.5708551405566723,
+          "frac_ge3": 0.11544532758876849,
+          "obs_media": 1.1963674521842484,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "5": {
+          "escenas": 4,
+          "frac_ge1": 0.512227554372049,
+          "frac_ge3": 0.05238598341224579,
+          "obs_media": 0.9177632853830108,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "6": {
+          "escenas": 2,
+          "frac_ge1": 0.41378489694017945,
+          "frac_ge3": 0,
+          "obs_media": 0.6479973015832002,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "7": {
+          "escenas": 4,
+          "frac_ge1": 0.28030500910776224,
+          "frac_ge3": 0.08664001085180197,
+          "obs_media": 0.6030633530452867,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "8": {
+          "escenas": 1,
+          "frac_ge1": 0.11028335394960387,
+          "frac_ge3": 0,
+          "obs_media": 0.11028335394960387,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "9": {
+          "escenas": 2,
+          "frac_ge1": 0,
+          "frac_ge3": 0,
+          "obs_media": 0,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "10": {
+          "escenas": 2,
+          "frac_ge1": 0.04864316142701197,
+          "frac_ge3": 0,
+          "obs_media": 0.08908055605795386,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "11": {
+          "escenas": 2,
+          "frac_ge1": 0.03378097688824586,
+          "frac_ge3": 0,
+          "obs_media": 0.03398687045015603,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "12": {
+          "escenas": 3,
+          "frac_ge1": 0.14247561977999287,
+          "frac_ge3": 2.573669523877196e-05,
+          "obs_media": 0.14768341482950417,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 8,
+          "frac_ge1": 0.8110974005735955,
+          "frac_ge3": 0.43694913379367417,
+          "obs_media": 2.7535075583122874,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "2": {
+          "escenas": 10,
+          "frac_ge1": 0.8076272866296762,
+          "frac_ge3": 0.4864728939107183,
+          "obs_media": 2.76212803915046,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "3": {
+          "escenas": 7,
+          "frac_ge1": 0.2946696175385788,
+          "frac_ge3": 0.12423577154373358,
+          "obs_media": 0.7133467069948912,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        },
+        "4": {
+          "escenas": 7,
+          "frac_ge1": 0.1771238728336771,
+          "frac_ge3": 0.021705824123297163,
+          "obs_media": 0.2707508413376143,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 32,
+          "frac_ge1": 0.9277313597695285,
+          "frac_ge3": 0.774338738510332,
+          "obs_media": 6.499733145795257,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 27,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9743147781517055,
+          "obs_media": 7.777531602643201,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "2": {
+          "escenas": 29,
+          "frac_ge1": 0.9996911596571347,
+          "frac_ge3": 0.9095291577580696,
+          "obs_media": 7.660636138437989,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "3": {
+          "escenas": 29,
+          "frac_ge1": 0.9996911596571347,
+          "frac_ge3": 0.889229263692326,
+          "obs_media": 8.291664479888642,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "4": {
+          "escenas": 29,
+          "frac_ge1": 0.9580491867608018,
+          "frac_ge3": 0.8546391452914164,
+          "obs_media": 8.315541471807933,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "5": {
+          "escenas": 29,
+          "frac_ge1": 0.9515120661701538,
+          "frac_ge3": 0.8462489826435767,
+          "obs_media": 7.988608434046244,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "6": {
+          "escenas": 28,
+          "frac_ge1": 0.9523871138082719,
+          "frac_ge3": 0.848359391653156,
+          "obs_media": 8.101961115991559,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "7": {
+          "escenas": 30,
+          "frac_ge1": 0.9471625646748012,
+          "frac_ge3": 0.8293925574725639,
+          "obs_media": 7.786658440344155,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "8": {
+          "escenas": 31,
+          "frac_ge1": 0.9471625646748012,
+          "frac_ge3": 0.8294697675582802,
+          "obs_media": 7.896941794293757,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "9": {
+          "escenas": 29,
+          "frac_ge1": 0.9407541275603472,
+          "frac_ge3": 0.8086714899588539,
+          "obs_media": 7.216168054362365,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "10": {
+          "escenas": 27,
+          "frac_ge1": 0.9268305754361715,
+          "frac_ge3": 0.7702466039673671,
+          "obs_media": 6.318062860515597,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "11": {
+          "escenas": 29,
+          "frac_ge1": 0.9273453093409469,
+          "frac_ge3": 0.7722540661959915,
+          "obs_media": 6.352049730965752,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2019,
+            2020
+          ]
+        },
+        "12": {
+          "escenas": 32,
+          "frac_ge1": 0.9277313597695285,
+          "frac_ge3": 0.774338738510332,
+          "obs_media": 6.499733145795257,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020
+          ]
+        }
+      }
+    },
+    "2021": {
+      "mes": {
+        "1": {
+          "escenas": 4,
+          "frac_ge1": 0.15898535652690682,
+          "frac_ge3": 0.0009779944190733345,
+          "obs_media": 0.2680660498472353,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "2": {
+          "escenas": 3,
+          "frac_ge1": 0.026011119059768908,
+          "frac_ge3": 0,
+          "obs_media": 0.02900898987811104,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "3": {
+          "escenas": 4,
+          "frac_ge1": 0.6180198045383787,
+          "frac_ge3": 0.14096088910492022,
+          "obs_media": 1.2755965059458836,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "4": {
+          "escenas": 2,
+          "frac_ge1": 0.40978783677727326,
+          "frac_ge3": 0,
+          "obs_media": 0.6855189809641314,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "5": {
+          "escenas": 4,
+          "frac_ge1": 0.22068237163545734,
+          "frac_ge3": 0.00015442017143263176,
+          "obs_media": 0.36991927357521703,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "6": {
+          "escenas": 2,
+          "frac_ge1": 0.41478055379716167,
+          "frac_ge3": 0,
+          "obs_media": 0.6998482645191293,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "7": {
+          "escenas": 1,
+          "frac_ge1": 0.02066596070743415,
+          "frac_ge3": 0,
+          "obs_media": 0.02066596070743415,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "8": {
+          "escenas": 4,
+          "frac_ge1": 0.11078173748328636,
+          "frac_ge3": 0.00023163025714894765,
+          "obs_media": 0.1473256243015768,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "9": {
+          "escenas": 0,
+          "frac_ge1": 0.0,
+          "frac_ge3": 0.0,
+          "obs_media": 0.0,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "10": {
+          "escenas": 2,
+          "frac_ge1": 0.07779304709552823,
+          "frac_ge3": 0,
+          "obs_media": 0.13237381550644992,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "11": {
+          "escenas": 5,
+          "frac_ge1": 0.19901812993740864,
+          "frac_ge3": 0,
+          "obs_media": 0.20752849809124585,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "12": {
+          "escenas": 4,
+          "frac_ge1": 0.23785550955023183,
+          "frac_ge3": 0.006628561554908186,
+          "obs_media": 0.3637660839206013,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 11,
+          "frac_ge1": 0.6606969981526101,
+          "frac_ge3": 0.2123370211157981,
+          "obs_media": 1.5726715456712297,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "2": {
+          "escenas": 8,
+          "frac_ge1": 0.6172919102400959,
+          "frac_ge3": 0.2923806665137943,
+          "obs_media": 1.7552865190584763,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "3": {
+          "escenas": 5,
+          "frac_ge1": 0.12372911189628788,
+          "frac_ge3": 0.0047355519239340406,
+          "obs_media": 0.16799158500901096,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        },
+        "4": {
+          "escenas": 11,
+          "frac_ge1": 0.39400316833857674,
+          "frac_ge3": 0.07239702092201566,
+          "obs_media": 0.7036683975182969,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 35,
+          "frac_ge1": 0.8245836307351451,
+          "frac_ge3": 0.5844552177465719,
+          "obs_media": 4.199618047257014,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 36,
+          "frac_ge1": 0.9306653430267485,
+          "frac_ge3": 0.7821209095812369,
+          "obs_media": 6.767799195642493,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "2": {
+          "escenas": 35,
+          "frac_ge1": 0.9157637964834996,
+          "frac_ge3": 0.7429191791064055,
+          "obs_media": 5.607807988508724,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "3": {
+          "escenas": 35,
+          "frac_ge1": 0.8935530284924391,
+          "frac_ge3": 0.7161101215660183,
+          "obs_media": 5.318897133154199,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "4": {
+          "escenas": 33,
+          "frac_ge1": 0.8446994317337695,
+          "frac_ge3": 0.6495881321336064,
+          "obs_media": 4.808048661934079,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "5": {
+          "escenas": 33,
+          "frac_ge1": 0.833372863551511,
+          "frac_ge3": 0.6148227014204234,
+          "obs_media": 4.26020465012628,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "6": {
+          "escenas": 33,
+          "frac_ge1": 0.821212123658866,
+          "frac_ge3": 0.5996354270959158,
+          "obs_media": 4.3120556130622125,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "7": {
+          "escenas": 30,
+          "frac_ge1": 0.8198223421159723,
+          "frac_ge3": 0.5769447454348153,
+          "obs_media": 3.729658220724359,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "8": {
+          "escenas": 33,
+          "frac_ge1": 0.821212123658866,
+          "frac_ge3": 0.5674948365124379,
+          "obs_media": 3.7667004910763304,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "9": {
+          "escenas": 31,
+          "frac_ge1": 0.821212123658866,
+          "frac_ge3": 0.5674948365124379,
+          "obs_media": 3.7667004910763304,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "10": {
+          "escenas": 31,
+          "frac_ge1": 0.8213922805255374,
+          "frac_ge3": 0.5658219513219177,
+          "obs_media": 3.8099937505248263,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "11": {
+          "escenas": 34,
+          "frac_ge1": 0.826050622363755,
+          "frac_ge3": 0.5782461138599474,
+          "obs_media": 3.983535378165915,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2020,
+            2021
+          ]
+        },
+        "12": {
+          "escenas": 35,
+          "frac_ge1": 0.8245836307351451,
+          "frac_ge3": 0.5844552177465719,
+          "obs_media": 4.199618047257014,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021
+          ]
+        }
+      }
+    },
+    "2022": {
+      "mes": {
+        "1": {
+          "escenas": 6,
+          "frac_ge1": 0.4591502126759386,
+          "frac_ge3": 0.11584742560379312,
+          "obs_media": 1.0124304200874616,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "2": {
+          "escenas": 6,
+          "frac_ge1": 0.9172945747450152,
+          "frac_ge3": 0.24246984668600208,
+          "obs_media": 2.0983024681389804,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "3": {
+          "escenas": 6,
+          "frac_ge1": 0.6231081005794089,
+          "frac_ge3": 0.17517353597566113,
+          "obs_media": 1.1894078460788189,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "4": {
+          "escenas": 8,
+          "frac_ge1": 0.6712035245748096,
+          "frac_ge3": 0.28882526822682864,
+          "obs_media": 1.9432625974562883,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "5": {
+          "escenas": 2,
+          "frac_ge1": 0.29564165719287167,
+          "frac_ge3": 0,
+          "obs_media": 0.29564165719287167,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "6": {
+          "escenas": 2,
+          "frac_ge1": 0.024442694573453157,
+          "frac_ge3": 0,
+          "obs_media": 0.0445829202005,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "7": {
+          "escenas": 1,
+          "frac_ge1": 0.058839535439530334,
+          "frac_ge3": 0,
+          "obs_media": 0.058839535439530334,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "8": {
+          "escenas": 5,
+          "frac_ge1": 0.38701187077312665,
+          "frac_ge3": 0.04056930781006767,
+          "obs_media": 0.6194520768604707,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "9": {
+          "escenas": 2,
+          "frac_ge1": 0.09527704391750058,
+          "frac_ge3": 0,
+          "obs_media": 0.14584722778448855,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "10": {
+          "escenas": 6,
+          "frac_ge1": 0.2407550762855834,
+          "frac_ge3": 0.027635356849876974,
+          "obs_media": 0.44716236281836813,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "11": {
+          "escenas": 2,
+          "frac_ge1": 0.2847015431520611,
+          "frac_ge3": 0,
+          "obs_media": 0.5179781413705569,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "12": {
+          "escenas": 6,
+          "frac_ge1": 0.8741062806418071,
+          "frac_ge3": 0.5649316635230898,
+          "obs_media": 2.7070351609684002,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 18,
+          "frac_ge1": 0.948865021832792,
+          "frac_ge3": 0.6805626990304433,
+          "obs_media": 4.30014073430526,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "2": {
+          "escenas": 12,
+          "frac_ge1": 0.7497591852751385,
+          "frac_ge3": 0.41285030165425407,
+          "obs_media": 2.283487174849661,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "3": {
+          "escenas": 8,
+          "frac_ge1": 0.44031781487988747,
+          "frac_ge3": 0.09433750314896043,
+          "obs_media": 0.8241388400844893,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        },
+        "4": {
+          "escenas": 14,
+          "frac_ge1": 0.8785139167899341,
+          "frac_ge3": 0.6458080676364393,
+          "obs_media": 3.6721756651573223,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 52,
+          "frac_ge1": 0.9782010191327601,
+          "frac_ge3": 0.8986598953253286,
+          "obs_media": 11.07994241439674,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 37,
+          "frac_ge1": 0.8563605769541317,
+          "frac_ge3": 0.6602506935787047,
+          "obs_media": 4.943982417497241,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "2": {
+          "escenas": 40,
+          "frac_ge1": 0.9608802232370666,
+          "frac_ge3": 0.7898424227939513,
+          "obs_media": 7.013275895758118,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "3": {
+          "escenas": 42,
+          "frac_ge1": 0.9574029433897671,
+          "frac_ge3": 0.8006839299671215,
+          "obs_media": 6.927087235891045,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "4": {
+          "escenas": 48,
+          "frac_ge1": 0.9722556406761707,
+          "frac_ge3": 0.8612906175514978,
+          "obs_media": 8.184830852383204,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "5": {
+          "escenas": 46,
+          "frac_ge1": 0.9722556406761707,
+          "frac_ge3": 0.8618124164314369,
+          "obs_media": 8.11055323600086,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "6": {
+          "escenas": 46,
+          "frac_ge1": 0.9722299039809319,
+          "frac_ge3": 0.8589515052030517,
+          "obs_media": 7.455287891682224,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "7": {
+          "escenas": 46,
+          "frac_ge1": 0.9722299039809319,
+          "frac_ge3": 0.859028715288768,
+          "obs_media": 7.493461466414325,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "8": {
+          "escenas": 47,
+          "frac_ge1": 0.9723585874571257,
+          "frac_ge3": 0.8619801591274638,
+          "obs_media": 7.965587918973222,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "9": {
+          "escenas": 49,
+          "frac_ge1": 0.9724102627040364,
+          "frac_ge3": 0.8620635258343939,
+          "obs_media": 8.11143514675771,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "10": {
+          "escenas": 53,
+          "frac_ge1": 0.9724102627040364,
+          "frac_ge3": 0.8625232538611102,
+          "obs_media": 8.426223694069629,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "11": {
+          "escenas": 50,
+          "frac_ge1": 0.9724359993992753,
+          "frac_ge3": 0.8594859201100684,
+          "obs_media": 8.73667333734893,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2021,
+            2022
+          ]
+        },
+        "12": {
+          "escenas": 52,
+          "frac_ge1": 0.9782010191327601,
+          "frac_ge3": 0.8986598953253286,
+          "obs_media": 11.07994241439674,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022
+          ]
+        }
+      }
+    },
+    "2023": {
+      "mes": {
+        "1": {
+          "escenas": 8,
+          "frac_ge1": 0.9536802061196411,
+          "frac_ge3": 0.5858822418013996,
+          "obs_media": 3.220317818917019,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "2": {
+          "escenas": 6,
+          "frac_ge1": 0.7932686329636404,
+          "frac_ge3": 0.392227941936401,
+          "obs_media": 2.318214353768744,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "3": {
+          "escenas": 8,
+          "frac_ge1": 0.9427461477718277,
+          "frac_ge3": 0.46932014349570156,
+          "obs_media": 2.6292697682042236,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "4": {
+          "escenas": 6,
+          "frac_ge1": 0.6350599190636453,
+          "frac_ge3": 0.17836882238571714,
+          "obs_media": 1.3416866235393667,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "5": {
+          "escenas": 6,
+          "frac_ge1": 0.6352177707944423,
+          "frac_ge3": 0.21455269825531484,
+          "obs_media": 1.6153642822308218,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "6": {
+          "escenas": 4,
+          "frac_ge1": 0.5586926848843446,
+          "frac_ge3": 0.20525125473958936,
+          "obs_media": 1.3864754373017767,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "7": {
+          "escenas": 2,
+          "frac_ge1": 0.5471695085361051,
+          "frac_ge3": 0,
+          "obs_media": 0.9771133157422186,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "8": {
+          "escenas": 2,
+          "frac_ge1": 0.11976010977760276,
+          "frac_ge3": 0,
+          "obs_media": 0.15514675366409808,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "9": {
+          "escenas": 5,
+          "frac_ge1": 0.37996687939643337,
+          "frac_ge3": 0.04850226563660679,
+          "obs_media": 0.7329061916634911,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "10": {
+          "escenas": 5,
+          "frac_ge1": 0.48631332640023794,
+          "frac_ge3": 0.028023829555657492,
+          "obs_media": 0.665715653724171,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "11": {
+          "escenas": 5,
+          "frac_ge1": 0.29751448118052104,
+          "frac_ge3": 0.06605105837365087,
+          "obs_media": 0.5117589446622696,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "12": {
+          "escenas": 2,
+          "frac_ge1": 0.21515564342141832,
+          "frac_ge3": 0,
+          "obs_media": 0.23186400689864556,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 22,
+          "frac_ge1": 0.9987646386285387,
+          "frac_ge3": 0.9635825762371377,
+          "obs_media": 8.167801940889985,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "2": {
+          "escenas": 16,
+          "frac_ge1": 0.8952876817515326,
+          "frac_ge3": 0.665952734105017,
+          "obs_media": 4.3435263430719635,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "3": {
+          "escenas": 9,
+          "frac_ge1": 0.6565815491916054,
+          "frac_ge3": 0.300758818703856,
+          "obs_media": 1.8651662610698054,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        },
+        "4": {
+          "escenas": 12,
+          "frac_ge1": 0.6726859582205627,
+          "frac_ge3": 0.20630161468998107,
+          "obs_media": 1.4093386052850863,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 59,
+          "frac_ge1": 0.9992536358380755,
+          "frac_ge3": 0.9841204590376778,
+          "obs_media": 15.785833150316869,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 54,
+          "frac_ge1": 0.9930768289807702,
+          "frac_ge3": 0.949350183770097,
+          "obs_media": 13.287829813226292,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "2": {
+          "escenas": 54,
+          "frac_ge1": 0.9906833163235643,
+          "frac_ge3": 0.9456955730461913,
+          "obs_media": 13.507741698856048,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "3": {
+          "escenas": 56,
+          "frac_ge1": 0.999330845923792,
+          "frac_ge3": 0.9792819603327886,
+          "obs_media": 14.947603620981461,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "4": {
+          "escenas": 54,
+          "frac_ge1": 0.9993823193142695,
+          "frac_ge3": 0.9845837195519755,
+          "obs_media": 14.346027647064547,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "5": {
+          "escenas": 58,
+          "frac_ge1": 0.9994080560095082,
+          "frac_ge3": 0.9853815571043776,
+          "obs_media": 15.665750272102473,
+          "error": null,
+          "intentos": 2,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "6": {
+          "escenas": 60,
+          "frac_ge1": 0.9994080560095082,
+          "frac_ge3": 0.9853815571043776,
+          "obs_media": 17.00764278920376,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "7": {
+          "escenas": 61,
+          "frac_ge1": 0.9994080560095082,
+          "frac_ge3": 0.9853815571043776,
+          "obs_media": 17.92591656950647,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "8": {
+          "escenas": 58,
+          "frac_ge1": 0.9994080560095082,
+          "frac_ge3": 0.9853815571043776,
+          "obs_media": 17.461611246310067,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "9": {
+          "escenas": 61,
+          "frac_ge1": 0.9994080560095082,
+          "frac_ge3": 0.9853815571043776,
+          "obs_media": 18.048670210189094,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "10": {
+          "escenas": 60,
+          "frac_ge1": 0.9994080560095082,
+          "frac_ge3": 0.9853815571043776,
+          "obs_media": 18.267223501094897,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "11": {
+          "escenas": 63,
+          "frac_ge1": 0.9994080560095082,
+          "frac_ge3": 0.9853815571043776,
+          "obs_media": 18.261004304386596,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2022,
+            2023
+          ]
+        },
+        "12": {
+          "escenas": 59,
+          "frac_ge1": 0.9992536358380755,
+          "frac_ge3": 0.9841204590376778,
+          "obs_media": 15.785833150316869,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023
+          ]
+        }
+      }
+    },
+    "2024": {
+      "mes": {
+        "1": {
+          "escenas": 8,
+          "frac_ge1": 0.8551530717704586,
+          "frac_ge3": 0.582007708493473,
+          "obs_media": 2.4481068490695215,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "2": {
+          "escenas": 6,
+          "frac_ge1": 0.9874030483551122,
+          "frac_ge3": 0.20888608353303692,
+          "obs_media": 2.1545000056519807,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "3": {
+          "escenas": 5,
+          "frac_ge1": 0.7485041429014357,
+          "frac_ge3": 0.22855325860877357,
+          "obs_media": 1.7071934164120597,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "4": {
+          "escenas": 8,
+          "frac_ge1": 0.9973797016400432,
+          "frac_ge3": 0.5718001314489097,
+          "obs_media": 3.0680457027187673,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "5": {
+          "escenas": 6,
+          "frac_ge1": 0.9319039341011415,
+          "frac_ge3": 0.6254668939300964,
+          "obs_media": 3.083131846970217,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "6": {
+          "escenas": 8,
+          "frac_ge1": 0.5071440019572006,
+          "frac_ge3": 0.1377969913702339,
+          "obs_media": 1.1617734985111077,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "7": {
+          "escenas": 2,
+          "frac_ge1": 0.4919011161853332,
+          "frac_ge3": 0,
+          "obs_media": 0.8613030317221422,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "8": {
+          "escenas": 5,
+          "frac_ge1": 0.288720302881541,
+          "frac_ge3": 0.08250659666823851,
+          "obs_media": 0.636311933590848,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "9": {
+          "escenas": 2,
+          "frac_ge1": 0.16913752398054452,
+          "frac_ge3": 0,
+          "obs_media": 0.23957209665854964,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "10": {
+          "escenas": 2,
+          "frac_ge1": 0.09962361849457096,
+          "frac_ge3": 0,
+          "obs_media": 0.18352484126010107,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "11": {
+          "escenas": 5,
+          "frac_ge1": 0.3488206336031213,
+          "frac_ge3": 0.008214850335566142,
+          "obs_media": 0.5695494322182254,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "12": {
+          "escenas": 6,
+          "frac_ge1": 0.16716023928869042,
+          "frac_ge3": 2.573669523877196e-05,
+          "obs_media": 0.23287460113168817,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        }
+      },
+      "trimestre": {
+        "1": {
+          "escenas": 19,
+          "frac_ge1": 0.9995110027904633,
+          "frac_ge3": 0.8456704621058956,
+          "obs_media": 6.309800271133568,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "2": {
+          "escenas": 22,
+          "frac_ge1": 0.9997426330476122,
+          "frac_ge3": 0.9023318657024931,
+          "obs_media": 7.312951048200098,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "3": {
+          "escenas": 9,
+          "frac_ge1": 0.6043809709132957,
+          "frac_ge3": 0.2694347373928547,
+          "obs_media": 1.7371870619715422,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        },
+        "4": {
+          "escenas": 13,
+          "frac_ge1": 0.4930701677184735,
+          "frac_ge3": 0.094393518309186,
+          "obs_media": 0.9859488746100139,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        }
+      },
+      "anio": {
+        "0": {
+          "escenas": 63,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9820615234185759,
+          "obs_media": 16.34588725591521,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        }
+      },
+      "movil12": {
+        "1": {
+          "escenas": 59,
+          "frac_ge1": 0.9986874285428227,
+          "frac_ge3": 0.9587698142274873,
+          "obs_media": 15.013622180469358,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "2": {
+          "escenas": 59,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9919444143902642,
+          "obs_media": 14.849907832352578,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "3": {
+          "escenas": 56,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9279282707201593,
+          "obs_media": 13.92783148056044,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "4": {
+          "escenas": 58,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9729764699992894,
+          "obs_media": 15.65419055973983,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "5": {
+          "escenas": 58,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9831424646186043,
+          "obs_media": 17.121958124479228,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "6": {
+          "escenas": 62,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9833226214852757,
+          "obs_media": 16.89725618568854,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "7": {
+          "escenas": 62,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9840432489519614,
+          "obs_media": 16.781445901668466,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "8": {
+          "escenas": 65,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9840432489519614,
+          "obs_media": 17.262611081595235,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "9": {
+          "escenas": 62,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9840432489519614,
+          "obs_media": 16.769276986590285,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "10": {
+          "escenas": 59,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9840175122567226,
+          "obs_media": 16.287086174126216,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "11": {
+          "escenas": 59,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9842491425138715,
+          "obs_media": 16.344876661682168,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2023,
+            2024
+          ]
+        },
+        "12": {
+          "escenas": 63,
+          "frac_ge1": 1,
+          "frac_ge3": 0.9820615234185759,
+          "obs_media": 16.34588725591521,
+          "error": null,
+          "intentos": 1,
+          "anios_tocados": [
+            2024
+          ]
+        }
+      }
+    }
+  }
+}

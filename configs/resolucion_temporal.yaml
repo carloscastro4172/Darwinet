@@ -1,0 +1,28 @@
+anios:
+  san_cristobal: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]
+  isabela: [2021, 2022, 2023, 2024]
+  fernandina: [2021, 2022, 2023, 2024]
+escala_m: 120
+tile_scale: 4
+reintentos: 5
+espera_s: 2
+hilos: 8
+umbrales_obs: [1, 3]
+anios_piloto:
+  entrenamiento: [2018, 2019, 2020, 2022]
+  validacion: [2023]
+  prueba: [2024]
+anios_excluidos: [2021]
+g1:
+  fraccion_minima: 0.5
+  meses_minimos_entrenamiento: 4
+  trimestres_minimos_entrenamiento: 2
+  meses_minimos_islas_2024: 6
+salida: results/metrics/resolucion_temporal
+compuestos:
+  anios:
+    san_cristobal: [2018, 2019, 2020, 2022, 2023, 2024]
+    isabela: [2024]
+    fernandina: [2024]
+  colecciones: [LANDSAT/LC08/C02/T1_L2, LANDSAT/LC09/C02/T1_L2]
+  carpeta: DARWINET_DATASET/landsat_ventanas

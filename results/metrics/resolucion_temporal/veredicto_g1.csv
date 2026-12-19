@@ -1,0 +1,11 @@
+configuracion,isla,anio,ventanas_que_cumplen,ventanas_requeridas,cumple,ventanas_sin_dato
+mensual,fernandina,2024,12,6,True,0
+mensual,san_cristobal,2018,5,4,True,0
+trimestral,san_cristobal,2018,3,2,True,0
+mensual,san_cristobal,2019,6,4,True,0
+trimestral,san_cristobal,2019,4,2,True,0
+mensual,san_cristobal,2020,4,4,True,0
+trimestral,san_cristobal,2020,2,2,True,0
+mensual,san_cristobal,2022,4,4,True,0
+trimestral,san_cristobal,2022,3,2,True,0
+mensual,isabela,2024,12,6,True,0
