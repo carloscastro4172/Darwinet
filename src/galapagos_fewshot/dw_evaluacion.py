@@ -23,6 +23,13 @@ def metricas_bloques(y, pred, bloques, remuestreos, semilla, *, solo_presentes=F
     n = indices.max() + 1
     codigos = indices * 9 + (y.astype(int) - 1) * 3 + pred.astype(int) - 1
     matrices = np.bincount(codigos, minlength=n * 9).reshape(n, 3, 3)
+    resultado.update(intervalos_desde_matrices(matrices, remuestreos, semilla, solo_presentes=solo_presentes))
+    return resultado
+
+
+def intervalos_desde_matrices(matrices, remuestreos, semilla, *, solo_presentes=False):
+    """Bootstrap por bloques a partir de matrices de confusión (bloques, 3, 3), sin expandir los píxeles."""
+    n = len(matrices)
     rng = np.random.default_rng(semilla)
     muestras = []
     for _ in range(remuestreos):
@@ -37,6 +44,7 @@ def metricas_bloques(y, pred, bloques, remuestreos, semilla, *, solo_presentes=F
         muestras.append([f1[verdaderos > 0].mean() if solo_presentes else f1.mean(), kappa, *recall, *f1])
     muestras = np.asarray(muestras)
     intervalo = lambda x: np.percentile(x[np.isfinite(x)], [2.5, 97.5]).tolist() if np.isfinite(x).any() else None
+    resultado = {}
     resultado['intervalos_95'] = {'f1_macro': intervalo(muestras[:, 0]), 'kappa': intervalo(muestras[:, 1]),
                                  'recall_por_clase': [intervalo(muestras[:, i]) for i in range(2, 5)],
                                  'f1_por_clase': [intervalo(muestras[:, i]) for i in range(5, 8)],
