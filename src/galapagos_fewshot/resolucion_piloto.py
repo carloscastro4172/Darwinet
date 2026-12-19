@@ -141,11 +141,36 @@ def votos_de_meses(isla, anio, meses, fila0, fila1, ancho):
     return votos
 
 
-def franjas_de_ventana(isla, anio, ventana, grupo):
-    """Genera, por franja de filas, los píxeles válidos de una ventana en los bloques de `grupo` (sin imputar)."""
+def leer_relieve(rasters, fila0, fila1, ancho):
+    return [r.read(1, window=Window(0, fila0, ancho, fila1 - fila0), masked=True).astype('float32').filled(np.nan) for r in rasters]
+
+
+def entrada_valida(compuesto, relieve):
+    """Seis bandas con dato, al menos una observación y relieve: la validez de entrada de una ventana."""
+    return (compuesto[:6] != NODATA).all(axis=0) & (compuesto[6] >= 1) & np.isfinite(relieve[0]) & np.isfinite(relieve[1])
+
+
+def piezas_de_ventanas(isla, anio, ventanas):
+    """Teselas de compuesto de cada ventana: `{ventana: [(ruta, ventana_de_la_tesela), ...]}`."""
+    teselas = rc.plan_teselas(isla, anio)
+    return {v: [(CARPETA_VENTANAS / t.tesela.nombre, t.tesela.ventana) for t in teselas if t.ventana == v] for v in ventanas}
+
+
+def cuentas_de_franja(base, con_voto, con_entrada):
+    return {'n_referencia': int((base & con_voto).sum()), 'n_sin_entrada': int((base & con_voto & ~con_entrada).sum()),
+            'n_sin_voto': int((base & ~con_voto).sum()), 'n_base': int(base.sum())}
+
+
+def franjas_de_ventanas(isla, anio, ventanas, grupo, extras=None, comunes=None):
+    """Por franja de filas rinde `{'fila0', 'fila1', 'base_grupo', 'bloque', 'ventanas': [(ventana, franja), ...]}`.
+
+    La franja de cada ventana trae todos los píxeles con entrada válida (sin imputar), con `en_grupo`, `con_voto` y `es_comun` por píxel;
+    `y` vale 255 donde Dynamic World no votó. Los compuestos y los votos de cada franja se leen una vez para todas las ventanas.
+    `extras` (booleano de la rejilla) añade píxeles fuera del grupo; `comunes`, si se da, suma las cuentas restringidas a esos píxeles.
+    """
     ctx = contexto_isla(isla)
     alto, ancho = ctx['forma']
-    piezas = [(CARPETA_VENTANAS / t.tesela.nombre, t.tesela.ventana) for t in rc.plan_teselas(isla, anio) if t.ventana == ventana]
+    piezas = piezas_de_ventanas(isla, anio, ventanas)
     claves = claves_de_bloques(isla, grupo)
     with rasterio.open(RAIZ / f'data/interim/dem30/{isla}_elevacion.tif') as elevacion, \
             rasterio.open(RAIZ / f'data/interim/dem30/{isla}_pendiente.tif') as pendiente:
@@ -153,24 +178,43 @@ def franjas_de_ventana(isla, anio, ventana, grupo):
             fila1 = min(alto, fila0 + ALTO_FRANJA)
             bx, by = block_indices((fila1 - fila0, ancho), ctx['transformada'] * Affine.translation(0, fila0), ctx['bloque_m'])
             bloque = bx * 1000003 + by
-            base = ctx['tierra'][fila0:fila1] & np.isin(bloque, claves)
+            base_grupo = ctx['tierra'][fila0:fila1] & np.isin(bloque, claves)
+            base = base_grupo | (ctx['tierra'][fila0:fila1] & extras[fila0:fila1]) if extras is not None else base_grupo
             if not base.any():
                 continue
-            compuesto = leer_filas(piezas, range(1, 8), fila0, fila1, ancho, np.int16, NODATA)
-            meses = meses_de(ventana)
-            votos = {(a, m): v for a in ventana.anios_tocados
-                     for m, v in votos_de_meses(isla, a, [m for anio_m, m in meses if anio_m == a], fila0, fila1, ancho).items()}
-            etiqueta, con_voto = etiqueta_de_ventana(votos, ventana)
-            relieve = [r.read(1, window=Window(0, fila0, ancho, fila1 - fila0), masked=True).astype('float32').filled(np.nan)
-                       for r in (elevacion, pendiente)]
-            con_entrada = (compuesto[:6] != NODATA).all(axis=0) & (compuesto[6] >= 1) & np.isfinite(relieve[0]) & np.isfinite(relieve[1])
-            referencia = base & con_voto
-            valido = referencia & con_entrada
-            x = np.column_stack([compuesto[i][valido] / 10000 for i in range(6)] + [r[valido] for r in relieve]).astype('float32')
-            fila, columna = np.nonzero(valido)
-            yield {'x': x, 'y': etiqueta[valido].astype('int64'), 'bloque': bloque[valido], 'fila': fila + fila0, 'columna': columna,
-                   'n_referencia': int(referencia.sum()), 'n_sin_entrada': int((referencia & ~con_entrada).sum()),
-                   'n_sin_voto': int((base & ~con_voto).sum()), 'n_base': int(base.sum())}
+            relieve = leer_relieve((elevacion, pendiente), fila0, fila1, ancho)
+            meses_por_anio = {}
+            for v in ventanas:
+                for a, m in meses_de(v):
+                    meses_por_anio.setdefault(a, set()).add(m)
+            votos = {(a, m): v for a, meses in meses_por_anio.items()
+                     for m, v in votos_de_meses(isla, a, sorted(meses), fila0, fila1, ancho).items()}
+            comun_franja = comunes[fila0:fila1] if comunes is not None else None
+            pares = []
+            for v in ventanas:
+                compuesto = leer_filas(piezas[v], range(1, 8), fila0, fila1, ancho, np.int16, NODATA)
+                etiqueta, con_voto = etiqueta_de_ventana({par: votos[par] for par in meses_de(v)}, v)
+                con_entrada = entrada_valida(compuesto, relieve)
+                valido = base & con_entrada
+                fila, columna = np.nonzero(valido)
+                x = np.column_stack([compuesto[i][valido] / 10000 for i in range(6)] + [r[valido] for r in relieve]).astype('float32')
+                franja = {'x': x, 'y': etiqueta[valido].astype('int64'), 'bloque': bloque[valido], 'fila': fila + fila0, 'columna': columna,
+                          'en_grupo': base_grupo[valido], 'con_voto': con_voto[valido],
+                          'es_comun': comun_franja[valido] if comun_franja is not None else np.ones(len(fila), dtype=bool),
+                          **cuentas_de_franja(base_grupo, con_voto, con_entrada)}
+                if comun_franja is not None:
+                    franja['cuentas_comunes'] = cuentas_de_franja(base_grupo & comun_franja, con_voto, con_entrada)
+                pares.append((v, franja))
+            yield {'fila0': fila0, 'fila1': fila1, 'base_grupo': base_grupo, 'bloque': bloque, 'ventanas': pares}
+
+
+def franjas_de_ventana(isla, anio, ventana, grupo):
+    """Genera, por franja de filas, los píxeles válidos de una ventana en los bloques de `grupo` (sin imputar)."""
+    for franja_de_filas in franjas_de_ventanas(isla, anio, [ventana], grupo):
+        _, franja = franja_de_filas['ventanas'][0]
+        usar = franja['en_grupo'] & franja['con_voto']
+        yield {**{clave: franja[clave][usar] for clave in ('x', 'y', 'bloque', 'fila', 'columna')},
+               **{clave: franja[clave] for clave in ('n_referencia', 'n_sin_entrada', 'n_sin_voto', 'n_base')}}
 
 
 @lru_cache(maxsize=None)
@@ -291,6 +335,24 @@ def acumular(matrices, bloque, y, pred):
         matrices[int(clave)] = matrices.get(int(clave), 0) + cuenta
 
 
+def resumir_capa1(nombre, isla, anio, grupo, ventanas, acumulados, base, remuestreos, semilla):
+    """Resultado de la capa 1 a partir de `acumulados = [(ventana, matrices_por_bloque, cuentas)]`, una entrada por ventana."""
+    total, por_ventana = {}, []
+    for ventana, propias, cuentas in acumulados:
+        for clave, matriz in propias.items():
+            total[clave] = total.get(clave, 0) + matriz
+        metricas = metricas_de_matriz(sum(propias.values())) if propias else {}
+        por_ventana.append({'ventana': f'{ventana.tipo}{ventana.indice:02d}', **cuentas, **metricas})
+    matrices = np.array(list(total.values()))
+    validos = sum(f['n_validos'] for f in por_ventana)
+    return {'configuracion': nombre, 'isla': isla, 'anio': anio, 'grupo': grupo, 'medida': 'concordancia_con_dynamic_world',
+            'pooled': {**metricas_de_matriz(matrices.sum(axis=0)), **intervalos_desde_matrices(matrices, remuestreos, semilla)},
+            'promedio_por_ventana': {'f1_macro': float(np.mean([f['f1_macro'] for f in por_ventana if 'f1_macro' in f]))},
+            'n_pixeles_base': base, 'salidas_por_anio': len(ventanas),
+            'ventanas_validas_medias_por_pixel': validos / base, 'cobertura_media_por_ventana': validos / (base * len(ventanas)),
+            'por_ventana': por_ventana}
+
+
 def evaluar_capa1(modelo, estandarizador, nombre, isla, anio, remuestreos=1000, semilla=0):
     """Concordancia con Dynamic World de cada ventana, sobre los píxeles válidos de la configuración (no es exactitud).
 
@@ -299,7 +361,7 @@ def evaluar_capa1(modelo, estandarizador, nombre, isla, anio, remuestreos=1000, 
     n = n_bandas_estandarizadas(nombre)
     grupo = GRUPO_EVALUACION[isla]
     ventanas = ventanas_de_configuracion(nombre, anio)
-    total, por_ventana = {}, []
+    acumulados = []
     for ventana in ventanas:
         propias, cuentas = {}, dict.fromkeys(('n_referencia', 'n_validos', 'n_sin_entrada', 'n_sin_voto'), 0)
         for franja in franjas_de_evaluacion(nombre, isla, anio, ventana, grupo):
@@ -309,19 +371,8 @@ def evaluar_capa1(modelo, estandarizador, nombre, isla, anio, remuestreos=1000, 
                 pred = predict_proba(modelo, estandarizar(estandarizador, franja['x'], n), device='cpu').argmax(axis=1) + 1
                 acumular(propias, franja['bloque'], franja['y'], pred)
                 cuentas['n_validos'] += len(franja['y'])
-        for clave, matriz in propias.items():
-            total[clave] = total.get(clave, 0) + matriz
-        metricas = metricas_de_matriz(sum(propias.values())) if propias else {}
-        por_ventana.append({'ventana': f'{ventana.tipo}{ventana.indice:02d}', **cuentas, **metricas})
-    matrices = np.array(list(total.values()))
-    validos = sum(f['n_validos'] for f in por_ventana)
-    base = contar_base(isla, grupo)
-    return {'configuracion': nombre, 'isla': isla, 'anio': anio, 'grupo': grupo, 'medida': 'concordancia_con_dynamic_world',
-            'pooled': {**metricas_de_matriz(matrices.sum(axis=0)), **intervalos_desde_matrices(matrices, remuestreos, semilla)},
-            'promedio_por_ventana': {'f1_macro': float(np.mean([f['f1_macro'] for f in por_ventana if 'f1_macro' in f]))},
-            'n_pixeles_base': base, 'salidas_por_anio': len(ventanas),
-            'ventanas_validas_medias_por_pixel': validos / base, 'cobertura_media_por_ventana': validos / (base * len(ventanas)),
-            'por_ventana': por_ventana}
+        acumulados.append((ventana, propias, cuentas))
+    return resumir_capa1(nombre, isla, anio, grupo, ventanas, acumulados, contar_base(isla, grupo), remuestreos, semilla)
 
 
 def correr(nombre, semilla):

@@ -35,6 +35,19 @@ class KNNGPU:
         self.y = torch.as_tensor(np.asarray(y, dtype='int64'))
         return self
 
+    def predict_proba(self, x, bloque=2048):
+        """Votos ponderados normalizados, columnas en el orden de las clases 1, 2, 3."""
+        xt, yt = self.x.to(self.dispositivo), self.y.to(self.dispositivo)
+        x = torch.as_tensor(self._z(x))
+        salida = np.empty((len(x), 3), dtype='float32')
+        for i in range(0, len(x), bloque):
+            d, idx = torch.cdist(x[i:i + bloque].to(self.dispositivo), xt).topk(self.k, largest=False)
+            cero = (d == 0)
+            w = torch.where(cero.any(1, keepdim=True), cero.float(), 1 / d.clamp_min(1e-30))
+            votos = torch.zeros(len(d), 4, device=d.device).scatter_add_(1, yt[idx], w)[:, 1:]
+            salida[i:i + bloque] = (votos / votos.sum(1, keepdim=True)).cpu().numpy()
+        return salida
+
     def predict(self, x, bloque=2048):
         xt, yt = self.x.to(self.dispositivo), self.y.to(self.dispositivo)
         x = torch.as_tensor(self._z(x))
