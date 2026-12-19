@@ -97,6 +97,9 @@ def imagen_ventana(ventana, region, colecciones):
     coleccion = (ee.ImageCollection(colecciones[0]).merge(ee.ImageCollection(colecciones[1]))
                  .filterBounds(region).filterDate(f'{anio_i}-{mes_i:02d}-01', fin)
                  .map(lambda img: observacion_completa(preparar_landsat(img, BANDAS_LANDSAT))))
+    # Sin escenas la mediana no tiene bandas y unmask falla: un relleno enmascarado las fija sin aportar observaciones.
+    relleno = ee.Image.constant([0] * 6).rename(list(BANDAS[:6])).updateMask(ee.Image.constant(0))
+    coleccion = coleccion.merge(ee.ImageCollection([relleno]))
     mediana = coleccion.median().multiply(10000).round().unmask(NODATA)
     n_obs = coleccion.select('red').count().unmask(0).rename('n_obs')
     return mediana.addBands(n_obs).toInt16()

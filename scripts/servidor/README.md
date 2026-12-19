@@ -28,18 +28,20 @@ export EE_PROJECT=<proyecto de Google Cloud registrado en Earth Engine>
 ```
 El proyecto está en modo restringido por cuota: puede devolver errores 429. El código reintenta con espera creciente; no lances dos servidores contra el mismo proyecto a la vez.
 
-## 4. Datos (no están en git; ~12 GB)
-Desde la máquina local, en la raíz del repositorio (`SERVIDOR` es tu host):
+## 4. Datos
+**Los compuestos Landsat (~10 GB, 210 ventanas) los descarga el propio servidor** al lanzar el guion; no se copian. Lo demás son entradas de etapas anteriores que no están en git y se copian una sola vez (~1,9 GB). Desde la máquina local, en la raíz del repositorio (`SERVIDOR` es tu host):
 ```bash
 R=SERVIDOR:~/Darwinet
-rsync -avh --partial --progress --exclude '*.parte' DARWINET_DATASET/      $R/DARWINET_DATASET/    # votos mensuales de DW (6,3 GB) + compuestos ya descargados
-rsync -avh --partial --progress data/interim/1b data/interim/dem30          $R/data/interim/        # compuestos anuales y DEM (2,0 GB)
-rsync -avh --partial --progress data/processed/dw_cubo data/processed/dw_limpio $R/data/processed/ # 0,2 GB
-rsync -avh --partial --progress data/reference/                              $R/data/reference/      # AOI, referencias a 30 m (0,3 GB)
+ssh SERVIDOR "mkdir -p ~/Darwinet/data/interim/1b ~/Darwinet/DARWINET_DATASET"
+rsync -avh --partial --progress data/interim/dem30 $R/data/interim/                                  # DEM y pendiente a 30 m (51 MB)
+rsync -avh --partial --progress --include='san_cristobal_20??_*.tif' --include='fernandina_2024_*.tif' \
+      --include='isabela_2024_*.tif' --exclude='*' data/interim/1b/ $R/data/interim/1b/             # compuestos anuales (~0,3 GB)
+rsync -avh --partial --progress --include='dw_mensual_san_cristobal_20??.tif' --include='dw_mensual_fernandina_2024.tif' \
+      --include='dw_mensual_isabela_2024-*.tif' --exclude='*' DARWINET_DATASET/ $R/DARWINET_DATASET/ # votos mensuales de DW (1,6 GB)
 ```
-Para que la copia sea consistente, **detén antes la descarga local** (`pkill -f resolucion_compuestos`). Lo ya descargado se reutiliza: el guion solo baja las ventanas que falten.
+No se copian `dw_cubo`, `dw_limpio` ni `data/reference`: el piloto no los lee (los AOI y las particiones ya vienen en el clon). Regenerar estas entradas en el servidor no es parte del guion: los votos de DW y los compuestos anuales salen de etapas anteriores con sus propios comandos y habría que verificar que reproducen los mismos archivos.
 
-Qué necesita cada configuración: `anual14` solo los datos anuales existentes; las otras cuatro, además, `DARWINET_DATASET/landsat_ventanas/` (rejilla de 30 m, un GeoTIFF de 7 bandas por ventana).
+Qué necesita cada configuración: `anual14` y `anual8` los datos anuales de arriba; `mensual8`, `trimestral8` y `movil12`, además, `DARWINET_DATASET/landsat_ventanas/` (rejilla de 30 m, un GeoTIFF de 7 bandas por ventana), que el guion baja solo. Si ya tienes ventanas descargadas en local y quieres ahorrar tiempo, puedes copiar esa carpeta (`--exclude '*.parte'`) y el guion solo bajará las que falten, pero no lances la descarga local y la del servidor a la vez.
 
 ## 5. Lanzar
 ```bash
@@ -47,7 +49,7 @@ export EE_PROJECT=...
 tmux new -s darwinet          # o: nohup scripts/servidor/correr_resolucion_temporal.sh &
 scripts/servidor/correr_resolucion_temporal.sh
 ```
-Opciones por variable de entorno: `PY` (intérprete), `WORKERS` (trozos descargados en paralelo, 4), `SEMILLAS` (`"0 1 2 3 4"`).
+Opciones por variable de entorno: `PY` (intérprete), `WORKERS` (trozos descargados en paralelo, 4), `SEMILLAS` (`"0 1 2 3 4"`), `INTENTOS` (reintentos de descarga por isla, 30).
 
 El guion: (1) descarga las tres islas en paralelo; (2) **aborta si falta alguna ventana** en vez de entrenar con datos incompletos; (3) entrena y evalúa cada configuración y semilla, saltando las que ya tienen resultado.
 

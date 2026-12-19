@@ -8,14 +8,21 @@ export EE_PROJECT PYTHONPATH=src
 PY="${PY:-python}"
 WORKERS="${WORKERS:-4}"
 SEMILLAS="${SEMILLAS:-0 1 2 3 4}"
+INTENTOS="${INTENTOS:-30}"
 cd "$(dirname "$0")/../.." || exit 1
 mkdir -p data/interim/servidor results/metrics/resolucion_temporal
 registro() { echo "$(date '+%F %T') $*" | tee -a data/interim/servidor/resolucion_temporal.log; }
 
 descargar_isla() {  # $1 isla, $2 años en orden de prioridad (prueba y validación primero)
+  intento=1  # un error determinista no debe reintentarse para siempre
   until $PY -W ignore -m galapagos_fewshot.resolucion_compuestos descargar --isla "$1" --anios $2 --workers "$WORKERS" \
       >> "data/interim/servidor/descarga_$1.log" 2>&1; do
-    registro "descarga $1: error, reintento en 60 s"
+    if [ "$intento" -ge "$INTENTOS" ]; then
+      registro "descarga $1: $INTENTOS intentos fallidos, se abandona (ver descarga_$1.log)"
+      return
+    fi
+    intento=$((intento + 1))
+    registro "descarga $1: error, reintento $intento/$INTENTOS en 60 s"
     sleep 60
   done
   registro "descarga $1: completa"
