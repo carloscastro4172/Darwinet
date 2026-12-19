@@ -1,7 +1,7 @@
 #!/bin/sh
 # Experimento de resolución temporal, desatendido y reanudable: descarga de compuestos (E1) y
 # entrenamiento + concordancia con Dynamic World (E2, capa 1). Si se corta, se vuelve a lanzar igual
-# y solo hace lo que falta. Guía: docs/setup/servidor.md
+# y solo hace lo que falta. Guía: scripts/servidor/README.md
 set -u
 : "${EE_PROJECT:?Define EE_PROJECT (proyecto de Google Cloud registrado en Earth Engine)}"
 export EE_PROJECT PYTHONPATH=src
