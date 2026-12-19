@@ -153,8 +153,19 @@ def test_los_votos_de_10m_caen_en_la_celda_de_30m_correcta(isla_sintetica, tmp_p
         datos = np.zeros((108, 10, 16), dtype=np.uint8)
         datos[2 * 9 + 1, 3, 3] = 1  # píxel de 10 m (fila 3, columna 3): su celda de 30 m es (1, 1) con este desfase
         r.write(datos)
-    agregado = rp.votos_del_mes('isabela', 2024, 3, 0, 4, 6)
+    agregado = rp.votos_de_meses('isabela', 2024, [3], 0, 4, 6)[3]
     assert agregado.shape == (9, 4, 6) and agregado.sum() == 1 and agregado[1, 1, 1] == 1
+
+
+def test_votos_de_varios_meses_no_se_mezclan_entre_si(isla_sintetica, tmp_path):
+    with rasterio.open(tmp_path / 'votos.tif', 'r+') as r:
+        datos = np.zeros((108, 10, 16), dtype=np.uint8)
+        datos[2 * 9 + 1, 3, 3] = 1  # marzo, clase 1
+        datos[4 * 9, 3, 3] = 2  # mayo, clase 0
+        r.write(datos)
+    juntos = rp.votos_de_meses('isabela', 2024, [3, 5], 0, 4, 6)
+    assert juntos[3][1, 1, 1] == 1 and juntos[3].sum() == 1 and juntos[5][0, 1, 1] == 2 and juntos[5].sum() == 2
+    assert all(np.array_equal(juntos[m], rp.votos_de_meses('isabela', 2024, [m], 0, 4, 6)[m]) for m in (3, 5))
 
 
 def test_franjas_excluyen_sin_observacion_sin_voto_y_agua_de_otro_mes(isla_sintetica):

@@ -117,22 +117,28 @@ def leer_filas(piezas, bandas, fila0, fila1, ancho, dtype, relleno):
     return salida
 
 
-def votos_del_mes(isla, anio, mes, fila0, fila1, ancho):
-    """Votos de DW del mes agregados de 10 m a la rejilla de 30 m (suma de los 3×3 píxeles de cada celda).
+def votos_de_meses(isla, anio, meses, fila0, fila1, ancho):
+    """Votos de DW de cada mes de `meses` agregados de 10 m a la rejilla de 30 m (suma de los 3×3 píxeles de cada celda).
 
     La rejilla de 10 m de cada isla está desplazada respecto a la de 30 m (10 m en Fernandina, 20 m en San Cristóbal).
+    Los meses se leen de una vez: el GeoTIFF está intercalado por píxel, así que cada lectura descomprime los 12 meses.
     """
     ancho10, alto10, x10, y10 = dw.REJILLAS[isla]
     t30 = contexto_isla(isla)['transformada']
     desfase_col, desfase_fila = round((x10 - t30.c) / 10), round((t30.f - y10) / 10)
     desde, hasta = 3 * fila0 - desfase_fila, 3 * fila1 - desfase_fila
     piezas = [(CARPETA_VOTOS / t.nombre, t.ventana) for t in dw.plan_teselas(isla, anio)]
-    leido = leer_filas(piezas, range((mes - 1) * 9 + 1, mes * 9 + 1), max(desde, 0), min(hasta, alto10), ancho10, np.uint8, 0)
-    rejilla = np.zeros((9, hasta - desde, 3 * ancho), dtype=np.uint16)
+    primero, ultimo = min(meses), max(meses)
+    leido = leer_filas(piezas, range((primero - 1) * 9 + 1, ultimo * 9 + 1), max(desde, 0), min(hasta, alto10), ancho10, np.uint8, 0)
     utiles = min(ancho10, 3 * ancho - desfase_col)
     primera = max(desde, 0) - desde
-    rejilla[:, primera:primera + leido.shape[1], desfase_col:desfase_col + utiles] = leido[:, :, :utiles]
-    return rejilla.reshape(9, fila1 - fila0, 3, ancho, 3).sum(axis=(2, 4), dtype=np.uint32)
+    votos = {}
+    for mes in meses:
+        rejilla = np.zeros((9, hasta - desde, 3 * ancho), dtype=np.uint16)
+        del_mes = leido[(mes - primero) * 9:(mes - primero + 1) * 9]
+        rejilla[:, primera:primera + leido.shape[1], desfase_col:desfase_col + utiles] = del_mes[:, :, :utiles]
+        votos[mes] = rejilla.reshape(9, fila1 - fila0, 3, ancho, 3).sum(axis=(2, 4), dtype=np.uint32)
+    return votos
 
 
 def franjas_de_ventana(isla, anio, ventana, grupo):
@@ -151,7 +157,9 @@ def franjas_de_ventana(isla, anio, ventana, grupo):
             if not base.any():
                 continue
             compuesto = leer_filas(piezas, range(1, 8), fila0, fila1, ancho, np.int16, NODATA)
-            votos = {(a, m): votos_del_mes(isla, a, m, fila0, fila1, ancho) for a, m in meses_de(ventana)}
+            meses = meses_de(ventana)
+            votos = {(a, m): v for a in ventana.anios_tocados
+                     for m, v in votos_de_meses(isla, a, [m for anio_m, m in meses if anio_m == a], fila0, fila1, ancho).items()}
             etiqueta, con_voto = etiqueta_de_ventana(votos, ventana)
             relieve = [r.read(1, window=Window(0, fila0, ancho, fila1 - fila0), masked=True).astype('float32').filled(np.nan)
                        for r in (elevacion, pendiente)]
