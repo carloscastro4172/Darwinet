@@ -29,11 +29,11 @@ export EE_PROJECT=<proyecto de Google Cloud registrado en Earth Engine>
 El proyecto está en modo restringido por cuota: puede devolver errores 429. El código reintenta con espera creciente; no lances dos servidores contra el mismo proyecto a la vez.
 
 ## 4. Datos
-Las entradas de etapas anteriores no están en git (~2,6 GB) y los compuestos Landsat ya descargados (~4,3 GB) ahorran tiempo. Un solo comando desde la máquina local, en la raíz del repositorio y con la descarga local detenida:
+Las entradas de etapas anteriores no están en git (~2,6 GB) y los compuestos Landsat ya descargados (~4,3 GB de los ~5 GB) ahorran tiempo. Un solo comando desde la máquina local, en la raíz del repositorio y con la descarga local detenida:
 ```bash
 scripts/servidor/enviar_datos.sh USUARIO@SERVIDOR:~/Darwinet        # DRY=1 para simular
 ```
-Copia: DEM y pendiente a 30 m, `dw_cubo`, `dw_limpio`, las referencias a 30 m, los compuestos anuales de los años del protocolo, los votos mensuales de DW (San Cristóbal 2018-2020 y 2022-2024; Fernandina e Isabela 2024) y las ventanas Landsat completas (sin `*.parte`). Es reanudable: si se corta, se lanza igual. El servidor descarga después las ventanas que falten (el total son 210, ~10 GB). Si prefieres que baje todas, no copies `landsat_ventanas`.
+Copia: DEM y pendiente a 30 m, `dw_cubo`, `dw_limpio`, las referencias a 30 m, los compuestos anuales de los años del protocolo, los votos mensuales de DW (San Cristóbal 2018-2020 y 2022-2024; Fernandina e Isabela 2024) y las ventanas Landsat completas (sin `*.parte`). Es reanudable: si se corta, se lanza igual. El servidor descarga después las ventanas que falten (el total son 210, ~5 GB). Si prefieres que baje todas, no copies `landsat_ventanas`.
 
 `cargar_isla` exige los archivos de **todos** los años del protocolo de cada isla (`configs/dw_destilacion.yaml`), aunque se entrene con un subconjunto. Verificado en una copia con esta estructura a partir de un clon de GitHub: las pruebas pasan, `anual14` semilla 0 corre en 27 s con las mismas métricas que en local, y la descarga reanuda sola.
 
