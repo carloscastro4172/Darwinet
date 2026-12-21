@@ -17,3 +17,12 @@ cnn:
   pesos_resnet18: results/models/pretrained/resnet18_imagenet1k_v1.pth
   semillas: [0, 1, 2]
   few_shot: {lr: 0.001, epocas: 100, lote: 16}
+# Prithvi-EO-2.0-300M-TL (plan 92c): encoder congelado y cabeza entrenable; mismo bucle, semillas e hiperparámetros que las U-Net (`cnn`).
+# Media y desviación: `pretrained_cfg` del config.json del repositorio de los pesos (reflectancia ×10000; bandas B02, B03, B04, B05, B06, B07).
+prithvi:
+  repositorio: ibm-nasa-geospatial/Prithvi-EO-2.0-300M-TL
+  modelo: prithvi_eo_v2_300_tl
+  capas: [5, 11, 17, 23]
+  ancho_cabeza: 256
+  media: [1087.0, 1342.0, 1433.0, 2734.0, 1958.0, 1363.0]
+  desviacion: [2248.0, 2179.0, 2178.0, 1850.0, 1242.0, 1049.0]

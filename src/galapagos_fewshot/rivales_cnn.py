@@ -90,7 +90,7 @@ def predecir(modelo, X, dispositivo, lote=64):
     salida = np.empty((len(X), LADO, LADO), dtype='int64')
     with torch.no_grad():
         for i in range(0, len(X), lote):
-            salida[i:i + lote] = modelo(torch.as_tensor(X[i:i + lote]).to(dispositivo)).argmax(1).cpu().numpy() + 1
+            salida[i:i + lote] = modelo(torch.as_tensor(X[i:i + lote]).to(dispositivo).float()).argmax(1).cpu().numpy() + 1
     return salida
 
 
@@ -109,15 +109,16 @@ def aumentar(x, y, generador):
     return x, y
 
 
-def ajustar_cnn(nombre, semilla, tr, va, cfg, entradas=14):
+def ajustar_cnn(nombre, semilla, tr, va, cfg, entradas=14, modelo=None, aumentando=True):
     """Entrena una U-Net con parches ya armados (pérdida solo donde Y ≥ 0; parada por F1 macro de validación).
 
-    Devuelve el mejor estado de pesos y la información del entrenamiento.
+    `modelo` sustituye a la U-Net (p. ej. la cabeza de Prithvi sobre rasgos ya calculados) y `aumentando=False` quita los giros, que no
+    valen para rasgos. Devuelve el mejor estado de pesos y la información del entrenamiento.
     """
     c = cfg['cnn']
     dispositivo = 'cuda' if torch.cuda.is_available() else 'cpu'
     torch.manual_seed(semilla); np.random.seed(semilla)
-    modelo = crear(nombre, cfg, entradas).to(dispositivo)
+    modelo = (crear(nombre, cfg, entradas) if modelo is None else modelo).to(dispositivo)
     if nombre == 'unet_r18_imagenet':
         grupos = [{'params': modelo.encoder.parameters(), 'lr': c['lr_encoder_preentrenado']},
                   {'params': [p for n, p in modelo.named_parameters() if not n.startswith('encoder')], 'lr': c['lr']}]
@@ -130,8 +131,10 @@ def ajustar_cnn(nombre, semilla, tr, va, cfg, entradas=14):
     for epoca in range(c['epocas_max']):
         modelo.train()
         for lote in torch.randperm(len(tr['X']), generator=generador).split(c['lote']):
-            x, y = aumentar(torch.as_tensor(tr['X'][lote.numpy()]), torch.as_tensor(tr['Y'][lote.numpy()]), generador)
-            perdida = nn.functional.cross_entropy(modelo(x.to(dispositivo)), y.to(dispositivo), ignore_index=-1)
+            x, y = torch.as_tensor(tr['X'][lote.numpy()]), torch.as_tensor(tr['Y'][lote.numpy()])
+            if aumentando:
+                x, y = aumentar(x, y, generador)
+            perdida = nn.functional.cross_entropy(modelo(x.to(dispositivo).float()), y.to(dispositivo), ignore_index=-1)
             optimizador.zero_grad(); perdida.backward(); optimizador.step()
         f1 = f1_macro(va['Y'], predecir(modelo, va['X'], dispositivo))
         if f1 > mejor:
