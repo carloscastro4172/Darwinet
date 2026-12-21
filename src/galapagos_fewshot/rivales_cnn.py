@@ -17,7 +17,7 @@ NOMBRES = ('unet_pequena', 'unet_r18_aleatoria', 'unet_r18_imagenet')
 
 
 def armar(d, etiqueta=None, seleccion=None):
-    """Agrupa los píxeles válidos de cargar_isla por (año, bloque) en parches 14x64x64; fuera de bloque no hay contexto."""
+    """Agrupa los píxeles válidos de cargar_isla por (año, bloque) en parches de canales×64×64; fuera de bloque no hay contexto."""
     clave = d['bloque'].astype('int64') * 4096 + (d['anio'].astype('int64') - 2000)
     _, parche = np.unique(clave, return_inverse=True)
     n = int(parche.max()) + 1
@@ -27,8 +27,8 @@ def armar(d, etiqueta=None, seleccion=None):
     if r.max() >= LADO or c.max() >= LADO:
         raise ValueError('Un bloque excede 64x64 píxeles')
     x = d['x'].copy()
-    x[:, 12:] /= ESCALA_DEM
-    X = np.zeros((n, 14, LADO, LADO), dtype='float32')
+    x[:, -2:] /= ESCALA_DEM  # elevación y pendiente son siempre las dos últimas columnas
+    X = np.zeros((n, x.shape[1], LADO, LADO), dtype='float32')
     X[parche, :, r, c] = x
     Y = np.full((n, LADO, LADO), -1, dtype='int64')
     if etiqueta is not None:
@@ -60,9 +60,9 @@ class UNetPequena(nn.Module):
         return self.cabeza(x)
 
 
-def crear(nombre, cfg):
+def crear(nombre, cfg, entradas=14):
     if nombre == 'unet_pequena':
-        return UNetPequena(base=cfg['cnn']['anchura_base'])
+        return UNetPequena(entradas=entradas, base=cfg['cnn']['anchura_base'])
     import segmentation_models_pytorch as smp
     modelo = smp.Unet('resnet18', encoder_weights=None, in_channels=3, classes=3)
     if nombre == 'unet_r18_imagenet':
@@ -70,7 +70,7 @@ def crear(nombre, cfg):
     elif nombre != 'unet_r18_aleatoria':
         raise ValueError(f'Modelo desconocido: {nombre}')
     from segmentation_models_pytorch.encoders._utils import patch_first_conv
-    patch_first_conv(modelo.encoder, new_in_channels=14, pretrained=(nombre == 'unet_r18_imagenet'))
+    patch_first_conv(modelo.encoder, new_in_channels=entradas, pretrained=(nombre == 'unet_r18_imagenet'))
     return modelo
 
 
@@ -109,26 +109,15 @@ def aumentar(x, y, generador):
     return x, y
 
 
-def entrenar(nombre, semilla):
-    from .rivales_clasicos import datos_san_cristobal
-    from .dw_datos import cargar_isla
-    cfg, base, etapa = configuracion()
+def ajustar_cnn(nombre, semilla, tr, va, cfg, entradas=14):
+    """Entrena una U-Net con parches ya armados (pérdida solo donde Y ≥ 0; parada por F1 macro de validación).
+
+    Devuelve el mejor estado de pesos y la información del entrenamiento.
+    """
     c = cfg['cnn']
-    salida_m, salida_r = RAIZ / cfg['salidas']['modelos'], RAIZ / cfg['salidas']['metricas']
-    salida_m.mkdir(parents=True, exist_ok=True); salida_r.mkdir(parents=True, exist_ok=True)
-    ruta_json = salida_r / f'entrenamiento_{nombre}_{semilla}.json'
-    if ruta_json.exists():
-        print(nombre, semilla, 'reanudado', flush=True)
-        return
-    seleccionado, validacion, normalizador = datos_san_cristobal(etapa)  # mismos píxeles de pérdida que los modelos de píxel
-    completo = cargar_isla('san_cristobal', etapa['anios']['entrenamiento'], 'entrenamiento', normalizador)
-    clave = lambda d: (d['anio'].astype('int64') * 100000 + d['fila']) * 100000 + d['columna']
-    marca = np.isin(clave(completo), clave(seleccionado))
-    tr = armar(completo, completo['cruda'], marca)
-    va = armar(validacion, validacion['cruda'])
     dispositivo = 'cuda' if torch.cuda.is_available() else 'cpu'
     torch.manual_seed(semilla); np.random.seed(semilla)
-    modelo = crear(nombre, cfg).to(dispositivo)
+    modelo = crear(nombre, cfg, entradas).to(dispositivo)
     if nombre == 'unet_r18_imagenet':
         grupos = [{'params': modelo.encoder.parameters(), 'lr': c['lr_encoder_preentrenado']},
                   {'params': [p for n, p in modelo.named_parameters() if not n.startswith('encoder')], 'lr': c['lr']}]
@@ -153,13 +142,31 @@ def entrenar(nombre, semilla):
             if sin_mejora >= c['paciencia'] and epoca + 1 >= c['epocas_min']:
                 break
     segundos = time.perf_counter() - inicio
+    return estado, {'segundos': segundos, 'dispositivo': dispositivo, 'mejor_f1_validacion': mejor, 'mejor_epoca': mejor_epoca,
+                    'epocas_ejecutadas': epoca + 1, 'parametros': int(sum(p.numel() for p in modelo.parameters())),
+                    'parches_entrenamiento': int(len(tr['X'])), 'pixeles_con_perdida': int((tr['Y'] >= 0).sum())}
+
+
+def entrenar(nombre, semilla):
+    from .rivales_clasicos import datos_san_cristobal
+    from .dw_datos import cargar_isla
+    cfg, base, etapa = configuracion()
+    salida_m, salida_r = RAIZ / cfg['salidas']['modelos'], RAIZ / cfg['salidas']['metricas']
+    salida_m.mkdir(parents=True, exist_ok=True); salida_r.mkdir(parents=True, exist_ok=True)
+    ruta_json = salida_r / f'entrenamiento_{nombre}_{semilla}.json'
+    if ruta_json.exists():
+        print(nombre, semilla, 'reanudado', flush=True)
+        return
+    seleccionado, validacion, normalizador = datos_san_cristobal(etapa)  # mismos píxeles de pérdida que los modelos de píxel
+    completo = cargar_isla('san_cristobal', etapa['anios']['entrenamiento'], 'entrenamiento', normalizador)
+    clave = lambda d: (d['anio'].astype('int64') * 100000 + d['fila']) * 100000 + d['columna']
+    marca = np.isin(clave(completo), clave(seleccionado))
+    tr = armar(completo, completo['cruda'], marca)
+    va = armar(validacion, validacion['cruda'])
+    estado, info = ajustar_cnn(nombre, semilla, tr, va, cfg)
     torch.save(estado, salida_m / f'{nombre}_{semilla}.pt')
-    ruta_json.write_text(json.dumps({'modelo': nombre, 'semilla': semilla, 'segundos': segundos, 'dispositivo': dispositivo,
-                                     'mejor_f1_validacion': mejor, 'mejor_epoca': mejor_epoca, 'epocas_ejecutadas': epoca + 1,
-                                     'parametros': int(sum(p.numel() for p in modelo.parameters())),
-                                     'parches_entrenamiento': int(len(tr['X'])),
-                                     'pixeles_con_perdida': int((tr['Y'] >= 0).sum())}, indent=2) + '\n')
-    print(nombre, semilla, f'{segundos:.0f} s, F1 val {mejor:.3f}, época {mejor_epoca}', flush=True)
+    ruta_json.write_text(json.dumps({'modelo': nombre, 'semilla': semilla, **info}, indent=2) + '\n')
+    print(nombre, semilla, f"{info['segundos']:.0f} s, F1 val {info['mejor_f1_validacion']:.3f}, época {info['mejor_epoca']}", flush=True)
 
 
 def cargar(nombre, semilla):

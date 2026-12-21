@@ -49,7 +49,7 @@ def test_probabilidades_del_mlp_y_predict_del_knn_no_cambia():
 def predictor_del_mlp(semilla=0):
     torch.manual_seed(semilla)
     modelo, estandarizador = CompactMLP(in_dim=8), Standardizer(np.zeros(6), np.ones(6))
-    return modelo, estandarizador, lambda x: rm.probabilidades(modelo, rp.estandarizar(estandarizador, x, 6))
+    return modelo, estandarizador, lambda franja: rm.probabilidades(modelo, rp.estandarizar(estandarizador, franja['x'], 6))
 
 
 def referencia_uniforme(tmp_path, clase=1):
@@ -88,8 +88,8 @@ def dos_ventanas(isla_sintetica, tmp_path, monkeypatch):
 
 
 def test_el_agregado_anual_promedia_solo_las_ventanas_validas(dos_ventanas):
-    def predecir(x):  # marzo (azul 0.1) vota la clase 1; mayo (azul 0.3) se inclina por la 2
-        return np.where(x[:, :1] < 0.2, [[0.7, 0.3, 0.0]], [[0.3, 0.45, 0.25]]).astype('float32')
+    def predecir(franja):  # marzo (azul 0.1) vota la clase 1; mayo (azul 0.3) se inclina por la 2
+        return np.where(franja['x'][:, :1] < 0.2, [[0.7, 0.3, 0.0]], [[0.3, 0.45, 0.25]]).astype('float32')
     resultados, mapas, _ = rm.evaluar('mensual8', 'isabela', 2024, {('x', 0): predecir}, remuestreos=5)
     mapa = mapas[(('x', 0), 'promedio')]
     assert mapa[0, 0] == 0  # mar: sin predicción
@@ -102,7 +102,7 @@ def test_el_agregado_anual_promedia_solo_las_ventanas_validas(dos_ventanas):
 def test_los_pixeles_comunes_restringen_capa1_y_capa2(dos_ventanas):
     comunes = np.ones((4, 6), dtype=bool)
     comunes[3, :] = False
-    resultados, _, _ = rm.evaluar('mensual8', 'isabela', 2024, {('x', 0): lambda x: np.tile([[0.7, 0.2, 0.1]], (len(x), 1)).astype('float32')},
+    resultados, _, _ = rm.evaluar('mensual8', 'isabela', 2024, {('x', 0): lambda franja: np.tile([[0.7, 0.2, 0.1]], (len(franja['x']), 1)).astype('float32')},
                                   comunes_isla=comunes, remuestreos=5)
     capa2 = resultados[('x', 0)]['capa2']['promedio']
     assert capa2['propios']['n_validos'] == 23 and capa2['comunes']['n_validos'] == 17

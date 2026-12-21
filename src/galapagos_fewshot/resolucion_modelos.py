@@ -125,8 +125,8 @@ def resumir_capa3(puntos, mapa, comunes_isla=None, replicas=1000, semilla=0):
                                       for m in METRICAS}}
 
 
-def evaluar(nombre, isla, anio, predictores, comunes_isla=None, puntos=None, remuestreos=1000, semilla=0, replicas=1000):
-    """Un recorrido por franja para todos los `predictores = {clave: f(x) -> (n, 3)}` (x sin estandarizar).
+def evaluar(nombre, isla, anio, predictores, comunes_isla=None, puntos=None, remuestreos=1000, semilla=0, replicas=1000, alineadas=False):
+    """Un recorrido por franja para todos los `predictores = {clave: f(franja) -> (n, 3)}` (`franja['x']` sin estandarizar).
 
     Capa 1 por ventana; agregado anual (promedio de las probabilidades de las ventanas válidas; en `movil12` también la ventana de
     diciembre, que es la principal) y capa 2 frente al consenso; capa 3 con los puntos ciegos, que se predicen aunque caigan fuera
@@ -150,7 +150,7 @@ def evaluar(nombre, isla, anio, predictores, comunes_isla=None, puntos=None, rem
     n_validos2 = dict.fromkeys(matrices2, 0)
     n_base, n_referencia2 = dict.fromkeys(conjuntos, 0), dict.fromkeys(conjuntos, 0)
     mapas = {(k, a): np.zeros((alto, ancho), dtype=np.uint8) for k in predictores for a in agregadores}
-    for franja_de_filas in rp.franjas_de_ventanas(isla, anio, ventanas, grupo, extras, comunes_isla):
+    for franja_de_filas in rp.franjas_de_ventanas(isla, anio, ventanas, grupo, extras, comunes_isla, alineadas):
         fila0, fila1, base_grupo, bloque = (franja_de_filas[c] for c in ('fila0', 'fila1', 'base_grupo', 'bloque'))
         suma = {k: np.zeros((fila1 - fila0, ancho, 3), dtype=np.float32) for k in predictores}
         diciembre = {k: np.zeros((fila1 - fila0, ancho, 3), dtype=np.float32) for k in predictores} if 'diciembre' in agregadores else {}
@@ -167,7 +167,7 @@ def evaluar(nombre, isla, anio, predictores, comunes_isla=None, puntos=None, rem
                 if ventana == ventanas[0]:
                     n_base[conjunto] += cuentas['n_base']
             for clave, predecir in predictores.items():
-                p = predecir(franja['x']) if len(franja['x']) else np.zeros((0, 3), dtype=np.float32)
+                p = predecir(franja) if len(franja['x']) else np.zeros((0, 3), dtype=np.float32)
                 suma[clave][f, c] += p
                 if diciembre and ventana.fin == (anio, 12):
                     diciembre[clave][f, c] = p
@@ -220,8 +220,6 @@ def correr(nombre, semillas, modelos=MODELOS_PIXEL):
     pendientes = [(m, s) for s in semillas for m in modelos if not ruta_resultado(m, nombre, s).exists()]
     if not pendientes:
         return
-    cfg_ic = yaml.safe_load((rp.RAIZ / 'configs/stage1b.yaml').read_text())['evaluacion']['intervalos']
-    replicas = yaml.safe_load((rp.RAIZ / 'configs/validacion_puntos.yaml').read_text())['bootstrap_replicas']
     n = rp.n_bandas_estandarizadas(nombre)
     CARPETA_MODELOS.mkdir(parents=True, exist_ok=True)
     predictores, entrenamiento = {}, {}
@@ -230,13 +228,20 @@ def correr(nombre, semillas, modelos=MODELOS_PIXEL):
         estandarizador.to_json(CARPETA_MODELOS / f'{nombre}_s{semilla}_estandarizador.json')
         for modelo, (objeto, historia) in entrenados.items():
             guardar_modelo(objeto, CARPETA_MODELOS / f'{modelo}_{nombre}_s{semilla}')
-            predictores[(modelo, semilla)] = lambda x, o=objeto, e=estandarizador: probabilidades(o, rp.estandarizar(e, x, n))
+            predictores[(modelo, semilla)] = lambda franja, o=objeto, e=estandarizador: probabilidades(o, rp.estandarizar(e, franja['x'], n))
             entrenamiento[(modelo, semilla)] = {**informe, **historia}
+    evaluar_y_escribir(nombre, predictores, entrenamiento)
+
+
+def evaluar_y_escribir(nombre, predictores, entrenamiento, alineadas=False):
+    """Evalúa los predictores con un recorrido por isla y escribe un JSON por (modelo, semilla) y los mapas anuales."""
+    cfg_ic = yaml.safe_load((rp.RAIZ / 'configs/stage1b.yaml').read_text())['evaluacion']['intervalos']
+    replicas = yaml.safe_load((rp.RAIZ / 'configs/validacion_puntos.yaml').read_text())['bootstrap_replicas']
     por_isla = {}
     for isla in rp.GRUPO_EVALUACION:
         puntos = cargar_puntos(isla) if isla != 'san_cristobal' else None
         resultados, mapas, segundos = evaluar(nombre, isla, rp.ANIO_PRUEBA, predictores, comunes(isla, rp.ANIO_PRUEBA), puntos,
-                                              cfg_ic['remuestreos'], cfg_ic['semilla'], replicas)
+                                              cfg_ic['remuestreos'], cfg_ic['semilla'], replicas, alineadas)
         por_isla[isla] = (resultados, segundos)
         CARPETA_MAPAS.mkdir(parents=True, exist_ok=True)
         for (modelo, semilla), _ in predictores.items():

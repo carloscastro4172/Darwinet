@@ -34,6 +34,7 @@ CARPETA_VOTOS = RAIZ / 'DARWINET_DATASET'
 SALIDA = RAIZ / 'results/metrics/resolucion_temporal'
 MODELOS = RAIZ / 'results/models/resolucion_temporal'
 CLASES = (1, 2, 3)
+CAMPOS_MUESTRA = ('x', 'y', 'bloque', 'fila', 'columna')
 GRUPO_EVALUACION = {'san_cristobal': 'prueba', 'isabela': 'evaluacion', 'fernandina': 'evaluacion'}
 
 
@@ -161,12 +162,23 @@ def cuentas_de_franja(base, con_voto, con_entrada):
             'n_sin_voto': int((base & ~con_voto).sum()), 'n_base': int(base.sum())}
 
 
-def franjas_de_ventanas(isla, anio, ventanas, grupo, extras=None, comunes=None):
+def limites_de_franjas(ctx, alineadas):
+    """Pares (fila0, fila1) de las franjas; alineadas: cada franja abarca dos filas de bloques completas (la primera puede ser parcial)."""
+    alto = ctx['forma'][0]
+    if not alineadas:
+        return [(fila0, min(alto, fila0 + ALTO_FRANJA)) for fila0 in range(0, alto, ALTO_FRANJA)]
+    _, by = block_indices((alto, 1), ctx['transformada'], ctx['bloque_m'])
+    bordes = [0, *(np.flatnonzero(np.diff(by[:, 0])) + 1).tolist()][::2] + [alto]
+    return list(zip(bordes[:-1], bordes[1:]))
+
+
+def franjas_de_ventanas(isla, anio, ventanas, grupo, extras=None, comunes=None, alineadas=False):
     """Por franja de filas rinde `{'fila0', 'fila1', 'base_grupo', 'bloque', 'ventanas': [(ventana, franja), ...]}`.
 
     La franja de cada ventana trae todos los píxeles con entrada válida (sin imputar), con `en_grupo`, `con_voto` y `es_comun` por píxel;
     `y` vale 255 donde Dynamic World no votó. Los compuestos y los votos de cada franja se leen una vez para todas las ventanas.
     `extras` (booleano de la rejilla) añade píxeles fuera del grupo; `comunes`, si se da, suma las cuentas restringidas a esos píxeles.
+    Con `alineadas`, ningún bloque de 1920 m queda partido entre dos franjas (las U-Net necesitan el bloque entero).
     """
     ctx = contexto_isla(isla)
     alto, ancho = ctx['forma']
@@ -174,8 +186,7 @@ def franjas_de_ventanas(isla, anio, ventanas, grupo, extras=None, comunes=None):
     claves = claves_de_bloques(isla, grupo)
     with rasterio.open(RAIZ / f'data/interim/dem30/{isla}_elevacion.tif') as elevacion, \
             rasterio.open(RAIZ / f'data/interim/dem30/{isla}_pendiente.tif') as pendiente:
-        for fila0 in range(0, alto, ALTO_FRANJA):
-            fila1 = min(alto, fila0 + ALTO_FRANJA)
+        for fila0, fila1 in limites_de_franjas(ctx, alineadas):
             bx, by = block_indices((fila1 - fila0, ancho), ctx['transformada'] * Affine.translation(0, fila0), ctx['bloque_m'])
             bloque = bx * 1000003 + by
             base_grupo = ctx['tierra'][fila0:fila1] & np.isin(bloque, claves)
@@ -254,7 +265,7 @@ def candidatos_de_ventana(isla, anio, ventana, grupo, tope, rng):
         n = len(franja['y'])
         if n:
             elegidos = rng.choice(n, min(n, tope), replace=False)
-            partes.append({clave: franja[clave][elegidos] for clave in ('x', 'y', 'bloque')})
+            partes.append({clave: franja[clave][elegidos] for clave in CAMPOS_MUESTRA})
             totales.append(n)
     return partes, np.array(totales, dtype=int)
 
@@ -262,14 +273,19 @@ def candidatos_de_ventana(isla, anio, ventana, grupo, tope, rng):
 def muestra_uniforme(partes, totales, cuota, rng):
     """Muestra sin reemplazo, uniforme sobre todos los píxeles válidos, a partir de los candidatos por franja."""
     if cuota == 0:
-        return {clave: partes[0][clave][:0] for clave in ('x', 'y', 'bloque')} if partes else {}
+        return {clave: partes[0][clave][:0] for clave in partes[0]} if partes else {}
     por_franja = rng.multivariate_hypergeometric(totales, cuota)
-    return {clave: np.concatenate([p[clave][:k] for p, k in zip(partes, por_franja)]) for clave in ('x', 'y', 'bloque')}
+    return {clave: np.concatenate([p[clave][:k] for p, k in zip(partes, por_franja)]) for clave in partes[0]}
 
 
-def datos_de_entrenamiento(nombre, semilla):
-    """Muestra de entrenamiento de San Cristóbal con el mismo presupuesto por año en todas las configuraciones."""
+def datos_de_entrenamiento(nombre, semilla, detalle=False):
+    """Muestra de entrenamiento de San Cristóbal con el mismo presupuesto por año en todas las configuraciones.
+
+    Con `detalle=True` añade un cuarto resultado, `{'fila', 'columna', 'anio', 'ventana'}` alineado con `x` e `y`; la muestra es la misma.
+    """
     if nombre == 'anual14':
+        if detalle:
+            raise ValueError('anual14 no tiene ventanas')
         datos, sin_voto = datos_anual14('san_cristobal', ANIOS_ENTRENAMIENTO, 'entrenamiento', maximo_por_anio=PRESUPUESTO, semilla=semilla)
         return datos['x'], datos['cruda'], {'anios': list(ANIOS_ENTRENAMIENTO), 'sin_voto_descartados': sin_voto}
     rng = np.random.default_rng(semilla)
@@ -279,9 +295,15 @@ def datos_de_entrenamiento(nombre, semilla):
         candidatos = [candidatos_de_ventana('san_cristobal', anio, v, 'entrenamiento', PRESUPUESTO, rng) for v in ventanas]
         disponibles = [int(totales.sum()) for _, totales in candidatos]
         cuotas, deficit = cuotas_por_ventana(ventanas, disponibles)
-        muestras += [muestra_uniforme(p, t, c, rng) for (p, t), c in zip(candidatos, cuotas) if c]
+        for orden, ((partes, totales), cuota) in enumerate(zip(candidatos, cuotas)):
+            if cuota:
+                muestra = muestra_uniforme(partes, totales, cuota, rng)
+                muestras.append({**muestra, 'anio': np.full(len(muestra['y']), anio), 'ventana': np.full(len(muestra['y']), orden)})
         informe[anio] = {'ventanas': len(ventanas), 'disponibles': disponibles, 'cuotas': cuotas, 'deficit': deficit}
-    return np.concatenate([m['x'] for m in muestras]), np.concatenate([m['y'] for m in muestras]), informe
+    x, y = (np.concatenate([m[clave] for m in muestras]) for clave in ('x', 'y'))
+    if not detalle:
+        return x, y, informe
+    return x, y, informe, {clave: np.concatenate([m[clave] for m in muestras]) for clave in ('fila', 'columna', 'anio', 'ventana')}
 
 
 def datos_de_validacion(nombre):
