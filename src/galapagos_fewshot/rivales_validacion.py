@@ -12,7 +12,8 @@ MODELOS = {'Dynamic World (product)': 'clase_dw', 'Dynamic World (local model)':
            'Dynamic World (product, same points as local)': 'clase_dw_mismos',
            'MLP-CE': 'clase_modelo', 'XGBoost': 'clase_xgboost', 'Random Forest': 'clase_rf', 'LightGBM': 'clase_lgbm',
            'k-NN': 'clase_knn', 'U-Net (scratch)': 'clase_unet_pequena',
-           'U-Net ResNet-18 (ImageNet)': 'clase_unet_r18_imagenet', 'U-Net ResNet-18 (random init)': 'clase_unet_r18_aleatoria'}
+           'U-Net ResNet-18 (ImageNet)': 'clase_unet_r18_imagenet', 'U-Net ResNet-18 (random init)': 'clase_unet_r18_aleatoria',
+           'Prithvi-EO-2.0-300M-TL (frozen encoder)': 'clase_prithvi'}
 
 
 def evaluar_puntos(isla):

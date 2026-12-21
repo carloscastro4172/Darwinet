@@ -179,12 +179,12 @@ def cargar(nombre, semilla):
     return modelo.eval()
 
 
-def few_shot_cnn(modelo, adapt_parches, referencia, indices, c, semilla, dispositivo):
+def few_shot_cnn(modelo, adapt_parches, referencia, indices, c, semilla, dispositivo, ajustables_de=None):
     import copy
     ajustado = copy.deepcopy(modelo).to(dispositivo).eval()  # BN con estadísticos de entrenamiento
     for p in ajustado.parameters():
         p.requires_grad_(False)
-    parametros = ajustables(ajustado)
+    parametros = (ajustables_de or ajustables)(ajustado)
     for p in parametros:
         p.requires_grad_(True)
     seleccion = np.zeros(len(referencia), dtype=bool); seleccion[indices] = True
@@ -195,28 +195,42 @@ def few_shot_cnn(modelo, adapt_parches, referencia, indices, c, semilla, disposi
     generador = torch.Generator().manual_seed(semilla)
     for _ in range(c['epocas']):
         for lote in torch.as_tensor(usados)[torch.randperm(len(usados), generator=generador)].split(c['lote']):
-            x = torch.as_tensor(adapt_parches['X'][lote.numpy()]).to(dispositivo)
+            x = torch.as_tensor(adapt_parches['X'][lote.numpy()]).to(dispositivo).float()
             y = torch.as_tensor(Y[lote.numpy()]).to(dispositivo)
             perdida = nn.functional.cross_entropy(ajustado(x), y, ignore_index=-1)
             optimizador.zero_grad(); perdida.backward(); optimizador.step()
     return ajustado.eval()
 
 
-def evaluar(isla, nombres):
+class FamiliaCNN:
+    """Lo que cambia entre familias en el protocolo anual: normalización de la entrada, armado de parches, carga del modelo y afinado."""
+
+    def __init__(self, normalizador, armar, cargar, few_shot):
+        self.normalizador, self.armar, self.cargar, self.few_shot = normalizador, armar, cargar, few_shot
+
+
+def normalizador_estandar():
+    from .mlp import Standardizer
+    return Standardizer.from_json(RAIZ / 'results/models/dw_standardizer.json')
+
+
+FAMILIA_UNET = FamiliaCNN(normalizador_estandar, armar, lambda nombre, semilla: cargar(nombre, semilla), few_shot_cnn)
+
+
+def evaluar(isla, nombres, familia=FAMILIA_UNET):
     from .dw_datos import cargar_isla
     from .dw_evaluacion import metricas_bloques
     from .dw_transferencia import seleccionar_few_shot
-    from .mlp import Standardizer
     cfg, base, etapa = configuracion()
     salida = RAIZ / cfg['salidas']['metricas']
-    normalizador = Standardizer.from_json(RAIZ / 'results/models/dw_standardizer.json')
+    normalizador = familia.normalizador()
     dispositivo = 'cuda' if torch.cuda.is_available() else 'cpu'
     ev = cargar_isla(isla, [2024], 'evaluacion', normalizador)
     comun = np.isin(ev['referencia'], CLASES) & np.isin(ev['cruda'], CLASES)
     y, bloques = ev['referencia'][comun], ev['bloque'][comun]
-    parches_ev = armar(ev)
+    parches_ev = familia.armar(ev)
     adapt = cargar_isla(isla, [2022], 'adaptacion', normalizador)
-    parches_ad = armar(adapt)
+    parches_ad = familia.armar(adapt)
     intervalo = etapa['evaluacion']['intervalos']
     p = cfg['cnn']['few_shot']
 
@@ -234,7 +248,7 @@ def evaluar(isla, nombres):
         for semilla in base['estudiante']['semillas'][:len(cfg['cnn']['semillas'])]:
             if not (RAIZ / cfg['salidas']['modelos'] / f'{modelo_nombre}_{semilla}.pt').exists():
                 continue
-            modelo = cargar(modelo_nombre, semilla)
+            modelo = familia.cargar(modelo_nombre, semilla)
             nombre = f'{modelo_nombre}_{semilla}'
             if not (salida / f'transferencia_{isla}_{nombre}.json').exists():
                 if dispositivo == 'cuda':
@@ -250,23 +264,22 @@ def evaluar(isla, nombres):
                 if (salida / f'transferencia_{isla}_{nombre_fs}.json').exists():
                     continue
                 indices, cantidades = seleccionar_few_shot(adapt['referencia'], np.ones(len(adapt['x']), dtype=bool), k, semilla)
-                ajustado = few_shot_cnn(modelo, parches_ad, adapt['referencia'], indices, p, semilla, dispositivo)
+                ajustado = familia.few_shot(modelo, parches_ad, adapt['referencia'], indices, p, semilla, dispositivo)
                 guardar(nombre_fs, predecir(ajustado, parches_ev['X'], dispositivo), {'muestras_por_clase': cantidades})
 
 
-def puntos_ciegos(nombres):
+def puntos_ciegos(nombres, familia=FAMILIA_UNET):
     import pandas as pd
     from .dw_datos import cargar_isla
-    from .mlp import Standardizer
     from .rivales_clasicos import semilla_mediana
     cfg, base, _ = configuracion()
-    normalizador = Standardizer.from_json(RAIZ / 'results/models/dw_standardizer.json')
+    normalizador = familia.normalizador()
     dispositivo = 'cuda' if torch.cuda.is_available() else 'cpu'
     salida = RAIZ / cfg['salidas']['metricas']
     semillas = cfg['cnn']['semillas']
     for isla in ('isabela', 'fernandina'):
         d = cargar_isla(isla, [2024], 'evaluacion', normalizador, todos_los_bloques=True)  # incluye bloques de costa sin grupo
-        parches = armar(d)
+        parches = familia.armar(d)
         llave = d['fila'].astype('int64') * 100000 + d['columna']
         orden = np.argsort(llave)
         maestra = pd.read_csv(RAIZ / f'data/reference/validacion/tabla_maestra_{isla}.csv')
@@ -278,7 +291,7 @@ def puntos_ciegos(nombres):
         tabla = pd.read_csv(archivo) if archivo.exists() else pd.DataFrame({'point_id': maestra.point_id, 'estrato': maestra.estrato})
         for nombre in nombres:
             semilla = semilla_mediana(nombre, semillas)
-            P = predecir(cargar(nombre, semilla), parches['X'], dispositivo)
+            P = predecir(familia.cargar(nombre, semilla), parches['X'], dispositivo)
             tabla[f'clase_{nombre}'] = P[parches['parche'], parches['r'], parches['c']][posicion]
             tabla[f'semilla_{nombre}'] = semilla
         tabla.to_csv(archivo, index=False)

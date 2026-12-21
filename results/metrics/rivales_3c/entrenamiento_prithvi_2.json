@@ -1,0 +1,12 @@
+{
+  "modelo": "prithvi",
+  "semilla": 2,
+  "segundos": 13.855206029002147,
+  "dispositivo": "cuda",
+  "mejor_f1_validacion": 0.7124589902651755,
+  "mejor_epoca": 14,
+  "epocas_ejecutadas": 23,
+  "parametros": 2466883,
+  "parches_entrenamiento": 548,
+  "pixeles_con_perdida": 179366
+}

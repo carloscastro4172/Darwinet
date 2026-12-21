@@ -27,21 +27,24 @@ class NormalizadorPrithvi:
 
 
 class Codificador:
-    """Encoder de Prithvi congelado: parches normalizados (n, ≥6, 64, 64) → rasgos float16 (n, capas·1024, 4, 4) (solo se usan las 6 bandas)."""
+    """Encoder de Prithvi congelado: parches normalizados (n, ≥6·cuadros, 64, 64), con las 6 bandas de cada cuadro seguidas, → rasgos float16
+    (n, capas·1024·cuadros, 4, 4). Los cuadros son fechas distintas (en el anual, cálida y garúa)."""
 
-    def __init__(self, cfg, dispositivo):
+    def __init__(self, cfg, dispositivo, cuadros=1):
         from terratorch.registry import BACKBONE_REGISTRY
         c = cfg['prithvi']
-        self.red = BACKBONE_REGISTRY.build(c['modelo'], pretrained=True, num_frames=1, img_size=LADO, bands=list(BANDAS)).to(dispositivo).eval()
+        self.red = BACKBONE_REGISTRY.build(c['modelo'], pretrained=True, num_frames=cuadros, img_size=LADO, bands=list(BANDAS)).to(dispositivo).eval()
         self.red.requires_grad_(False)
-        self.capas, self.dispositivo = c['capas'], dispositivo
+        self.capas, self.dispositivo, self.cuadros = c['capas'], dispositivo, cuadros
+        self.canales = len(self.capas) * 1024 * cuadros
         self.ultima = (None, None)  # (franja, rasgos): todos los predictores comparten el encoder, que se evalúa una vez por franja
 
     def __call__(self, X):
-        rasgos = np.empty((len(X), len(self.capas) * 1024, 4, 4), dtype=np.float16)
+        rasgos = np.empty((len(X), self.canales, 4, 4), dtype=np.float16)
         with torch.no_grad(), torch.autocast(self.dispositivo.split(':')[0], dtype=torch.bfloat16):
             for i in range(0, len(X), LOTE_CODIFICACION):
-                x = torch.as_tensor(X[i:i + LOTE_CODIFICACION, :6]).to(self.dispositivo)[:, :, None]
+                x = torch.as_tensor(X[i:i + LOTE_CODIFICACION, :6 * self.cuadros]).to(self.dispositivo)
+                x = x.reshape(len(x), self.cuadros, 6, LADO, LADO).transpose(1, 2).contiguous()  # (n, bandas, cuadros, alto, ancho)
                 ocultos = self.red.prepare_features_for_image_model(self.red(x))
                 rasgos[i:i + LOTE_CODIFICACION] = torch.cat([ocultos[c] for c in self.capas], 1).float().cpu().numpy()
         if not np.isfinite(rasgos).all():
