@@ -88,3 +88,20 @@ def test_formato_ordena_modelos_y_configuraciones_y_marca_una_sola_semilla(resul
     assert list(tabla.columns.get_level_values(0).unique()) == ['Quarterly', 'Monthly']
     assert tabla.loc['XGBoost', ('Quarterly', 'Isabela')].endswith('(1 seed)') and '±' in tabla.loc['Random forest', ('Quarterly', 'Isabela')]
     assert len(df) > 0
+
+
+def test_tablas_latex_y_macros(resultados):
+    df = ri.cargar(resultados)
+    tabla = ri.tabla_capas_latex(ri.resumen(df, 'f1_capa1'), ['san_cristobal', 'isabela'])
+    assert tabla.count(r'\textbf') == 4 and r'\multicolumn{2}{c}{Isabela}' in tabla and r'\begin{tabular}{lcccc}' in tabla
+    assert tabla.index('Random forest') < tabla.index(r'\midrule', tabla.index('Random forest')) < tabla.index('Prithvi')  # familias separadas por \midrule
+    cobertura = ri.tabla_cobertura_latex(df)
+    assert 'FernandinaSan' not in cobertura and 'Quarterly & 4' in cobertura
+    anual = pd.DataFrame({'isla': ['isabela', 'fernandina'], 'modelo': ['MLP-CE'] * 2, 'oa': [0.6, 0.5], 'bajo': [0.5, 0.4], 'alto': [0.7, 0.6]})
+    assert '0.600 [0.500, 0.700]' in ri.tabla_anual_latex(anual)
+    cifras = ri.cifras_latex(df, anual, {('san_cristobal', 'entrenamiento'): 113, ('isabela', 'evaluacion'): 497})
+    nombres = [linea.split('{')[1].rstrip('}').lstrip('\\') for linea in cifras.splitlines()]
+    assert all(n.isalpha() for n in nombres) and len(nombres) == len(set(nombres))  # macros solo con letras y sin repetidos
+    assert r'\newcommand{\BloquesSCTrain}{113}' in cifras and r'\newcommand{\OAMLPIsa}{0.600}' in cifras and r'\newcommand{\SemillasPixel}{2}' in cifras
+    with pytest.raises(ValueError):
+        ri.macro('Con1Digito', 1)
